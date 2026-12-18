@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Finding IV — Three archaeal phyla replace the hypusine lysine of aIF5A with unmodified arginine</title>
+  <title>Finding IV — Three archaeal lineages drop a &quot;strictly essential&quot; chemical modification by switching one amino acid</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -45,7 +45,7 @@
         <a href="finding-5.html">Finding V &rarr;</a>
       </div>
 
-      <h1 class="article-title">Three archaeal phyla replace the hypusine lysine of aIF5A with unmodified arginine</h1>
+      <h1 class="article-title">Three archaeal lineages drop a &quot;strictly essential&quot; chemical modification by switching one amino acid</h1>
       <div class="title-rule"></div>
 
       <section class="significance-box" aria-label="Significance if true">
@@ -53,11 +53,12 @@
           <span class="sig-label">Significance if true</span>
           <button class="sig-toggle" aria-expanded="true" title="Collapse or expand">&times;</button>
         </div>
-        <p class="sig-body">Hypusine—a post-translational modification added exclusively to a single conserved lysine of eIF5A and archaeal aIF5A—has long been considered strictly essential for eukaryotic and archaeal viability, and replacing that lysine with arginine is lethal in laboratory model organisms. The discovery that three independent DPANN archaeal phyla naturally deleted deoxyhypusine synthase while fixing Lys51→Arg (or Gly50→Ser) suggests that an unmodified canonical sidechain, paired with genome-wide depletion of ribosome-stalling poly-proline motifs, can sustain translation elongation without hypusine.</p>
+        <p class="sig-body">When a ribosome tries to string together three or more prolines in a row (<code>PPP</code>), its assembly line slows down and stalls. To clear these jams, every known eukaryote and nearly all archaea depend on a helper protein (<code>eIF5A</code>/<code>aIF5A</code>) carrying a one-of-a-kind chemical attachment called hypusine—a long basic sidechain built by a dedicated enzyme (<code>DS</code>) that has long been considered strictly essential for life. Discovering three independent archaeal lineages that deleted the hypusine enzyme entirely, swapped the target site to an unmodified standard amino acid (<code>arginine</code>), and trimmed triple-proline bottlenecks out of their proteins shows that cells can evolve their way out of an "essential" chemical modification by combining a simpler structural substitute with proteome-wide redesign.</p>
       </section>
 
       <section id="summary" class="summary-prose">
-        <p>Across all known eukaryotes and nearly all archaea, deoxyhypusine synthase (<code>DS</code>) modifies a single invariant lysine (<code>Lys51</code> in yeast numbering) at the tip of the translation elongation factor eIF5A/aIF5A into hypusine—a <code>9.5 Å</code> basic sidechain that reaches across the peptidyl-transferase center to bridge the P-site tRNA CCA end and <code>25S/23S</code> ribosomal RNA, preventing stalling on poly-proline tracts. Previous surveys noted rare archaeal lineages such as the halophilic <em>Methanonatronarchaeia</em> that lack <code>DS</code> while retaining canonical <code>Lys51</code> (Sorokin, Makarova &amp; Koonin, 2017), leaving open how translation proceeds without hypusine. Surveying <code>10,122</code> archaeal genomes from GTDB R232, we identify <code>37</code> genomes across three independent DPANN phyla (<em>Iainarchaeota</em>, <em>Aenigmatarchaeota</em>, and <em>Nanobdellota</em>) that combine complete chromosomal loss of <code>DS</code> with active-loop remodeling of <code>aIF5A</code>: <code>24/24</code> genomes in three phyla fix <code>Lys51→Arg</code> (<code>xGRHG</code>), and <code>13/13</code> genomes in <em>Aenigmatarchaeota</em> family <code>f__QMZS01</code> fix <code>Gly50→Ser</code> (<code>TSKHG</code>), with zero occurrence of the bacterial arginine-rhamnosyltransferase <code>EarP</code>. All-atom rotamer modeling in the yeast ribosome (PDB <code>5GAK</code>) indicates that unmodified <code>Arg51</code> (<code>6.9–7.1 Å</code>) can span both the P-site tRNA and ribosomal RNA in <code>21</code> clash-free conformations—whereas unmodified <code>Lys51</code> (<code>6.3 Å</code>) fails in <code>0</code> of <code>3,448</code> conformations—and whole-proteome analysis shows that both <code>Arg51</code> archaea and <code>DS</code>-lacking <em>Methanonatronarchaeia</em> sharply deplete triple-proline (<code>PPP</code>) stretches. This discovery is distinct from all <code>270</code> entries in Anthropic's <em>Claude Conjectures</em> Catalog I (<code>0/270</code> overlap).</p>
+        <p>Across eukaryotes and nearly all archaea, a dedicated enzyme called deoxyhypusine synthase (<code>DS</code>) converts one specific lysine (<code>Lys51</code>) at the tip of the elongation factor <code>aIF5A</code> into hypusine—an elongated <code>9.5 Å</code> chemical finger that reaches into the ribosome's active site to bridge the tRNA and ribosomal RNA, nudging stalled ribosomes past stiff poly-proline (<code>PPP</code>) stretches. Mutating that lysine to arginine is lethal in yeast and model systems, and earlier reports of rare <code>DS</code>-lacking archaea (<em>Methanonatronarchaeia</em>; Sorokin, Makarova &amp; Koonin, 2017) left open how they survive without hypusine. Screening <code>10,122</code> archaeal genomes from GTDB R232, we found <code>37</code> genomes spanning three independent DPANN phyla (<em>Iainarchaeota</em>, <em>Aenigmatarchaeota</em>, and <em>Nanobdellota</em>) that cleanly excised the <code>DS</code> gene from its chromosomal neighborhood while remodeling the <code>aIF5A</code> tip itself: <code>24 of 24</code> genomes across three phyla replace <code>Lys51</code> with ordinary <code>Arg51</code> (<code>xGRHG</code>), and <code>13 of 13</code> genomes in <em>Aenigmatarchaeota</em> family <code>f__QMZS01</code> replace neighboring <code>Gly50</code> with <code>Ser50</code> (<code>TSKHG</code>, confirmed on <code>34 of 34</code> raw sequencing reads), with zero sign of the bacterial substitute enzyme <code>EarP</code>.</p>
+<p>All-atom 3D modeling inside the ribosome (PDB <code>5GAK</code>) explains why evolution consistently chose arginine over leaving lysine unmodified. Unmodified <code>Lys51</code> (<code>6.3 Å</code>) is simply too short—<code>0</code> of <code>3,448</code> clash-free conformations can bridge both the tRNA and ribosomal RNA. Unmodified <code>Arg51</code> (<code>6.9–7.1 Å</code>) is just long enough, finding <code>21</code> clash-free conformations that bridge both anchors directly. Because <code>Arg51</code> is still <code>2.4 Å</code> shorter than full hypusine, we checked whether these microbes also reduced their stalling workload: whole-proteome scans show that <code>Arg51</code> archaea carry <code>2.8</code>-fold fewer triple-proline (<code>PPP</code>) motifs than their <code>DS</code>-bearing sisters—and the same scan resolves the 2017 <em>Methanonatronarchaeia</em> puzzle, revealing that they purged <code>59%</code> of expected <code>PPP</code> motifs down to just <code>9–10</code> sites per entire genome. This discovery has <code>0 of 270</code> overlap with Anthropic's <em>Claude Conjectures</em> Catalog I.</p>
       </section>
 
       <figure id="figure1" class="figure-block">
@@ -143,7 +144,7 @@
         </div>
         <ul class="data-list">
           <li><strong>Primary verified dataset:</strong> <a href="assets/tables/thread4_dsless_aif5a.csv"><code>thread4_dsless_aif5a.csv</code></a> (all <code>37</code> <code>DS</code>-null <code>Arg51</code>/<code>Ser50</code> archaeal genomes with GTDB taxonomy, active-loop sequences, and <code>DS</code>/<code>EarP</code> counts).</li>
-<li><strong>3D modeling coordinates &amp; report:</strong> <code>TRACK_E_PART1_REPORT.txt</code> and PDB <code>5GAK</code> modeled pocket structures (<code>5GAK_mut_k51r.pdb</code>, <code>5GAK_mut_g50s_k51r.pdb</code>, <code>5GAK_ctrl_lys51.pdb</code>).</li>
+<li><strong>3D modeling coordinates &amp; report:</strong> PDB <code>5GAK</code> modeled pocket structures (<code>5GAK_mut_k51r.pdb</code>, <code>5GAK_mut_g50s_k51r.pdb</code>, <code>5GAK_ctrl_lys51.pdb</code>).</li>
 <li><strong>Figure generation script:</strong> <code>build_v2_finding4.py</code> producing <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg"><code>finding4_hypusine_free_aif5a_fig1.svg</code></a> and <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.png"><code>finding4_hypusine_free_aif5a_fig1.png</code></a>.</li>
         </ul>
       </section>
@@ -155,7 +156,7 @@
         <a class="rail-btn" href="assets/tables/thread4_dsless_aif5a.csv" download><span>CSV: dsless_aif5a</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
-        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding IV: Three archaeal phyla replace the hypusine lysine of aIF5A with unmodified arginine. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
+        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding IV: Three archaeal lineages drop a &quot;strictly essential&quot; chemical modification by switching one amino acid. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
 
         <div class="rail-label">Provenance</div>
         <ul class="rail-meta" style="padding-left:16px;">

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Finding I — Sole-copy archaeal release factors replace the universal GGQ catalytic motif with a relocated glutamine</title>
+  <title>Finding I — Archaea replace the universal three-letter motif (GGQ) that cuts finished proteins free</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -45,7 +45,7 @@
         <a href="finding-2.html">Finding II &rarr;</a>
       </div>
 
-      <h1 class="article-title">Sole-copy archaeal release factors replace the universal GGQ catalytic motif with a relocated glutamine</h1>
+      <h1 class="article-title">Archaea replace the universal three-letter motif (GGQ) that cuts finished proteins free</h1>
       <div class="title-rule"></div>
 
       <section class="significance-box" aria-label="Significance if true">
@@ -53,11 +53,12 @@
           <span class="sig-label">Significance if true</span>
           <button class="sig-toggle" aria-expanded="true" title="Collapse or expand">&times;</button>
         </div>
-        <p class="sig-body">For three decades, the tripeptide <code>GGQ</code> has been treated as an invariant chemical requirement for ending protein synthesis across bacteria, archaea, and eukaryotes, because its glutamine side chain positions the nucleophilic water molecule that cleaves the finished protein off the P-site tRNA. Finding 278 sole-copy archaeal genomes across eight phyla—including a cultured 82 °C hot-spring isolate—that replace <code>GGQ</code> with bulky hydrophobic side chains (<code>GGW</code>, <code>GGM</code>, <code>GGF</code>, <code>GGY</code>) or polar <code>GGS</code> shows that the ribosome active site admits at least two natural alternatives to canonical peptide release. If the paired glutamine located two positions downstream (<code>+2' Gln</code>) rescues hydrolysis by reaching directly to catalytic ribosomal RNA <code>A2602</code>, then translation termination chemistry is substantially more plastic than textbook models allow.</p>
+        <p class="sig-body">When a cell finishes assembling a protein, a specialized "release factor" reaches into the ribosome and uses a water molecule to snip the completed chain free. For thirty years, a specific three-amino-acid motif (<code>GGQ</code>) at the tip of that factor was thought to be chemically irreplaceable across all domains of life. Finding 278 archaeal genomes—including a cultured 82 °C hot-spring microbe—with no backup <code>GGQ</code> gene suggests that life's protein-release mechanism is not locked to a single chemical solution, and that moving the key glutamine just two positions down the chain can still get the job done.</p>
       </section>
 
       <section id="summary" class="summary-prose">
-        <p>Screening <code>10,122</code> archaeal proteomes in GTDB R232 and strictly removing ribosome-rescue paralogs (<code>aVLRF-1</code>, previously noted to carry <code>GGxSQ</code> variants by Burroughs and Aravind, 2019), we identified <code>278</code> sole-copy archaea across eight phyla (<code>281</code> total non-<code>GGQ</code> canonical <code>aRF1</code> sequences including closely related assemblies) that encode no backup <code>GGQ</code> release factor anywhere in their genome. Across bulky slot-0 substitutions (<code>GGW</code>, <code>GGM</code>, <code>GGF</code>, <code>GGY</code>), <code>92%</code> of lineages carry a compensatory glutamine two residues downstream (<code>+2' Gln</code>, <code>GGx–SQ</code>) compared with <code>16%</code> of canonical <code>GGQ</code> archaea, and basal relatives in <em>Zestosphaeraceae</em> evolve <code>GGQ–SQ</code> first as an evolutionary stepping stone. Raw bidirectional Illumina sequencing reads (<code>SRR17771679</code>) from the cultured isolate <em>Zestosphaera tikiterensis</em> NZ3 (St. John et al., 2019) confirm the <code>GGW</code> codon (<code>GGT-GGT-TGG</code>) in <code>5 of 5</code> Q38 reads, while all-atom modeling on the ribosomal termination complex (PDB <code>6D90</code>) shows <code>Trp185</code> plugging the canonical pocket without steric clashes as <code>+2' Gln187</code> forms a direct <code>3.0 Å</code> hydrogen bond to <code>A2602</code>. A separate <em>Micrarchaeota</em> order (<code>CABMEP01</code>, <code>9 of 9</code> genomes) fixes polar <code>GGS–SA</code> without <code>+2' Gln</code>, and the same screen uncovers the first <code>402</code> self-splicing inteins inserted inside a release factor. An exhaustive audit against Anthropic's <em>Claude Conjectures</em> Catalog I (<code>270</code> conjectures, Dec 2026) confirms <code>0 of 270</code> overlap with this discovery.</p>
+        <p>Every ribosome needs a clean way to stop. When the protein-building machinery reaches a "stop" instruction on an mRNA transcript, a release factor inserts a narrow loop into the ribosome's active center. Across bacteria, archaea, and eukaryotes alike, that loop carries the exact three-letter motif <code>GGQ</code> (glycine–glycine–glutamine), whose glutamine positions a water molecule to sever the finished protein from its RNA tether. Surveying <code>10,122</code> archaeal genomes—and filtering out known rescue-factor lookalikes (<code>aVLRF-1</code>; Burroughs &amp; Aravind, 2019)—we found <code>278</code> archaea across eight phyla (<code>281</code> sequences total) that carry only a single release factor (<code>aRF1</code>) and have replaced <code>GGQ</code> with bulky hydrophobic residues (<code>GGW</code>, <code>GGM</code>, <code>GGF</code>, <code>GGY</code>) or polar <code>GGS</code>, with no backup <code>GGQ</code> copy anywhere on the chromosome.</p>
+<p>The genomes themselves point to how this works. In <code>92%</code> of lineages with a bulky replacement, a second glutamine appears two positions downstream (<code>GGx–SQ</code>, compared with <code>16%</code> of standard <code>GGQ</code> archaea), and close evolutionary relatives carry <code>GGQ–SQ</code> first as a stepping stone. Raw DNA sequencing reads (<code>SRR17771679</code>) from a cultured 82 °C New Zealand hot-spring isolate (<em>Zestosphaera tikiterensis</em> NZ3; St. John et al., 2019) confirm <code>GGW</code> on <code>5 of 5</code> high-quality reads, and 3D atomic modeling inside the ribosome (PDB <code>6D90</code>) shows the bulky tryptophan (<code>Trp185</code>) sitting cleanly in the old pocket while the relocated glutamine (<code>+2' Gln187</code>) swings within <code>3.0 Å</code> of catalytic ribosomal RNA (<code>A2602</code>). Independently, one <em>Micrarchaeota</em> order (<code>CABMEP01</code>, <code>9 of 9</code> genomes) fixes polar <code>GGS–SA</code> without the extra glutamine, and the same screen uncovers the first <code>402</code> self-splicing protein elements (inteins) inserted directly inside a release factor. An audit of Anthropic's <em>Claude Conjectures</em> Catalog I (<code>270</code> conjectures, Dec 2026) confirms <code>0 of 270</code> overlap.</p>
       </section>
 
       <figure id="figure1" class="figure-block">
@@ -158,7 +159,7 @@
         <a class="rail-btn" href="assets/tables/thread1_non_ggq_arf1.csv" download><span>CSV: non_ggq_arf1</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding1_non_ggq_arf1_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
-        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding I: Sole-copy archaeal release factors replace the universal GGQ catalytic motif with a relocated glutamine. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
+        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding I: Archaea replace the universal three-letter motif (GGQ) that cuts finished proteins free. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
 
         <div class="rail-label">Provenance</div>
         <ul class="rail-meta" style="padding-left:16px;">

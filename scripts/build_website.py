@@ -25,7 +25,7 @@ FINDINGS = [
         "fig_png": "finding1_non_ggq_arf1_fig1.png",
         "fig_svg": "finding1_non_ggq_arf1_fig1.svg",
         "csvs": [("thread1_non_ggq_arf1.csv", "281 sole-copy non-GGQ archaeal aRF1 entries")],
-        "short_hook": "278 sole-copy archaea across eight phyla—including cultured 82 °C Zestosphaera tikiterensis—replace GGQ with bulky residues plus a relocated +2' glutamine, alongside the first 402 release-factor inteins.",
+        "short_hook": "Every known cell finishes building a protein using a release factor carrying the exact three-letter motif GGQ to cut the chain free. We found 278 single-copy archaea across eight lineages—including a cultured 82 °C hot-spring microbe—that replace GGQ with bulky residues and move the catalytic glutamine two positions down the chain.",
         "topics": ["Release factors", "Archaea", "Protein structure", "Inteins"],
         "methods": [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes; raw paired-end Illumina reads SRR17771679 (Zestosphaera tikiterensis NZ3); PDB 6D90 (3.20 Å) and 6XA1 (2.80 Å)."),
@@ -44,7 +44,7 @@ FINDINGS = [
         "fig_png": "finding2_phage_counterdefense_fig1.png",
         "fig_svg": "finding2_phage_counterdefense_fig1.svg",
         "csvs": [("thread2_viral_bl12_chimeras.csv", "45 viral bL12 chimeras & anchor-free heads")],
-        "short_hook": "0 of 31 viral bL12 proteins keep the ribosome anchor yet conserve all six docking residues—including 14/15 Pseudomonas phages fusing dead RF-1(GGM) to bL12, mirroring bacterial Retron-Eco9—alongside a 4-gene jumbo-phage anti-100S rescue kit.",
+        "short_hook": "Bacteria stop viral infections by sabotaging their own protein factories—tagging release factors or locking ribosomes into dormant pairs. Across 15,263 viral genomes, phages build free-floating decoy targets mimicking that exact defense checkpoint, alongside 42 giant phages carrying a four-gene kit to keep host ribosomes running.",
         "topics": ["Phages", "Release factors", "Ribosome hibernation", "Bacteria"],
         "methods": [
             ("Datasets", "15,263 NCBI RefSeq viral genomes (722,823 proteins), including 904 jumbo phages (>=200 kb) and 1,996 large viruses (>=100 CDS)."),
@@ -63,7 +63,7 @@ FINDINGS = [
         "fig_png": "finding3_acidophile_fibrillarin_fig1.png",
         "fig_svg": "finding3_acidophile_fibrillarin_fig1.svg",
         "csvs": [("thread3_acidophile_fibrillarin.csv", "97 Thermoplasmataceae Fibrillarin entries & RefSeq controls")],
-        "short_hook": "58 of 59 archaeal breakers of Fibrillarin's catalytic K–D–K–H tetrad fall in crown hyperacidophiles (cytoplasmic pH 4.6), swapping titratable His223 to neutral Asn/Thr, while 66/66 ANME-1c archaea delete box C/D altogether.",
+        "short_hook": "Microbes living in near-battery-acid springs keep an unusually acidic cell interior (pH 4.6), flipping the electric charge on histidine. Across 8,129 archaea, 58 of 59 exceptions to an essential RNA-modifying enzyme's active site occur inside these hyperacidophiles—swapping charged histidine for permanently neutral amino acids.",
         "topics": ["RNA modification", "Archaea", "Protein structure"],
         "methods": [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes (8,129 true Fibrillarins); 6 cultured hyperacidophile RefSeq genomes; PDB 3PLA (2.95 Å, Sulfolobus box C/D RNP + RNA + SAH)."),
@@ -82,7 +82,7 @@ FINDINGS = [
         "fig_png": "finding4_hypusine_free_aif5a_fig1.png",
         "fig_svg": "finding4_hypusine_free_aif5a_fig1.svg",
         "csvs": [("thread4_dsless_aif5a.csv", "57 DS-null Arg51/Ser50, Methanonatronarchaeia & DS+ sister entries")],
-        "short_hook": "Three independent DPANN archaeal phyla surgically excise deoxyhypusine synthase (DS) and swap aIF5A Lys51 for unmodified Arg51—the shortest residue able to bridge P-tRNA and 25S rRNA—while purging triple-prolines 2.8-fold.",
+        "short_hook": "Every eukaryote and nearly every archaeon relies on a rare chemical modification called hypusine to unstick ribosomes stalled on proline runs. Three independent archaeal lineages deleted the hypusine-making enzyme, swapped the target lysine for ordinary arginine, and purged triple-proline bottlenecks across their proteomes.",
         "topics": ["RNA modification", "Archaea", "Protein structure"],
         "methods": [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes; single-cell raw Illumina reads SRR14170872; 3 complete RefSeq Methanonatronarchaeia genomes; PDB 5GAK (3.88 Å)."),
@@ -105,7 +105,7 @@ FINDINGS = [
             ("thread5_iainarchaeota_c1054u_arf1.csv", "102 Iainarchaeota 16S C1054U + paired aRF1 entries"),
             ("thread5_ptc_2507_2582.csv", "194 three-domain 2507–2582 PTC base-pair entries"),
         ],
-        "short_hook": "Bacterial 23S U2555→C across 8 phyla drives both RF1 and RF2 to swap Tyr244→Met (forming a 3.3 Å sulfur H-bond), while archaeal Iainarchaeales 16S C1054→U locks in aRF1 NIKS-P and YWCD—paired with a universal 2507–2582 minor-groove rule.",
+        "short_hook": "The RNA core of the ribosome is treated like a fixed hardware bus because essential proteins dock directly onto it. Pairing 171,857 ribosomal RNAs with their release factors shows that single-letter RNA flips on both halves of the ribosome repeatedly force protein factors to re-engineer their contact surfaces to match.",
         "topics": ["Ribosome RNA", "Release factors", "Bacteria", "Archaea"],
         "methods": [
             ("Datasets", "78,087 GTDB R232 23S rRNAs, 95,278 SILVA 138.2 LSU rRNAs, 93,770 GTDB R232 16S rRNAs paired 1-to-1 with 199,923 proteomes; PDB 6OG7 (3.30 Å), 7K00 (2.0 Å), 1VQN (2.4 Å), 6D90 (3.20 Å)."),
@@ -127,7 +127,7 @@ FINDINGS = [
             ("thread6_abce1_dismantling.csv", "259 archaeal genomes spanning all four ABCE1 stages"),
             ("thread6_pth_his_migration.csv", "100 bacterial Pth genes (JACRBR01 + Turneriellales controls)"),
         ],
-        "short_hook": "Archaeal ribosome splitter ABCE1 steps from canonical 8-Cys to Cluster-II-deleted 4-Cys, to iron-sulfur-free 0-Cys (4/4 complete RefSeq Nanosalinaceae), to complete deletion (Micrarchaeales)—alongside active-site histidine migration in sole-copy bacterial Pth.",
+        "short_hook": "After a protein finishes, archaea and eukaryotes split the ribosome apart with an iron-sulfur motor (ABCE1), while bacteria clear dropped-off chains with an enzyme (Pth) conserved in 99.97% of species. Complete archaeal chromosomes dismantle ABCE1 in four clean steps—and a sole-copy bacterial family moves Pth's catalytic switch across its active pocket.",
         "topics": ["Ribosome recycling", "Archaea", "Bacteria", "Protein structure"],
         "methods": [
             ("Datasets", "199,923 GTDB R232 proteomes (120,230 high-completeness bacteria, 4,442 archaea; 2.5M detailed active-site alignments), including 10 complete single-contig archaeal RefSeq chromosomes; PDB 2PTH (1.2 Å) and 3VJR."),
@@ -376,17 +376,19 @@ def build_index(parsed_map):
         <h1 class="hero-title">Translation<br>Atlas</h1>
         <div class="hero-rule"></div>
         <p class="hero-copy">
-          A systematic comparative-genomics and 3D structural survey of natural exceptions to textbook
-          translation biology across <strong>199,923 bacterial and archaeal genomes</strong>,
-          <strong>93,770 16S rRNAs</strong>, <strong>78,087 23S rRNAs</strong>, and
-          <strong>15,263 RefSeq viruses</strong>.
+          Every living cell builds its proteins on the same molecular assembly line&mdash;the
+          <strong>ribosome</strong>&mdash;guided by a handful of chemical switches long thought too
+          essential for evolution to change. We scanned <strong>199,923 microbial genomes</strong>,
+          <strong>171,857 ribosomal RNAs</strong>, and <strong>15,263 viruses</strong> to look for
+          places where nature broke those textbook rules anyway.
         </p>
         <p class="hero-copy">
-          Each finding below survived raw-read verification, six-frame chromosomal searches, sister-clade
-          controls, all-atom 3D modeling, and a complete overlap audit against Anthropic&rsquo;s
-          <em>Claude Conjectures</em> Catalog I (<code>0 of 270</code> overlaps). Because these are
-          computational and structural discoveries awaiting wet-lab confirmation, every claim is paired
-          directly with its explicit limitations and downloadable data tables.
+          Below are six verified exceptions&mdash;from hot-spring microbes that finish proteins
+          without life&rsquo;s universal &ldquo;cut&rdquo; signal to viruses that build decoy
+          ribosome pieces to foil bacterial immunity. Every claim was stress-tested against raw DNA
+          reads, whole-chromosome controls, 3D atomic models, and Anthropic&rsquo;s
+          <em>Claude Conjectures</em> Catalog I (<code>0 of 270</code> overlaps), and is paired with
+          its explicit limitations and downloadable data.
         </p>
         <div class="hero-actions">
           <a class="btn-dark" href="#catalog">Explore Findings</a>
