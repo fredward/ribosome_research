@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding III — Extreme acidophilic archaea replace catalytic His223 in Fibrillarin to avoid acid protonation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+  <div class="topbar-left">
+    <a class="topbar-brand" href="index.html">TRANSLATION ATLAS</a>
+    <span class="topbar-sep">/</span>
+    <span class="topbar-crumb">CATALOG I · FINDING III</span>
+  </div>
+  <nav class="topbar-right">
+    <a class="topbar-link " href="index.html#catalog">Catalog</a>
+    <a class="topbar-link " href="methods.html">Brief Methods</a>
+    <a class="topbar-pill" href="methods.html#transparency">Controls &amp; Debunks</a>
+  </nav>
+</header>
+
+  <div class="reader-grid">
+    <aside class="rail-left">
+      <div class="rail-sticky">
+        <ul class="toc-list">
+          <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
+          <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
+          <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
+          <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
+        </ul>
+        <div class="rail-label">Topics</div>
+        <div class="tag-row"><span class="tag">RNA modification</span><span class="tag">Archaea</span><span class="tag">Protein structure</span></div>
+        <div class="rail-label">All Findings</div>
+        <ul class="toc-list">
+          <li><a class="" href="finding-1.html"><span class="toc-num">I</span><span>Finding I</span></a></li><li><a class="" href="finding-2.html"><span class="toc-num">II</span><span>Finding II</span></a></li><li><a class="active" href="finding-3.html"><span class="toc-num">III</span><span>Finding III</span></a></li><li><a class="" href="finding-4.html"><span class="toc-num">IV</span><span>Finding IV</span></a></li><li><a class="" href="finding-5.html"><span class="toc-num">V</span><span>Finding V</span></a></li><li><a class="" href="finding-6.html"><span class="toc-num">VI</span><span>Finding VI</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="reader-main">
+      <div class="prev-next">
+        <a href="finding-2.html">&larr; Finding II</a>
+        <a href="finding-4.html">Finding IV &rarr;</a>
+      </div>
+
+      <h1 class="article-title">Extreme acidophilic archaea replace catalytic His223 in Fibrillarin to avoid acid protonation</h1>
+      <div class="title-rule"></div>
+
+      <section class="significance-box" aria-label="Significance if true">
+        <div class="sig-header">
+          <span class="sig-label">Significance if true</span>
+          <button class="sig-toggle" aria-expanded="true" title="Collapse or expand">&times;</button>
+        </div>
+        <p class="sig-body">Fibrillarin (<code>Nop1</code> in yeast, <code>FBL</code> in humans) is the box C/D ribonucleoprotein methyltransferase responsible for site-specific <code>2'-O</code>-methylation of ribosomal RNA across eukaryotes and archaea, relying on a conserved four-residue active site (<code>K–D–K–H</code>). Finding that <code>58 of 59</code> archaeal exceptions to this catalytic tetrad belong to a single crown clade of extreme acidophiles (<em>Picrophilus</em>, <em>Ferroplasma</em>, <em>Acidiplasma</em>, <em>Oxyplasma</em>, and relatives)—whose cytoplasmic pH drops as low as <code>4.6</code>—points to a direct acid-base constraint on enzyme evolution. Because histidine (<code>pKa ~6.5</code>) becomes <code>98%</code> positively charged at intracellular pH <code>4.6</code> while sitting <code>3.5 Å</code> from catalytic <code>Lys60 (+1)</code>, replacing <code>His223</code> with permanently neutral asparagine or threonine (<code>K–D–K–N/T</code>) provides a clean chemical mechanism for pH-invariant RNA methylation in the most acidic cytoplasm known in biology.</p>
+      </section>
+
+      <section id="summary" class="summary-prose">
+        <p>Across <code>8,129</code> archaeal genomes encoding Fibrillarin in GTDB R232, the first three catalytic-tetrad residues (<code>Lys60</code>, <code>Asp153</code>, and <code>Lys182</code> in <em>Sulfolobus solfataricus</em> numbering, PDB <code>3PLA</code>; Lin et al., 2011) remain universally conserved, while the fourth residue (<code>His223</code>) is replaced in only <code>59</code> non-singleton archaeal genomes. Fifty-eight of those <code>59</code> breakers—and <code>59 of 59</code> crown hyperacidophile genomes (<code>54</code> <code>K–D–K–N</code> and <code>5</code> <code>K–D–K–T</code>)—fall strictly inside the crown <em>Thermoplasmataceae</em> lineage (<em>Picrophilus</em>, <em>Ferroplasma</em>, <em>Acidiplasma</em>, <em>Oxyplasma</em>, <em>Thermogymnomonas</em>, and sister acidophile genera), whose cultured members thrive near external pH <code>0.7</code> and maintain an internal cytoplasmic pH of <code>4.6–5.5</code> (Fütterer et al., 2004). By contrast, all <code>32 of 32</code> basal moderate-acidophile relatives in the same family (<em>Thermoplasma</em> <code>5 of 5</code>, <em>Cuniculiplasma</em> <code>17 of 17</code>, and three basal genera <code>10 of 10</code>; internal pH <code>~5.6–6.5</code>) retain <code>100%</code> canonical <code>K–D–K–H</code>. All-atom modeling on the RNA-bound <code>3PLA</code> crystal structure shows that protonated <code>HisH+ (+1)</code> sits <code>3.5 Å</code> from <code>Lys60 (+1)</code>, whereas neutral <code>Asn223</code> (<code>H223N</code>) fits with zero steric clashes and forms <code>3.6 Å</code> and <code>3.5 Å</code> polar contacts to substrate RNA <code>A3 2'-OH</code> and <code>Lys60</code>, respectively. Independently, our screen reveals that two archaeal clades—including <code>66 of 66</code> thermophilic <code>ANME-1c</code> archaea (not noted in Laso-Pérez et al., 2023) and <em>Pacearchaeales</em> (contrasting with <em>Nanoarchaeum equitans</em>, Randau, 2012)—delete Fibrillarin and <code>Nop5</code> altogether. Auditing all <code>270</code> entries of Anthropic's <em>Claude Conjectures</em> Catalog I confirms <code>0 of 270</code> overlap with either the acidophile <code>K–D–K–N/T</code> switch or archaeal box C/D loss.</p>
+      </section>
+
+      <figure id="figure1" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding3_acidophile_fibrillarin_fig1.png" alt="Figure 1 for Finding III">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 1</div>
+          <div class="fig-text">Extreme acidophiles replace catalytic <code>His223</code> in Fibrillarin with neutral <code>Asn</code> or <code>Thr</code> to escape acid protonation. <strong>a</strong>, Left, in neutral and moderate-acid archaea (<code>K–D–K–H</code>), uncharged <code>His223</code> sits <code>3.5 Å</code> from catalytic <code>Lys60 (+1)</code> (<code>seen</code>, PDB <code>3PLA</code>) and hydrogen-bonds target RNA (<code>3.1 Å</code>). Right, at the cytoplasmic pH <code>4.6</code> of <em>Picrophilus</em>, <code>His223</code> is predicted to protonate to <code>98%</code> <code>HisH+ (+1)</code>, creating a <code>+1 / +1</code> electrostatic clash with <code>Lys60</code> (<code>proposed</code>, dashed). Crown <em>Thermoplasmataceae</em> (<code>58 of 59</code> archaeal breakers, <code>seen</code>) substitute permanently neutral <code>Asn</code> or <code>Thr</code>, proposed to restore pH-invariant polar contacts (<code>3.5–3.6 Å</code>) to both RNA and <code>Lys60</code> (<code>proposed</code>). <strong>b</strong>, Cladogram of <em>Thermoplasmataceae</em> paired with the four-column catalytic-tetrad alignment. Outgroups (<em>Human</em>, <em>Sulfolobus</em>) and basal moderate acidophiles (<code>32 of 32</code>, slate) keep <code>K–D–K–H</code>; all <code>59 of 59</code> crown hyperacidophiles (terracotta) swap <code>His223</code> to <code>Asn</code> (<code>54</code>) or <code>Thr</code> (<code>5</code>) while keeping <code>Lys60</code>, <code>Asp153</code>, and <code>Lys182</code> invariant. <strong>c</strong>, Henderson–Hasselbalch protonation curve contrasting <code>His223</code> (<code>pKa 6.5</code>, <code>98%</code> charged at shaded pH <code>4.6</code>) against neutral <code>Asn/Thr</code> (<code>0%</code> charged at all pH), paired with the clash-free <code>H223N</code> active-site model on PDB <code>3PLA</code> and a note on independent box C/D deletion in <code>66 of 66</code> <code>ANME-1c</code> archaea.</div>
+        </figcaption>
+      </figure>
+
+      <section id="evidence">
+        <div class="section-bar">
+          <h2>Supporting evidence</h2>
+          <button class="accordion-all-btn">OPEN ALL</button>
+        </div>
+        
+        <details class="evidence-item" open>
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">01</span>The <code>His223 → Asn/Thr</code> switch maps cleanly onto the crown hyperacidophile transition in <em>Thermoplasmataceae</em></span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>Across <code>8,129</code> archaeal genomes with Fibrillarin, <code>58 of 59</code> non-singleton <code>His223</code> replacements lie within a single monophyletic crown clade of <em>Thermoplasmataceae</em>. Basal moderate acidophiles in the same family keep <code>100%</code> canonical <code>K–D–K–H</code> (<em>Thermoplasma</em> <code>5 of 5</code>, <em>Cuniculiplasma</em> <code>17 of 17</code>, three basal genera <code>10 of 10</code>; total <code>32 of 32</code>), whereas <code>100%</code> of crown hyperacidophiles—including six RefSeq reference genomes (<em>Picrophilus oshimae</em> <code>RS_GCF_900176435.1</code>, <em>Ferroplasma acidiphilum</em> <code>RS_GCF_002078355.1</code>, <em>Acidiplasma aeolicum</em> <code>RS_GCF_001402945.1</code>, <em>Oxyplasma meridianum</em> <code>RS_GCF_038024865.1</code>, plus two additional RefSeq <em>Ferroplasma</em> assemblies)—carry <code>K–D–K–N</code> (<code>54</code> genomes) or <code>K–D–K–T</code> (<code>5</code> genomes in <code>JACWAH01</code> and <code>WAQW01</code>), while preserving full-length Fibrillarin, <code>Nop5</code>, and <code>L7Ae</code>.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Because the <code>His223 → Asn</code> replacement occurred once at the base of the crown hyperacidophile clade (with a subsequent <code>Asn → Thr</code> branch in <code>JACWAH01</code>/<code>WAQW01</code>), phylogeny and extreme acidophily are deeply confounded. Phylogenetic mapping alone cannot exclude a single neutral founding substitution that later became entrenched by epistatic mutations elsewhere in the enzyme.</p>
+            </div>
+          </div>
+        </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">02</span>Active-site geometry in PDB <code>3PLA</code> explains why only <code>His223</code> changes while <code>Lys60</code>, <code>Asp153</code>, and <code>Lys182</code> remain invariant</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>In the crystal structure of <em>Sulfolobus solfataricus</em> box C/D RNP bound to guide RNA, substrate RNA, and <code>SAH</code> (PDB <code>3PLA</code>, <code>2.95 Å</code>), the <code>His223</code> imidazole <code>ND1</code> atom sits <code>3.47 Å</code> from the positively charged <code>NZ</code> amine of <code>Lys60</code>, while <code>NE2</code> donates a <code>3.12 Å</code> hydrogen bond to substrate RNA <code>A3 2'-OH</code>. At <em>Picrophilus</em> intracellular pH <code>4.6</code>, an exposed or mildly perturbed histidine (<code>pKa 6.0–6.5</code>) shifts to <code>96%–99%</code> cationic <code>HisH+ (+1)</code>, placing two positive charges <code>3.5 Å</code> apart. All-atom rotamer modeling shows that <code>H223N</code> (<code>0</code> steric clashes) replaces the titratable imidazole with a permanently neutral amide forming a <code>3.61 Å</code> contact to <code>A3 2'-OH</code> and a <code>3.48 Å</code> polar interaction with <code>Lys60</code>, while <code>H223T</code> (<code>0</code> clashes) anchors the local loop via <code>Lys221:O</code> (<code>3.34 Å</code>).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>The true microscopic <code>pKa</code> of <code>His223</code> inside the buried <em>Picrophilus</em> active site has not been measured; proximity to cationic <code>Lys60 (+1)</code> itself lowers the histidine <code>pKa</code> relative to free solution, which could partially blunt protonation at pH <code>4.6</code>. Direct pH-rate profiles comparing wild-type <em>Picrophilus</em> Fibrillarin (<code>Asn223</code>) against the reverse mutant (<code>N223H</code>) across pH <code>4.5–7.5</code> are required to test the acid-adaptation hypothesis directly.</p>
+            </div>
+          </div>
+        </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">03</span>Two archaeal clades independently delete the entire box C/D methylation complex</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>Whereas hyperacidophiles remodel Fibrillarin while retaining <code>Nop5</code> and <code>L7Ae</code>, genomic searches across all <code>10,122</code> archaea identify complete loss of both Fibrillarin and <code>Nop5</code> in <code>66 of 66</code> thermophilic <code>ANME-1c</code> archaea and across <em>Pacearchaeales</em> (in contrast to <em>Nanoarchaeum equitans</em>, which retains box C/D sRNAs; Randau, 2012). This confirms that archaeal lineages resolve selective pressure on RNA <code>2'-O</code>-methylation through two opposite routes: active-site remodeling or wholesale loss of the box C/D guide machinery.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Loss of detectable Fibrillarin and <code>Nop5</code> homologs does not prove that <code>ANME-1c</code> ribosomes completely lack <code>2'-O</code>-methylation; standalone, guide-independent rRNA methyltransferases (such as <code>RlmE</code>/<code>FtsJ</code>-family enzymes) could compensate at key active-site positions. Direct nanopore or mass-spectrometric RNA modification mapping of <code>ANME-1c</code> rRNA is needed to determine the residual methylation landscape.</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section id="methods">
+        <div class="section-bar">
+          <h2>Brief methods</h2>
+          <a class="accordion-all-btn" href="methods.html" style="text-decoration:none;">FULL PIPELINE &rarr;</a>
+        </div>
+        <table class="method-table">
+          <tbody>
+            <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes (8,129 true Fibrillarins); 6 cultured hyperacidophile RefSeq genomes; PDB 3PLA (2.95 Å, Sulfolobus box C/D RNP + RNA + SAH).</td></tr>
+<tr><th>Screening</th><td>Pfam Fibrillarin, Nop5, L7Ae, and FtsJ/RlmE profiles across all archaea; full four-residue catalytic-tetrad (K60–D153–K182–H223) extraction.</td></tr>
+<tr><th>Adversarial controls</th><td>Filtered out divergent Class-I methyltransferase cross-hits; contrasted 59/59 crown hyperacidophiles against 32/32 basal moderate-acidophile Thermoplasmataceae; verified box C/D deletion via six-frame TBLASTN and contrasted against Nanoarchaeum equitans (Randau, 2012).</td></tr>
+<tr><th>3D modeling</th><td>Dunbrack rotamer and electrostatic analysis on PDB 3PLA comparing His223 (96–99% HisH+ at pH 4.6, 3.47 Å from Lys60) against clash-free neutral H223N and H223T.</td></tr>
+<tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026; #261 addresses marine algal mRNA-targeting snoRNAs).</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="data">
+        <div class="section-bar">
+          <h2>Data &amp; reproducibility</h2>
+        </div>
+        <ul class="data-list">
+          <li>*<em>Verified </em>Thermoplasmataceae<em> Fibrillarin table (<code>97</code> entries, including RefSeq assemblies):</em>* <a href="assets/tables/thread3_acidophile_fibrillarin.csv"><code>assets/tables/thread3_acidophile_fibrillarin.csv</code></a></li>
+<li><strong>Cultured hyperacidophile RefSeq references:</strong> <em>Picrophilus oshimae</em> (<code>RS_GCF_900176435.1</code>, <code>K–D–K–N</code>), <em>Ferroplasma acidiphilum</em> (<code>RS_GCF_002078355.1</code>, <code>K–D–K–N</code>), <em>Acidiplasma aeolicum</em> (<code>RS_GCF_001402945.1</code>, <code>K–D–K–N</code>), <em>Oxyplasma meridianum</em> (<code>RS_GCF_038024865.1</code>, <code>K–D–K–N</code>)</li>
+<li><strong>Moderate-acidophile RefSeq controls:</strong> <em>Thermoplasma acidophilum</em> (<code>RS_GCF_000195915.1</code>, <code>K–D–K–H</code>), <em>Cuniculiplasma divulgatum</em> (<code>RS_GCF_900083515.1</code>, <code>K–D–K–H</code>)</li>
+<li><strong>Experimental structural template:</strong> PDB <code>3PLA</code> (<em>Sulfolobus solfataricus</em> box C/D RNP + RNA + SAH, <code>2.95 Å</code>); modeling script <code>../scripts/analyze_e5_full.py</code></li>
+<li><strong>Figure source files:</strong> <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.png"><code>finding3_acidophile_fibrillarin_fig1.png</code></a> and <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg"><code>finding3_acidophile_fibrillarin_fig1.svg</code></a></li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="rail-right">
+      <div class="rail-sticky">
+        <div class="rail-label">Download &amp; Share</div>
+        <a class="rail-btn" href="assets/tables/thread3_acidophile_fibrillarin.csv" download><span>CSV: acidophile_fib</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
+        <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
+        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding III: Extreme acidophilic archaea replace catalytic His223 in Fibrillarin to avoid acid protonation. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
+
+        <div class="rail-label">Provenance</div>
+        <ul class="rail-meta" style="padding-left:16px;">
+          <li>December 2026</li>
+          <li>Computational &amp; 3D structural</li>
+          <li>0 / 270 overlap with Claude Conjectures</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="fig-modal" role="dialog" aria-modal="true">
+    <div class="modal-img-wrap">
+      <button class="modal-close">CLOSE</button>
+      <img id="fig-modal-img" src="" alt="">
+    </div>
+  </div>
+
+  <!-- Thread Modal -->
+  <div class="modal-backdrop" id="thread-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close">CLOSE</button>
+      <div class="section-eyebrow">Finding III &middot; Copy-Paste Thread</div>
+      <h3 style="font-family:var(--serif);font-weight:400;margin:0 0 14px;">Calm X / Bluesky Thread (&le;280 chars)</h3>
+      <button class="btn-dark" id="copy-thread-btn" style="margin-bottom:18px;cursor:pointer;">Copy All Posts</button>
+      
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 1 / 7</span><span>258 chars</span></div>
+          <div class="thread-post-body">From humans to yeast to archaea, the RNA methyltransferase Fibrillarin relies on a conserved four-residue active site: K–D–K–H. Across 8,129 archaeal genomes, 58 of the 59 exceptions that drop catalytic His223 belong to a single clade of extreme acidophiles.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 2 / 7</span><span>260 chars</span></div>
+          <div class="thread-post-body">Picrophilus (Fütterer et al., 2004) grows in hot springs near pH 0.7 and maintains an internal cytoplasmic pH of 4.6—the most acidic cell interior known in biology. Its crown sisters Ferroplasma, Acidiplasma, and Oxyplasma also run near internal pH 5.0 to 5.5.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 3 / 7</span><span>257 chars</span></div>
+          <div class="thread-post-body">Across the Thermoplasmataceae tree, the switch is sharp. All 32 of 32 basal moderate acidophiles (Thermoplasma 5/5, Cuniculiplasma 17/17, and three basal genera) keep canonical K–D–K–H. All 59 of 59 crown hyperacidophiles swap His223 to Asn (54) or Thr (5).</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 4 / 7</span><span>259 chars</span></div>
+          <div class="thread-post-body">Why does only His223 change while Lys60, Asp153, and Lys182 remain untouched? In the RNA-bound crystal structure (PDB 3PLA; Lin et al., 2011), neutral His223 sits just 3.5 Å from positively charged Lys60 (+1) while forming a 3.1 Å hydrogen bond to target RNA.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 5 / 7</span><span>259 chars</span></div>
+          <div class="thread-post-body">At intracellular pH 4.6, a typical histidine (pKa 6.5) protonates to 98% positive HisH+ (+1), placing two positive charges 3.5 Å apart. Modeling H223N on PDB 3PLA shows neutral Asn fits with zero clashes and keeps 3.5 to 3.6 Å polar contacts to Lys60 and RNA.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 6 / 7</span><span>238 chars</span></div>
+          <div class="thread-post-body">In parallel, two other archaeal clades drop the entire box C/D system rather than remodeling it: 66 of 66 thermophilic ANME-1c archaea and Pacearchaeales delete both Fibrillarin and Nop5 (unlike Nanoarchaeum equitans, which retains them).</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 7 / 7</span><span>263 chars</span></div>
+          <div class="thread-post-body">Important caveat: because His223 → Asn maps to a single clade origin, phylogeny and pH are linked; measuring pH-rate curves for Picrophilus Fibrillarin vs an N223H mutant will test the hypothesis directly. Full data are open in thread3_acidophile_fibrillarin.csv.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">COPIED</div>
+  <footer class="footer">
+    TRANSLATION ATLAS &middot; FINDING III &middot; <a href="index.html">BACK TO CATALOG</a> &middot; <a href="methods.html">BRIEF METHODS</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

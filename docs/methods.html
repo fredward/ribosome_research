@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brief Methods &amp; Transparency — Translation Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+  <div class="topbar-left">
+    <a class="topbar-brand" href="index.html">TRANSLATION ATLAS</a>
+    <span class="topbar-sep">/</span>
+    <span class="topbar-crumb">BRIEF METHODS &amp; CONTROLS</span>
+  </div>
+  <nav class="topbar-right">
+    <a class="topbar-link " href="index.html#catalog">Catalog</a>
+    <a class="topbar-link active" href="methods.html">Brief Methods</a>
+    <a class="topbar-pill" href="methods.html#transparency">Controls &amp; Debunks</a>
+  </nav>
+</header>
+
+  <div class="reader-grid">
+    <aside class="rail-left">
+      <div class="rail-sticky">
+        <ul class="toc-list">
+          <li><a class="active" href="#overview"><span class="toc-num">01</span><span>Screen scale</span></a></li>
+          <li><a href="#pipeline"><span class="toc-num">02</span><span>Validation pipeline</span></a></li>
+          <li><a href="#transparency"><span class="toc-num">03</span><span>Debunked artifacts</span></a></li>
+          <li><a href="#overlap"><span class="toc-num">04</span><span>Novelty &amp; overlap</span></a></li>
+          <li><a href="#reproduce"><span class="toc-num">05</span><span>Reproducibility</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="reader-main">
+      <div class="prev-next">
+        <a href="index.html#catalog">&larr; Back to Catalog</a>
+        <a href="finding-1.html">Finding I &rarr;</a>
+      </div>
+
+      <h1 class="article-title">Brief methods, controls, and debunked artifacts</h1>
+      <div class="title-rule"></div>
+
+      <section id="overview" class="summary-prose">
+        <p>
+          All six curated findings come from a unified, local-compute comparative genomics and structural
+          modeling survey executed against public GTDB R232, SILVA 138.2, NCBI RefSeq, SRA, and RCSB PDB
+          datasets. Rather than scanning a single gene family in isolation, we built linked SQLite atlases
+          spanning ribosomal RNAs, ribosomal proteins, translation factors, rRNA/tRNA modification enzymes,
+          and viral proteomes so every candidate mutation could be tested directly for co-evolving partners.
+        </p>
+
+        <table class="scale-table">
+          <thead>
+            <tr><th>Atlas Track</th><th>Dataset &amp; Scale</th><th>Primary Output</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Translation Factors &amp; Inteins</td><td>199,923 GTDB R232 proteomes (2.1M factor hits, 1.1M GTPases, 354k intein leads)</td><td>Release factors, aIF5A/DS, initiation factors, active-site alignments</td></tr>
+            <tr><td>Virosphere Translation</td><td>15,263 NCBI RefSeq viruses (722,823 proteins &times; 291 HMMs)</td><td>Viral bL12 chimeras, jumbo-phage anti-100S guilds, tRNA ligases</td></tr>
+            <tr><td>Ribosomal Proteins &amp; MTases</td><td>199,923 GTDB R232 proteomes &times; 71 RP, MTase &amp; protease HMMs</td><td>Fibrillarin tetrads, box C/D loss, bL12 epistasis, bL32/bL31/bridges</td></tr>
+            <tr><td>3-Domain + Prokaryotic 23S</td><td>95,278 SILVA 138.2 LSU + 78,087 GTDB R232 23S rRNAs</td><td>Copy-verified Domain V / PTC / A-loop / SRL / H69 atlas + 4-way joins</td></tr>
+            <tr><td>Prokaryotic 16S Decoding</td><td>93,770 GTDB R232 16S rRNAs (88,481 bacteria, 5,289 archaea)</td><td>Decoding center (C1054, U1498, C1402), h45 &times; KsgA, anti-SD tails</td></tr>
+            <tr><td>tRNA-Mod &amp; Quality Control</td><td>199,923 GTDB R232 proteomes &times; 99 tRNA-mod &amp; RQC/recycling HMMs</td><td>2.5M alignments: ABCE1 Fe-S dismantling, Pth His20 migration, MnmA</td></tr>
+            <tr><td>All-Atom 3D Mutagenesis</td><td>9 cryo-EM / X-ray PDB structures (1.2–3.88 &Aring;)</td><td>Dunbrack rotamer sweeps, clash/H-bond audits, ChimeraX models</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="pipeline">
+        <div class="section-bar"><h2>Validation pipeline</h2></div>
+        <table class="method-table">
+          <tbody>
+            <tr>
+              <th>HMM &amp; rRNA Alignment</th>
+              <td>Proteomes were streamed directly from GTDB R232 tarballs through <code>pyhmmer</code> against curated Pfam-A profiles (<code>E &le; 1e-5</code>) with full match-column extraction. rRNAs were extracted via <code>nhmmer</code> and aligned onto exact <em>E. coli</em> <code>7K00</code> coordinates using <code>hmmalign</code> (<code>RF02541</code>, <code>RF02540</code>, <code>RF00177</code>, <code>RF01959</code>), flagging multi-copy heterogeneity explicitly.</td>
+            </tr>
+            <tr>
+              <th>Six-Frame DNA &amp; Raw Reads</th>
+              <td>Every claimed gene loss (<code>DS</code>, <code>ABCE1</code>, <code>Pelota</code>, <code>PTH2</code>, <code>ArfB</code>, <code>Fibrillarin</code>, <code>Prp</code>, <code>Rrp</code>) and single-copy active-site breaker was re-checked with <code>BLASTP</code> and raw six-frame chromosomal <code>TBLASTN</code> to rule out annotation misses or fragmented paralogs. Cultured and single-cell flagship alleles (<em>Zestosphaera</em> <code>GGW</code>, <code>TSKHG</code>) were verified directly on raw bidirectional Illumina reads from NCBI SRA.</td>
+            </tr>
+            <tr>
+              <th>Phylogenetic Controls</th>
+              <td>Every trait enrichment was tested against closely related sister clades within the same family or order (and stratified across taxonomic ranks) to separate convergent evolution from single-clade phylogenetic hitchhiking.</td>
+            </tr>
+            <tr>
+              <th>3D Atomic Modeling</th>
+              <td>Active-site substitutions were modeled onto experimental cryo-EM and crystal structures (PDB <code>6D90</code>, <code>6XA1</code>, <code>5GAK</code>, <code>6OG7</code>, <code>7K00</code>, <code>1VQN</code>, <code>3PLA</code>, <code>2PTH</code>, <code>3VJR</code>) using backbone-dependent Dunbrack rotamer sweeps, van der Waals clash screening, H-bond geometry checks, and headless UCSF ChimeraX rendering.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="transparency">
+        <div class="section-bar"><h2>What we tested &amp; debunked</h2></div>
+        <p style="color:var(--ink-soft);margin-bottom:18px;">
+          To keep false positives out of the catalog, every lead underwent adversarial stress testing.
+          More than 21 apparent discoveries were explicitly refuted or retracted during this program, including:
+        </p>
+
+        <div class="debunk-card">
+          <h4>1. Conserved 16S–23S &ldquo;zombie&rdquo; pseudo-operons (DTJY01, UBA6077, Arsenophonus, Steffania)</h4>
+          <p>Apparent radical mutations across catalytic decoding bases (<code>G530A</code>, <code>G926A</code>, <code>C1054A</code>, <code>A1408G</code>) proved to be decaying minor-copy pseudogenes sitting alongside intact canonical 16S/23S operons that automated pipelines had selected as representatives.</p>
+        </div>
+        <div class="debunk-card">
+          <h4>2. All eight apparent bacterial 23S U2507–A2582 MAGs</h4>
+          <p>Auditing every hit against 12,666 SILVA references showed eukaryotic mitochondrial contigs, cross-phylum chimeras, and pseudogenes—establishing zero genuine bacterial clade flips across 65,216 bacterial 23S genomes.</p>
+        </div>
+        <div class="debunk-card">
+          <h4>3. Retraction of uL11 R65K as a universal bacterial sarcin–ricin loop law</h4>
+          <p>An association that appeared strong in an initial 2,128-genome screen collapsed under family-stratified testing at 65,216-genome scale and reversed direction in <em>Arenicellales</em>.</p>
+        </div>
+        <div class="debunk-card">
+          <h4>4. Genetic Code 25 (UGA &rarr; Gly) translation artifacts &amp; paralog traps</h4>
+          <p>Apparent <code>G &rarr; W</code> active-site substitutions in <em>Absconditabacterales</em> and <em>UBA6164</em> (<code>SmpB</code>, <code>TGT</code>, <code>TsaD</code>, <code>TrmD</code>) traced to Table 4 translation of Code-25 <code>UGA</code> codons. Separately, 496 <code>aVLRF-1</code> paralogs, 95 <code>VGTH</code> <code>aIF5A</code> paralogs, 14 short-HMM <code>Fer4_RLI</code> false negatives, bacterial <code>Ter</code>-operon <code>PELOTA_1</code> fusions, and archaeal <code>acVLRF1</code> <code>Balon</code> cross-hits were cleanly filtered out.</p>
+        </div>
+      </section>
+
+      <section id="overlap">
+        <div class="section-bar"><h2>Literature, bioRxiv &amp; Claude Conjectures audit</h2></div>
+        <p style="color:var(--ink-soft);">
+          All six findings were audited against peer-reviewed journals, <code>bioRxiv</code> preprints through December 2026,
+          scientific social media, and all <strong>270 conjectures</strong> of Anthropic&rsquo;s <em>Claude Conjectures</em>
+          Catalog I (<em>Genome Gazing</em>, Dec 17, 2026). Direct overlap with <em>Claude Conjectures</em> is
+          <strong>0 of 270</strong>. Adjacent complementary entries (<code>#68</code> phage 16S+bS21, <code>#219</code> nitroplast RlmH,
+          <code>#295</code> SRP-less uL29 divergence, <code>#291</code>/<code>#302</code> bacterial stop reassignments) and landmark prior
+          papers (Burroughs &amp; Aravind 2019; Sorokin, Makarova &amp; Koonin 2017; Nissley et al. 2023, 2025; Beck, Davis &amp; Laub
+          Nov 2026; Barthelme et al. 2007) are cited directly on each finding page.
+        </p>
+      </section>
+
+      <section id="reproduce">
+        <div class="section-bar"><h2>Reproducibility &amp; downloads</h2></div>
+        <table class="method-table">
+          <tbody>
+            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>.</td></tr>
+            <tr><th>Verified CSV Tables</th><td>All 9 lightweight CSV tables are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
+            <tr><th>License</th><td>MIT License. All figures, CSV tables, and screening scripts may be reused freely with attribution.</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <aside class="rail-right">
+      <div class="rail-sticky">
+        <div class="rail-label">Quick Navigation</div>
+        <a class="rail-btn" href="index.html#catalog"><span>All 6 Findings</span><span>&rarr;</span></a>
+        <a class="rail-btn" href="finding-1.html"><span>Start at Finding I</span><span>&rarr;</span></a>
+        <div class="rail-label">Summary Metrics</div>
+        <ul class="rail-meta" style="padding-left:16px;">
+          <li>199,923 GTDB R232 genomes</li>
+          <li>93,770 16S + 78,087 23S</li>
+          <li>15,263 RefSeq viruses</li>
+          <li>21+ artifacts purged</li>
+          <li>0 / 270 Claude Conjectures overlap</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    TRANSLATION ATLAS &middot; BRIEF METHODS &amp; TRANSPARENCY &middot; <a href="index.html">BACK TO CATALOG</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

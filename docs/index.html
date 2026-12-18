@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Translation Atlas — Natural Exceptions to Textbook Ribosome Biology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+  <div class="topbar-left">
+    <a class="topbar-brand" href="index.html">TRANSLATION ATLAS</a>
+    <span class="topbar-sep">/</span>
+    <span class="topbar-crumb">CATALOG I · 200,000 GENOMES</span>
+  </div>
+  <nav class="topbar-right">
+    <a class="topbar-link active" href="index.html#catalog">Catalog</a>
+    <a class="topbar-link " href="methods.html">Brief Methods</a>
+    <a class="topbar-pill" href="methods.html#transparency">Controls &amp; Debunks</a>
+  </nav>
+</header>
+
+  <section class="hero-split">
+    <div class="hero-left">
+      <div class="hero-inner">
+        <h1 class="hero-title">Translation<br>Atlas</h1>
+        <div class="hero-rule"></div>
+        <p class="hero-copy">
+          A systematic comparative-genomics and 3D structural survey of natural exceptions to textbook
+          translation biology across <strong>199,923 bacterial and archaeal genomes</strong>,
+          <strong>93,770 16S rRNAs</strong>, <strong>78,087 23S rRNAs</strong>, and
+          <strong>15,263 RefSeq viruses</strong>.
+        </p>
+        <p class="hero-copy">
+          Each finding below survived raw-read verification, six-frame chromosomal searches, sister-clade
+          controls, all-atom 3D modeling, and a complete overlap audit against Anthropic&rsquo;s
+          <em>Claude Conjectures</em> Catalog I (<code>0 of 270</code> overlaps). Because these are
+          computational and structural discoveries awaiting wet-lab confirmation, every claim is paired
+          directly with its explicit limitations and downloadable data tables.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-dark" href="#catalog">Explore Findings</a>
+          <a class="btn-ghost" href="methods.html">Brief Methods</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="cover-art"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometric ribosomal rosette illustration">
+  <rect width="400" height="400" fill="#FAF9F5"/>
+  <g transform="translate(200,200)">
+    <!-- Outer archival rings -->
+    <circle r="168" fill="none" stroke="#E4E1D8" stroke-width="1"/>
+    <circle r="142" fill="none" stroke="#CFCBC0" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle r="108" fill="#E4ECF2" fill-opacity="0.55" stroke="#4E7391" stroke-width="1.2"/>
+    <circle r="68" fill="#F7E1D8" fill-opacity="0.72" stroke="#D4663E" stroke-width="1.2"/>
+    <!-- 12 radial RNA stem-loop petals -->
+    <g stroke="#4E7391" stroke-width="1.2" fill="#E4ECF2" fill-opacity="0.65">
+      <ellipse cx="0" cy="-126" rx="18" ry="34"/>
+      <ellipse cx="0" cy="-126" rx="18" ry="34" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-126" rx="18" ry="34" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-126" rx="18" ry="34" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-126" rx="18" ry="34" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-126" rx="18" ry="34" transform="rotate(300)"/>
+    </g>
+    <!-- 6 alternating terracotta exception petals (dashed outer accent) -->
+    <g stroke="#D4663E" stroke-width="1.2" fill="#F7E1D8" fill-opacity="0.82">
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-122" rx="14" ry="30" transform="rotate(330)"/>
+    </g>
+    <!-- Inner catalytic pocket motif -->
+    <circle r="44" fill="#FDFCFA" stroke="#1F1E1C" stroke-width="1.1"/>
+    <circle r="24" fill="none" stroke="#D4663E" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="8" fill="#D4663E"/>
+    <circle cx="-30" cy="0" r="4.5" fill="#4E7391"/>
+    <circle cx="30" cy="0" r="4.5" fill="#4E7391"/>
+    <circle cx="0" cy="-30" r="4.5" fill="#4E7391"/>
+    <circle cx="0" cy="30" r="4.5" fill="#4E7391"/>
+  </g>
+</svg></div>
+      <div class="cover-meta">
+        <div class="cover-kicker">Catalog I &middot; Translation Biology</div>
+        <h2 class="cover-name">Ribosome Exceptions</h2>
+        <p class="cover-date">December 2026</p>
+        <div class="cover-stats">
+          <span>6 Curated Findings</span>
+          <span>21+ Artifacts Purged</span>
+          <span>0 / 270 Overlap</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="catalog-wrap" id="catalog">
+    <div class="section-eyebrow">Catalog I &middot; Six Curated Findings</div>
+    <h2 class="section-heading">Natural exceptions to universal translation rules</h2>
+
+    <div class="filter-bar">
+      <div class="filter-pills"><button class="filter-pill active" data-topic="all">All (6)</button><button class="filter-pill" data-topic="release factors">Release factors</button><button class="filter-pill" data-topic="ribosome rna">Ribosome RNA</button><button class="filter-pill" data-topic="phages">Phages</button><button class="filter-pill" data-topic="rna modification">RNA modification</button><button class="filter-pill" data-topic="ribosome recycling">Ribosome recycling</button><button class="filter-pill" data-topic="archaea">Archaea</button><button class="filter-pill" data-topic="bacteria">Bacteria</button></div>
+      <input id="catalog-search" class="search-input" type="search" placeholder="Filter by gene, clade, motif..." aria-label="Filter findings">
+    </div>
+
+    <div class="finding-list">
+      
+        <a class="finding-row" href="finding-1.html" data-topics="release factors,archaea,protein structure,inteins">
+          <div>
+            <div class="finding-num">Finding I</div>
+            <h3 class="finding-row-title">Sole-copy archaeal release factors replace the universal GGQ catalytic motif with a relocated glutamine</h3>
+            <p class="finding-row-hook">278 sole-copy archaea across eight phyla—including cultured 82 °C Zestosphaera tikiterensis—replace GGQ with bulky residues plus a relocated +2&#x27; glutamine, alongside the first 402 release-factor inteins.</p>
+            <div class="tag-row"><span class="tag">Release factors</span><span class="tag">Archaea</span><span class="tag">Protein structure</span><span class="tag">Inteins</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding1_non_ggq_arf1_fig1.png" alt="Figure 1 preview for Finding I" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+        <a class="finding-row" href="finding-2.html" data-topics="phages,release factors,ribosome hibernation,bacteria">
+          <div>
+            <div class="finding-num">Finding II</div>
+            <h3 class="finding-row-title">Phages encode anchor-free bL12 stalk decoys and a four-gene anti-100S translation rescue kit</h3>
+            <p class="finding-row-hook">0 of 31 viral bL12 proteins keep the ribosome anchor yet conserve all six docking residues—including 14/15 Pseudomonas phages fusing dead RF-1(GGM) to bL12, mirroring bacterial Retron-Eco9—alongside a 4-gene jumbo-phage anti-100S rescue kit.</p>
+            <div class="tag-row"><span class="tag">Phages</span><span class="tag">Release factors</span><span class="tag">Ribosome hibernation</span><span class="tag">Bacteria</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding2_phage_counterdefense_fig1.png" alt="Figure 1 preview for Finding II" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+        <a class="finding-row" href="finding-3.html" data-topics="rna modification,archaea,protein structure">
+          <div>
+            <div class="finding-num">Finding III</div>
+            <h3 class="finding-row-title">Extreme acidophilic archaea replace catalytic His223 in Fibrillarin to avoid acid protonation</h3>
+            <p class="finding-row-hook">58 of 59 archaeal breakers of Fibrillarin&#x27;s catalytic K–D–K–H tetrad fall in crown hyperacidophiles (cytoplasmic pH 4.6), swapping titratable His223 to neutral Asn/Thr, while 66/66 ANME-1c archaea delete box C/D altogether.</p>
+            <div class="tag-row"><span class="tag">RNA modification</span><span class="tag">Archaea</span><span class="tag">Protein structure</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding3_acidophile_fibrillarin_fig1.png" alt="Figure 1 preview for Finding III" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+        <a class="finding-row" href="finding-4.html" data-topics="rna modification,archaea,protein structure">
+          <div>
+            <div class="finding-num">Finding IV</div>
+            <h3 class="finding-row-title">Three archaeal phyla replace the hypusine lysine of aIF5A with unmodified arginine</h3>
+            <p class="finding-row-hook">Three independent DPANN archaeal phyla surgically excise deoxyhypusine synthase (DS) and swap aIF5A Lys51 for unmodified Arg51—the shortest residue able to bridge P-tRNA and 25S rRNA—while purging triple-prolines 2.8-fold.</p>
+            <div class="tag-row"><span class="tag">RNA modification</span><span class="tag">Archaea</span><span class="tag">Protein structure</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding4_hypusine_free_aif5a_fig1.png" alt="Figure 1 preview for Finding IV" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+        <a class="finding-row" href="finding-5.html" data-topics="ribosome rna,release factors,bacteria,archaea">
+          <div>
+            <div class="finding-num">Finding V</div>
+            <h3 class="finding-row-title">Single ribosomal RNA letter flips drive release-factor co-evolution across both subunits</h3>
+            <p class="finding-row-hook">Bacterial 23S U2555→C across 8 phyla drives both RF1 and RF2 to swap Tyr244→Met (forming a 3.3 Å sulfur H-bond), while archaeal Iainarchaeales 16S C1054→U locks in aRF1 NIKS-P and YWCD—paired with a universal 2507–2582 minor-groove rule.</p>
+            <div class="tag-row"><span class="tag">Ribosome RNA</span><span class="tag">Release factors</span><span class="tag">Bacteria</span><span class="tag">Archaea</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding5_rrna_rf_coevolution_fig1.png" alt="Figure 1 preview for Finding V" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+        <a class="finding-row" href="finding-6.html" data-topics="ribosome recycling,archaea,bacteria,protein structure">
+          <div>
+            <div class="finding-num">Finding VI</div>
+            <h3 class="finding-row-title">Four-stage dismantling of archaeal ABCE1 iron-sulfur clusters and active-site histidine migration in bacterial Pth</h3>
+            <p class="finding-row-hook">Archaeal ribosome splitter ABCE1 steps from canonical 8-Cys to Cluster-II-deleted 4-Cys, to iron-sulfur-free 0-Cys (4/4 complete RefSeq Nanosalinaceae), to complete deletion (Micrarchaeales)—alongside active-site histidine migration in sole-copy bacterial Pth.</p>
+            <div class="tag-row"><span class="tag">Ribosome recycling</span><span class="tag">Archaea</span><span class="tag">Bacteria</span><span class="tag">Protein structure</span></div>
+          </div>
+          <div class="finding-thumb">
+            <img src="assets/figures/finding6_abce1_and_pth_fig1.png" alt="Figure 1 preview for Finding VI" loading="lazy">
+          </div>
+          <div class="finding-arrow" aria-hidden="true">&rarr;</div>
+        </a>
+    </div>
+
+    <section class="methods-strip">
+      <div>
+        <div class="section-eyebrow">Methods &amp; Transparency</div>
+        <h3>Hostile validation before claiming novelty</h3>
+        <p>
+          Large-scale genomic screens produce convincing artifacts unless attacked adversarially.
+          Every hit in this catalog passed six-frame DNA verification, raw Illumina read checks where
+          available, experimental 3D structure mapping, and literature/preprint auditing—while
+          <strong>21+ apparent discoveries</strong> (including zombie rRNA pseudo-operons, Code-25
+          translation artifacts, and paralog traps) were explicitly retracted and logged.
+        </p>
+        <a class="btn-ghost" href="methods.html">Read Brief Methods &amp; Debunk Log &rarr;</a>
+      </div>
+      <div class="mini-metrics">
+        <div class="mini-metric"><div class="val">199,923</div><div class="lbl">GTDB R232 Proteomes</div></div>
+        <div class="mini-metric"><div class="val">171,857</div><div class="lbl">Prokaryotic 16S &amp; 23S</div></div>
+        <div class="mini-metric"><div class="val">15,263</div><div class="lbl">RefSeq Viral Genomes</div></div>
+        <div class="mini-metric"><div class="val">9 PDBs</div><div class="lbl">1.2–3.9 &Aring; 3D Templates</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    TRANSLATION ATLAS &middot; OPEN COMPARATIVE GENOMICS &amp; 3D STRUCTURAL SURVEY &middot; MIT LICENSE &middot; DECEMBER 2026
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

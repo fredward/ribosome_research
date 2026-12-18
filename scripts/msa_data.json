@@ -1,0 +1,366 @@
+{
+  "thread1": {
+    "sulfolobus": {
+      "acc": "RS_GCF_000012285.1",
+      "gene_id": "NC_007181.1_962",
+      "tax": "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Sulfolobales;f__Sulfolobaceae;g__Sulfolobus;s__Sulfolobus acidocaldarius",
+      "window": "FVPGKHMMGGQSQRRIERII",
+      "motif": "GGQSQ"
+    },
+    "basal_zesto": {
+      "acc": "GB_GCA_038844925.1",
+      "gene_id": "JAWBQY010000001.1_23",
+      "tax": "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Sulfolobales;f__NBVN01;g__DTCV01;s__DTCV01 sp038844925",
+      "window": "YVPGKHGKGGQSQRRYDRII",
+      "motif": "GGQSQ"
+    },
+    "aenig_ggm": {
+      "acc": "GB_GCA_018920185.1",
+      "gene_id": "JAHLMT010000001.1_286",
+      "tax": "d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__CG10238-14;f__SCSR01;g__JACOWB01;s__JACOWB01 sp018920185",
+      "window": "TVPGKAIKGGMSQVRYDRIR",
+      "motif": "GGMSQ"
+    },
+    "aenig_ggw": {
+      "acc": "GB_GCA_002789635.1",
+      "gene_id": "PFTQ01000008.1_1",
+      "tax": "d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__CG10238-14;f__CG10238-14;g__CG10238-14;s__CG10238-14 sp002789635",
+      "window": "MVPGKTAAGGWSQMRYLRIR",
+      "motif": "GGWSQ"
+    },
+    "micr_ggs": {
+      "acc": "GB_GCA_038880755.1",
+      "gene_id": "JAVZRC010000012.1_17",
+      "tax": "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__CABMEP01;f__CABMEP01;g__DTQF01;s__DTQF01 sp038880755",
+      "window": "TGPSKSTKGGSSAARYQRFV",
+      "motif": "GGSSA"
+    },
+    "thermoplas_ggf": {
+      "acc": "GB_GCA_046537845.1",
+      "gene_id": "JBKHKA010000028.1_14",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Halarchaeoplasmatales;f__Halarchaeoplasmataceae;g__Natronoplasma;s__Natronoplasma sp046537845",
+      "window": "MVPSKHTKGGFSQQRFERRI",
+      "motif": "GGFSQ"
+    },
+    "zestosphaera": {
+      "acc": "GB_GCA_003056265.1",
+      "gene_id": "NBVN01000004.1_111",
+      "tax": "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Sulfolobales;f__NBVN01;g__Zestosphaera;s__Zestosphaera tikiterensis",
+      "window": "YIPGKHSKGGWSQRRYDRII",
+      "motif": "GGWSQ"
+    },
+    "nano_ggy": {
+      "acc": "GB_GCA_018302915.1",
+      "gene_id": "JAGVZB010000015.1_2",
+      "tax": "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__SCGC-AAA011-G17;f__GW2011-AR20;g__JAGVZC01;s__JAGVZC01 sp018302915",
+      "window": "DVPGKTTKGGYSQQRYARIR",
+      "motif": "GGYSQ"
+    }
+  },
+  "thread2_pseudo_chimeras": [
+    {
+      "prot_acc": "YP_010766385.1",
+      "org": "Pseudomonas phage Kremar",
+      "plen": 158,
+      "rf1": "GGM",
+      "l12": "VASKVLMIKTVRERAGCGLKEAKEAVDKM"
+    },
+    {
+      "prot_acc": "YP_010766557.1",
+      "org": "Pseudomonas phage M5.1",
+      "plen": 157,
+      "rf1": "GAGGMTV",
+      "l12": "IPNKVQMIKTVRERAGCGLKEAKEAVDRM"
+    },
+    {
+      "prot_acc": "YP_010768137.1",
+      "org": "Pseudomonas phage PE09",
+      "plen": 148,
+      "rf1": "GAGGMTV",
+      "l12": "YPGKVQMIKDVRQRVGCGLKEAKEAVDLY"
+    },
+    {
+      "prot_acc": "YP_010768315.1",
+      "org": "Pseudomonas phage PN09",
+      "plen": 148,
+      "rf1": "GAGGMTV",
+      "l12": "YPGKVQMIKDVRQRVGCGLKEAKEAVDLY"
+    },
+    {
+      "prot_acc": "YP_009222762.1",
+      "org": "Pseudomonas phage VCM",
+      "plen": 159,
+      "rf1": "GGM",
+      "l12": "VADKVRMIKEVREKSGFGLKESKDAVDKM"
+    },
+    {
+      "prot_acc": "YP_010767616.1",
+      "org": "Pseudomonas phage phiPsa267",
+      "plen": 130,
+      "rf1": "GAGGMTV",
+      "l12": "IPNKVMMIKNVREKVGCGLKEAKEAIDLY"
+    }
+  ],
+  "thread2_l12_sample": [
+    {
+      "prot_acc": "YP_010658619.1",
+      "org": "Dinoroseobacter phage vB_DshP-R7L",
+      "clade": "Standalone bL12-CTD phage",
+      "seq": "LTAPDQKINAIKVVRSVTGLGLREAKDFIEEQWIPALQGTITLKSQPQPDELDDVKKRLT"
+    },
+    {
+      "prot_acc": "YP_009286179.1",
+      "org": "Erwinia phage vB_EamP_Frozen",
+      "clade": "Schitoviridae (Enterobacterial)",
+      "seq": "QVILTDNSSNSLQKVAAIKLVRTVGNLGLKQAKDLLEQPVPAVILGGYDEKTAFTICQWLKEFGYKAD"
+    },
+    {
+      "prot_acc": "YP_010658825.1",
+      "org": "Kosakonia phage Kc283",
+      "clade": "Schitoviridae (Enterobacterial)",
+      "seq": "YDVLLTSFVEGNKVAVIKAIRVSTGSGLKESADLVNASKPVIIATSVTATKAQDIREQVLLAGGQVQ"
+    },
+    {
+      "prot_acc": "YP_009837912.1",
+      "org": "Pectobacterium phage Nepra",
+      "clade": "Schitoviridae (Enterobacterial)",
+      "seq": "YDVLLTSFVEGNKVAVIKAIRVSTGAGLKESTDLVNASKPVMIATSVTATKAQDIREQVLLAGGQVQ"
+    },
+    {
+      "prot_acc": "YP_009832922.1",
+      "org": "Pectobacterium phage phiA41",
+      "clade": "Schitoviridae (Enterobacterial)",
+      "seq": "YDVLLTDYLDGNKVAVIKAIRVTTGAGFRESADLVNASKPVMIATSVTAAKAQDIREQVLLAGGQVQL"
+    },
+    {
+      "prot_acc": "YP_009832377.1",
+      "org": "Pectobacterium phage vB_PatP_CB4",
+      "clade": "Schitoviridae (Enterobacterial)",
+      "seq": "YDVLLTSFVEGNKVAVIKAIRVSTGAGLKESADLVNASKPVMIATNVTATKAQDIREQVLLAGGQVQ"
+    },
+    {
+      "prot_acc": "YP_008853898.1",
+      "org": "Ralstonia phage RSB3",
+      "clade": "Standalone bL12-CTD phage",
+      "seq": "QLTGNNKVAQIKAIREATALGLKDAKDLVDHIHN"
+    },
+    {
+      "prot_acc": "YP_009218099.1",
+      "org": "Ralstonia phage RSJ5",
+      "clade": "Standalone bL12-CTD phage",
+      "seq": "ILKQQGSNKVAAIKAIREATALGLKEAKDIADRV"
+    },
+    {
+      "prot_acc": "YP_010107404.1",
+      "org": "Streptomyces phage Bmoc",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "QKHGTKRKIQVIKDVRNATGLGLKESKDIVDVYVTNLT"
+    },
+    {
+      "prot_acc": "YP_010107618.1",
+      "org": "Streptomyces phage Bmoc",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "QKHGTKRKIQVIKDVRNATGLGLKESKDIVDVYVTNLT"
+    },
+    {
+      "prot_acc": "YP_010103897.1",
+      "org": "Streptomyces phage Braelyn",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010104103.1",
+      "org": "Streptomyces phage Braelyn",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010104768.1",
+      "org": "Streptomyces phage Daubenski",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "IVVKHGSDRKIPVIKELRAMTGLGLKDTKDIVDDY"
+    },
+    {
+      "prot_acc": "YP_010104972.1",
+      "org": "Streptomyces phage Daubenski",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "IVVKHGSDRKIPVIKELRAMTGLGLKDTKDIVDDY"
+    },
+    {
+      "prot_acc": "YP_010101425.1",
+      "org": "Streptomyces phage EGole",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010101631.1",
+      "org": "Streptomyces phage EGole",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010103381.1",
+      "org": "Streptomyces phage Evy",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "IIVDRIGKDKKIQVIKELRNITGLGLKDTKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010103584.1",
+      "org": "Streptomyces phage Evy",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "IIVDRIGKDKKIQVIKELRNITGLGLKDTKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009225732.1",
+      "org": "Streptomyces phage Jay2Jay",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKELRNKTGLGLKDTKDIVDE"
+    },
+    {
+      "prot_acc": "YP_009225941.1",
+      "org": "Streptomyces phage Jay2Jay",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKELRNKTGLGLKDTKDIVDE"
+    },
+    {
+      "prot_acc": "YP_009610780.1",
+      "org": "Streptomyces phage NootNoot",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009610979.1",
+      "org": "Streptomyces phage NootNoot",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611001.1",
+      "org": "Streptomyces phage Paradiddles",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611195.1",
+      "org": "Streptomyces phage Paradiddles",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSHKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611216.1",
+      "org": "Streptomyces phage Peebs",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611419.1",
+      "org": "Streptomyces phage Peebs",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611442.1",
+      "org": "Streptomyces phage Samisti12",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_009611647.1",
+      "org": "Streptomyces phage Samisti12",
+      "clade": "Samistivirus (Streptomyces)",
+      "seq": "VREVGSNKKIQCIKQLREKTGLGLKDSKDIVDAY"
+    },
+    {
+      "prot_acc": "YP_010111725.1",
+      "org": "uncultured phage cr126_1",
+      "clade": "Crassvirales (Gut phage)",
+      "seq": "VIISNAGSDKLKVVKVVMETVNVSLKEAKDIVEGVPSRIQGLTKEVAAKFVSDLIGAGAMASI"
+    },
+    {
+      "prot_acc": "YP_010358975.1",
+      "org": "uncultured phage cr151_1",
+      "clade": "Crassvirales (Gut phage)",
+      "seq": "VIISNAGSDKLKVVKVVMETVNVSSKEAKDIVEGVPSRIQGLTKEVAAKFVSDLIGAGAMASI"
+    },
+    {
+      "prot_acc": "YP_010110179.1",
+      "org": "uncultured phage cr50_1",
+      "clade": "Crassvirales (Gut phage)",
+      "seq": "SYKLQAIKALKEITGMGLKEAKDTVDSGDYTIVQSKKSE"
+    }
+  ],
+  "thread3": {
+    "sulfolobus": {
+      "acc": "RS_GCF_000012285.1",
+      "tax": "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Sulfolobales;f__Sulfolobaceae;g__Sulfolobus;s__Sulfolobus acidocaldarius",
+      "tetrad": "K-D-K-H",
+      "k60": "FRSKLAG",
+      "d153": "VYVDIAQ",
+      "k182": "IAIKSRS",
+      "h223": "PYDKDHAMIVVK"
+    },
+    "ferroplasma": {
+      "acc": "RS_GCF_002078355.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Ferroplasma;s__Ferroplasma acidiphilum",
+      "tetrad": "K-D-K-N",
+      "k60": "RRSKLGA",
+      "d153": "IYQDIAQ",
+      "k182": "LIIKARA",
+      "h223": "PYDIGNYFVY.."
+    },
+    "acidiplasma": {
+      "acc": "RS_GCF_001402945.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Acidiplasma;s__Acidiplasma aeolicum",
+      "tetrad": "K-D-K-N",
+      "k60": "RRSKLAA",
+      "d153": "IYQDIAQ",
+      "k182": "LILKLKS",
+      "h223": "PFDSGNFL...."
+    },
+    "cuniculiplasma": {
+      "acc": "RS_GCF_900083515.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Cuniculiplasma;s__Cuniculiplasma divulgatum",
+      "tetrad": "K-D-K-H",
+      "k60": "KRSKLSA",
+      "d153": "IYQDISQ",
+      "k182": "FILKATS",
+      "h223": "NYHKGHFLLF.."
+    },
+    "jacwah_kdkt": {
+      "acc": "GB_GCA_021818715.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__JACWAH01;s__JACWAH01 sp021818715",
+      "tetrad": "K-D-K-T",
+      "k60": "KRSKLAA",
+      "d153": "IYQDISQ",
+      "k182": "LVLKIRS",
+      "h223": "PFHMNTFMLC.."
+    },
+    "thermoplasma": {
+      "acc": "RS_GCF_000195915.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Thermoplasma;s__Thermoplasma acidophilum",
+      "tetrad": "K-D-K-H",
+      "k60": "DRSKLAA",
+      "d153": "IYQDISQ",
+      "k182": "LVLKTRS",
+      "h223": "PYDTDHYLILVD"
+    },
+    "picrophilus": {
+      "acc": "RS_GCF_900176435.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Picrophilus;s__Picrophilus oshimae",
+      "tetrad": "K-D-K-N",
+      "k60": "RRSKLAA",
+      "d153": "IYQDIAQ",
+      "k182": "IKIKA--",
+      "h223": "PYDIGNYLVY.."
+    },
+    "oxyplasma": {
+      "acc": "RS_GCF_038024865.1",
+      "tax": "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Thermoplasmatales;f__Thermoplasmataceae;g__Oxyplasma;s__Oxyplasma meridianum",
+      "tetrad": "K-D-K-N",
+      "k60": "KRSKLSA",
+      "d153": "IYQDISQ",
+      "k182": "LIIKVRA",
+      "h223": "PFDKSNYLVY.."
+    }
+  }
+}

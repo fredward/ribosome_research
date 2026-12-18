@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding II — Phages encode anchor-free bL12 stalk decoys and a four-gene anti-100S translation rescue kit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+  <div class="topbar-left">
+    <a class="topbar-brand" href="index.html">TRANSLATION ATLAS</a>
+    <span class="topbar-sep">/</span>
+    <span class="topbar-crumb">CATALOG I · FINDING II</span>
+  </div>
+  <nav class="topbar-right">
+    <a class="topbar-link " href="index.html#catalog">Catalog</a>
+    <a class="topbar-link " href="methods.html">Brief Methods</a>
+    <a class="topbar-pill" href="methods.html#transparency">Controls &amp; Debunks</a>
+  </nav>
+</header>
+
+  <div class="reader-grid">
+    <aside class="rail-left">
+      <div class="rail-sticky">
+        <ul class="toc-list">
+          <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
+          <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
+          <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
+          <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
+        </ul>
+        <div class="rail-label">Topics</div>
+        <div class="tag-row"><span class="tag">Phages</span><span class="tag">Release factors</span><span class="tag">Ribosome hibernation</span><span class="tag">Bacteria</span></div>
+        <div class="rail-label">All Findings</div>
+        <ul class="toc-list">
+          <li><a class="" href="finding-1.html"><span class="toc-num">I</span><span>Finding I</span></a></li><li><a class="active" href="finding-2.html"><span class="toc-num">II</span><span>Finding II</span></a></li><li><a class="" href="finding-3.html"><span class="toc-num">III</span><span>Finding III</span></a></li><li><a class="" href="finding-4.html"><span class="toc-num">IV</span><span>Finding IV</span></a></li><li><a class="" href="finding-5.html"><span class="toc-num">V</span><span>Finding V</span></a></li><li><a class="" href="finding-6.html"><span class="toc-num">VI</span><span>Finding VI</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="reader-main">
+      <div class="prev-next">
+        <a href="finding-1.html">&larr; Finding I</a>
+        <a href="finding-3.html">Finding III &rarr;</a>
+      </div>
+
+      <h1 class="article-title">Phages encode anchor-free bL12 stalk decoys and a four-gene anti-100S translation rescue kit</h1>
+      <div class="title-rule"></div>
+
+      <section class="significance-box" aria-label="Significance if true">
+        <div class="sig-header">
+          <span class="sig-label">Significance if true</span>
+          <button class="sig-toggle" aria-expanded="true" title="Collapse or expand">&times;</button>
+        </div>
+        <p class="sig-body">Bacteria defend against viral infection by shutting down protein synthesis through multiple independent checkpoints, including Retron-Eco9—recently shown to bind the ribosomal <code>bL12</code> stalk and ADP-ribosylate release factors <code>RF1</code> and <code>RF2</code> at <code>GGQ</code>—as well as <code>100S</code> ribosome dimerization (<code>RMF</code> and <code>HPF</code>) and ribotoxin-mediated tRNA cleavage. Our virosphere screen uncovers two viral systems that appear engineered to counter both defenses directly: anchor-free viral <code>bL12</code> stalk heads fused to catalytically dead <code>RF-1(GGM)</code> or lysis-inhibitor <code>RIIB</code>, and a tightly linked four-gene jumbo-phage rescue kit (<code>RaiA</code>, <code>IF3</code>, <code>T4 RNA ligase</code>, and <code>PTH2</code>). If confirmed experimentally, these modules reveal that phages target host translation-defense checkpoints with domain-level precision—deploying soluble target mimics to intercept retron effectors and coordinated monomer-preservation cassettes to outlast ribosome hibernation.</p>
+      </section>
+
+      <section id="summary" class="summary-prose">
+        <p>Screening <code>722,823</code> proteins across <code>15,263</code> RefSeq viral genomes against <code>291</code> translation-factor and ribosomal-protein profiles reveals a sharp structural split between host and viral <code>bL12</code> subunits. Whereas Mizuno et al. (2019) documented phages encoding full-length <code>bL12</code> proteins capable of joining ribosomes, <code>0 of 31</code> viral <code>bL12</code> proteins recovered across five distinct clades in our RefSeq screen retain the <code>uL10</code>-anchoring N-terminal tail; all <code>31</code> preserve only the globular <code>bL12</code> docking head with its six factor-binding residues (<code>K65</code>, <code>V66</code>, <code>K70</code>, <code>R73</code>, <code>K81</code>, <code>K84</code>) intact. Remarkably, <code>14 of 15</code> <em>Pseudomonas</em> phages in <em>Vandenendeviridae</em> fuse this anchor-free <code>bL12</code> head directly to a catalytically inactivated <code>RF-1</code> (<code>GGQ → GGM</code>), while <code>5</code> enterobacterial <em>Schitoviridae</em> fuse it to lysis-inhibitor <code>RIIB</code>—an exact domain mirror of the Retron-Eco9 target pair (<code>bL12</code> + <code>RF1/RF2</code> at <code>GGQ</code>) reported by Beck, May, Davis, and Laub (Nov 2026). Separately, across <code>904</code> jumbo phages (<code>&gt;= 200 kb</code>), <code>42</code> phages spanning <code>13</code> independent lineages assemble a coordinated four-gene anti-<code>100S</code> module—acidic-tail <code>RaiA</code> (<code>100%</code>), <code>IF3</code> (<code>98%</code> vs <code>7%</code> in <code>862</code> control jumbo phages), <code>T4 RNA ligase</code> (<code>100%</code> vs <code>27%</code>), and <code>PTH2</code> (<code>81%</code> vs <code>19%</code>)—which is mutually exclusive with the <code>bS21</code>/<code>IF1</code>/<code>RtcB</code> huge-phage guild (expanding prior single-gene observations by Al-Shayeb et al., 2020, Iyer et al., 2021, and Magar et al., 2025, and complementing Anthropic Conjecture <code>#68</code> on <code>16S rRNA</code>+<code>bS21</code> phages). Auditing all <code>270</code> entries of <em>Claude Conjectures</em> Catalog I confirms <code>0 of 270</code> overlap with either viral <code>bL12</code> chimeras or the <code>RaiA+IF3+T4 ligase+PTH2</code> guild.</p>
+      </section>
+
+      <figure id="figure1" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding2_phage_counterdefense_fig1.png" alt="Figure 1 for Finding II">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 1</div>
+          <div class="fig-text">Phages encode anchor-free <code>bL12</code> stalk chimeras and a coordinated four-gene translation rescue kit. <strong>a</strong>, Left, bacterial Retron-Eco9 (Beck, Davis &amp; Laub, 2026) binds the ribosomal <code>bL12</code> stalk head to ADP-ribosylate <code>RF1</code> and <code>RF2</code> at <code>GGQ</code> (<code>seen</code>), halting phage translation, while stressed hosts also lock ribosomes into <code>100S</code> dimers (<code>RMF</code> + <code>HPF</code>) and cleave host tRNAs. Right, <code>14 of 15</code> <em>Vandenendeviridae</em> phages encode a dead <code>RF-1(GGM)–bL12</code> fusion lacking the ribosome anchor (<code>seen</code>; <code>0 of 31</code> viral <code>bL12</code> proteins keep the anchor), proposed to act as a soluble decoy that sequesters Retron-Eco9 off the ribosome while dodging <code>GGQ</code> modification (<code>proposed</code>, dashed). Below, <code>42</code> jumbo phages across <code>13</code> lineages co-encode <code>RaiA</code>, <code>IF3</code>, <code>T4 ligase</code>, and <code>PTH2</code> (<code>seen</code>), proposed to keep host <code>70S</code> ribosomes active and tRNAs repaired under stress (<code>proposed</code>). <strong>b</strong>, Domain architectures comparing anchored host <em>E. coli</em> <code>bL12</code> with anchor-free viral chimeras and free heads (top), aligned across the <code>26</code>-residue factor-docking patch showing conservation of all six docking positions <code>K65</code>, <code>V66</code>, <code>K70</code>, <code>R73</code>, <code>K81</code>, and <code>K84</code> (bottom). <strong>c</strong>, Gene-presence comparison across <code>904</code> jumbo phages (<code>&gt;= 200 kb</code>), contrasting <code>RaiA+</code> genomes (<code>n = 42</code>, <code>13</code> lineages, terracotta) against <code>RaiA−</code> control jumbo phages (<code>n = 862</code>, stone). The <code>RaiA+</code> kit strongly enriches <code>T4 ligase</code>, <code>IF3</code>, and <code>PTH2</code> while excluding the alternative <code>RtcB</code>/<code>bS21</code>/<code>IF1</code> guild.</div>
+        </figcaption>
+      </figure>
+
+      <section id="evidence">
+        <div class="section-bar">
+          <h2>Supporting evidence</h2>
+          <button class="accordion-all-btn">OPEN ALL</button>
+        </div>
+        
+        <details class="evidence-item" open>
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">01</span>Anchor-free viral <code>bL12</code> heads and dead <code>RF-1(GGM)–bL12</code> chimeras mirror the Retron-Eco9 target pair</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>Across <code>15,263</code> RefSeq viruses, <code>31</code> viral <code>bL12</code> proteins across five clades (<em>Vandenendeviridae</em>, <em>Schitoviridae</em>, <em>Streptomyces</em> <code>Samistivirus</code>, <code>Crassvirales</code>, and standalone phages) completely lack the N-terminal <code>uL10</code>-binding helix required to attach to the ribosome (<code>0 of 31</code> anchored), yet retain strong sequence identity (<code>52%–65%</code> to <em>E. coli</em> <code>bL12</code>) and conserve all six docking residues (<code>K65</code>, <code>V66</code>, <code>K70</code>, <code>R73</code>, <code>K81</code>, <code>K84</code>). In <code>14 of 15</code> <em>Pseudomonas</em> phages in <em>Vandenendeviridae</em> (e.g., <em>Pseudomonas</em> phage Kremar <code>YP_010766385.1</code>, phiPsa267 <code>YP_010767616.1</code>), this anchor-free <code>bL12</code> head is fused directly to an <code>RF-1</code> domain whose catalytic <code>GGQ</code> motif is mutated to <code>GGM</code>, whereas all <code>27 of 27</code> intact <code>GGQ+</code> phage <code>RF-1</code> proteins belong to an unrelated Cluster C mycobacteriophage clade.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>No direct binding assay yet proves that <code>RF-1(GGM)–bL12</code> or free viral <code>bL12</code> heads sequester Retron-Eco9 or related bacterial ADP-ribosyltransferases. An alternative hypothesis is that anchor-free viral <code>bL12</code> heads act in solution to recruit or modulate host translational GTPases (<code>EF-G</code>, <code>EF-Tu</code>, <code>IF2</code>), or bind a distinct host antiviral factor that targets the ribosomal stalk.</p>
+            </div>
+          </div>
+        </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">02</span>Five <em>Schitoviridae</em> phages independently fuse the same anchor-free <code>bL12</code> head to lysis-inhibitor <code>RIIB</code></span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>In five enterobacterial podoviruses (<em>Erwinia</em> phage <code>vB_EamP_Frozen</code> <code>YP_009286179.1</code>, <em>Kosakonia</em> phage <code>Kc283</code> <code>YP_010658825.1</code>, and three <em>Pectobacterium</em> phages <code>Nepra</code>, <code>phiA41</code>, and <code>vB_PatP_CB4</code>), an anchor-free <code>bL12</code> head preserving all six docking residues is fused to the <code>699</code>-aa lysis-inhibition protein <code>RIIB</code>. The independent appearance of anchor-free <code>bL12</code> domains in five distinct viral families—including <code>2×</code> tandem copies in <code>Samistivirus</code>—indicates recurring selective pressure to express soluble <code>bL12</code> heads during phage infection.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>The functional role of fusing <code>bL12</code> specifically to <code>RIIB</code> in <em>Schitoviridae</em> remains unknown. Because <code>RIIB</code> is membrane-associated in classical T4 biology, this fusion could alternatively tether a <code>bL12</code>-binding host defense effector to the inner membrane rather than leaving it freely soluble in the cytoplasm.</p>
+            </div>
+          </div>
+        </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">03</span>Forty-two jumbo phages across thirteen lineages assemble a four-gene anti-<code>100S</code> translation-rescue guild</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>Controlling strictly for genome size across all <code>904</code> jumbo phages (<code>&gt;= 200 kb</code>), the <code>42</code> phages encoding an acidic-tail <code>RaiA</code> (<code>PF02482</code>, <code>0 of 44</code> long-<code>HPF</code> dimerizers; <code>80%</code> bearing an acidic C-terminal tail of net charge <code>-6</code>) are tightly co-enriched for <code>T4 RNA ligase</code> (<code>42 of 42</code>, <code>100%</code> vs <code>229 of 862</code>, <code>27%</code>), <code>IF3</code> (<code>41 of 42</code>, <code>98%</code> vs <code>57 of 862</code>, <code>7%</code>; present in <code>13 of 13</code> lineages), and <code>PTH2</code> (<code>34 of 42</code>, <code>81%</code> vs <code>164 of 862</code>, <code>19%</code>). Conversely, these <code>42</code> genomes are strongly depleted for <code>RtcB</code> (<code>2%</code> vs <code>13%</code>), <code>bS21</code> (<code>2%</code> vs <code>12%</code>), and <code>IF1</code> (<code>0%</code> vs <code>10%</code>). Across all <code>1,996</code> large viruses, <code>T4 RNA ligase</code> and <code>RtcB</code> are nearly mutually exclusive (<code>3 of 565</code> carry both), confirming two distinct viral strategies for preserving host translation.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Co-occurrence across <code>13</code> jumbo-phage lineages establishes evolutionary linkage but does not directly demonstrate that phage <code>RaiA</code> prevents <code>100S</code> ribosome dimerization in vivo or that phage <code>IF3</code> selectively initiates viral mRNAs. Ribosome-profiling and <code>100S</code> sucrose-gradient assays during infection of <code>RMF+</code>/<code>HPF+</code> hosts are needed to test the proposed four-step synergy.</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section id="methods">
+        <div class="section-bar">
+          <h2>Brief methods</h2>
+          <a class="accordion-all-btn" href="methods.html" style="text-decoration:none;">FULL PIPELINE &rarr;</a>
+        </div>
+        <table class="method-table">
+          <tbody>
+            <tr><th>Datasets</th><td>15,263 NCBI RefSeq viral genomes (722,823 proteins), including 904 jumbo phages (&gt;=200 kb) and 1,996 large viruses (&gt;=100 CDS).</td></tr>
+<tr><th>Screening</th><td>291 translation-factor, ribosomal-protein, tRNA-ligase, and hibernation Pfam HMMs run with pyhmmer; domain architecture and active-site extraction across all 1,942 viral hits.</td></tr>
+<tr><th>Adversarial controls</th><td>Size-controlled jumbo-phage comparison (42 RaiA+ vs 862 RaiA- &gt;=200 kb); purged false-positive viral RMF (capsid hairpins), viral Prp (prohead proteases), ssrA-flank SmpB, and prophage-boundary host captures.</td></tr>
+<tr><th>Context &amp; synergy</th><td>Directly complements Beck, May, Davis &amp; Laub (Nov 2026 bioRxiv) showing Retron-Eco9 targets bL12 and RF1/RF2 at GGQ, and Anthropic Conjecture #68 (16S+bS21 phages).</td></tr>
+<tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026).</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="data">
+        <div class="section-bar">
+          <h2>Data &amp; reproducibility</h2>
+        </div>
+        <ul class="data-list">
+          <li><strong>Verified viral <code>bL12</code> chimeras and anchor-free heads (<code>45</code> protein entries across <code>5</code> clades):</strong> <a href="assets/tables/thread2_viral_bl12_chimeras.csv"><code>assets/tables/thread2_viral_bl12_chimeras.csv</code></a></li>
+<li><strong>Representative <code>RF-1(GGM)–bL12</code> chimeras:</strong> <em>Pseudomonas</em> phage Kremar (<code>YP_010766385.1</code>), M5.1 (<code>YP_010766557.1</code>), PE09 (<code>YP_010768137.1</code>), VCM (<code>YP_009222762.1</code>), phiPsa267 (<code>YP_010767616.1</code>)</li>
+<li><strong>Representative <code>RIIB–bL12</code> and free-head accessions:</strong> <em>Erwinia</em> phage <code>vB_EamP_Frozen</code> (<code>YP_009286179.1</code>), <em>Ralstonia</em> phage <code>RSJ5</code> (<code>YP_009218099.1</code>), <em>Streptomyces</em> phage <code>Evy</code> (<code>YP_010103381.1</code>)</li>
+<li><strong>Screening script:</strong> <code>../scripts/run_track_c_refseq_viral.py</code></li>
+<li><strong>Figure source files:</strong> <a href="assets/figures/finding2_phage_counterdefense_fig1.png"><code>finding2_phage_counterdefense_fig1.png</code></a> and <a href="assets/figures/finding2_phage_counterdefense_fig1.svg"><code>finding2_phage_counterdefense_fig1.svg</code></a></li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="rail-right">
+      <div class="rail-sticky">
+        <div class="rail-label">Download &amp; Share</div>
+        <a class="rail-btn" href="assets/tables/thread2_viral_bl12_chimeras.csv" download><span>CSV: viral_bl12_chi</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/figures/finding2_phage_counterdefense_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
+        <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
+        <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding II: Phages encode anchor-free bL12 stalk decoys and a four-gene anti-100S translation rescue kit. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>
+
+        <div class="rail-label">Provenance</div>
+        <ul class="rail-meta" style="padding-left:16px;">
+          <li>December 2026</li>
+          <li>Computational &amp; 3D structural</li>
+          <li>0 / 270 overlap with Claude Conjectures</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="fig-modal" role="dialog" aria-modal="true">
+    <div class="modal-img-wrap">
+      <button class="modal-close">CLOSE</button>
+      <img id="fig-modal-img" src="" alt="">
+    </div>
+  </div>
+
+  <!-- Thread Modal -->
+  <div class="modal-backdrop" id="thread-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close">CLOSE</button>
+      <div class="section-eyebrow">Finding II &middot; Copy-Paste Thread</div>
+      <h3 style="font-family:var(--serif);font-weight:400;margin:0 0 14px;">Calm X / Bluesky Thread (&le;280 chars)</h3>
+      <button class="btn-dark" id="copy-thread-btn" style="margin-bottom:18px;cursor:pointer;">Copy All Posts</button>
+      
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 1 / 7</span><span>258 chars</span></div>
+          <div class="thread-post-body">In Nov 2026, Beck, May, Davis, and Laub showed that bacterial Retron-Eco9 halts phages by binding the ribosomal bL12 stalk to ADP-ribosylate RF1 and RF2 at GGQ. Screening 15,263 RefSeq viruses, we found phage proteins that mirror that exact host target pair.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 2 / 7</span><span>266 chars</span></div>
+          <div class="thread-post-body">Prior work (Mizuno et al., 2019) described phages with full-length bL12 subunits that join ribosomes. Across five viral clades in our RefSeq screen, 0 of 31 viral bL12 proteins keep the ribosome-anchoring tail. All 31 encode only the free globular bL12 docking head.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 3 / 7</span><span>265 chars</span></div>
+          <div class="thread-post-body">In 14 of 15 Pseudomonas phages (Vandenendeviridae), that anchor-free bL12 head is fused directly to a catalytically dead RF-1 (GGQ mutated to GGM). Five enterobacterial Schitoviridae fuse the same head to lysis-inhibitor RIIB, keeping all 6 docking residues intact.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 4 / 7</span><span>265 chars</span></div>
+          <div class="thread-post-body">Placed next to the Retron-Eco9 mechanism, dead RF-1(GGM)–bL12 chimeras and free bL12 heads are strong candidates for soluble decoys: they could bind Retron-Eco9 off the ribosome while the GGM swap avoids GGQ modification. Biochemical binding tests are still needed.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 5 / 7</span><span>264 chars</span></div>
+          <div class="thread-post-body">Phages also face a second host translation shutdown: stressed bacteria dimerize ribosomes into inactive 100S complexes (via RMF and HPF) and cleave host tRNAs with antiviral ribotoxins. Across 904 jumbo phages, 42 genomes in 13 lineages share a four-gene response.</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 6 / 7</span><span>245 chars</span></div>
+          <div class="thread-post-body">Compared with 862 size-matched control jumbo phages, RaiA+ genomes strongly co-enrich T4 RNA ligase (100% vs 27%), IF3 (98% vs 7%), and PTH2 (81% vs 19%), while excluding the alternative bS21, IF1, and RtcB guild (each 0% to 2% in RaiA+ phages).</div>
+        </div>
+        <div class="thread-post">
+          <div class="thread-meta"><span>POST 7 / 7</span><span>238 chars</span></div>
+          <div class="thread-post-body">Across 1,996 large viruses, T4 RNA ligase and RtcB co-occur in only 3 of 565 genomes, extending Burroughs and Aravind (2016) to a pan-viral split. Every viral bL12 chimera accession and sequence is open in thread2_viral_bl12_chimeras.csv.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">COPIED</div>
+  <footer class="footer">
+    TRANSLATION ATLAS &middot; FINDING II &middot; <a href="index.html">BACK TO CATALOG</a> &middot; <a href="methods.html">BRIEF METHODS</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

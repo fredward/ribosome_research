@@ -1,0 +1,506 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1450" viewBox="0 0 2000 1450">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5C5952"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#527694"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D96B43"/>
+    </marker>
+  </defs>
+  <style>
+    .sans { font-family: Liberation Sans, DejaVu Sans, sans-serif; }
+    .mono { font-family: DejaVu Sans Mono, Liberation Mono, monospace; }
+  </style>
+  <rect x="0" y="0" width="2000" height="1450" fill="#FAF9F5"/>
+  <rect x="34" y="30" width="1932" height="1390" rx="10" fill="#FDFCFA" stroke="#E2DFD7" stroke-width="1.5"/>
+  <text x="72" y="82" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">a</text>
+  <text x="98" y="82" class="sans" font-size="23" font-weight="500" fill="#1F1E1C">Three archaeal phyla delete the hypusine enzyme and replace Lys51 with unmodified Arg51</text>
+  <rect x="1690" y="64" width="22" height="16" rx="3" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6"/>
+  <text x="1720" y="78" class="sans" font-size="17" fill="#6B6860">seen</text>
+  <rect x="1784" y="64" width="22" height="16" rx="3" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1814" y="78" class="sans" font-size="17" fill="#6B6860">proposed</text>
+  <line x1="1000" y1="118" x2="1000" y2="742" stroke="#E5E2DA" stroke-width="1.5"/>
+  <g transform="translate(415, 134)">
+    <ellipse cx="0" cy="0" rx="22" ry="12" fill="#DCE6EE" stroke="#527694" stroke-width="1.6" transform="rotate(-18)"/>
+    <circle cx="-5" cy="-1" r="3" fill="#527694"/>
+    <text x="34" y="7" class="sans" font-size="21" font-weight="600" fill="#2C465C">Most archaea and eukaryotes</text>
+  </g>
+  <text x="72" y="218" class="sans" font-size="18" fill="#6B6860">Genome</text>
+  <text x="72" y="455" class="sans" font-size="18" fill="#6B6860">Ribosome</text>
+  <text x="72" y="478" class="sans" font-size="18" fill="#6B6860">pocket</text>
+  <text x="72" y="692" class="sans" font-size="18" fill="#6B6860">Proteome</text>
+  <line x1="200" y1="212" x2="920" y2="212" stroke="#9C988E" stroke-width="2.5"/>
+  <rect x="260" y="188" width="230" height="48" rx="6" fill="#527694" stroke="#2C465C" stroke-width="1.5"/>
+  <text x="375" y="218" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#FFFFFF">DS gene (hypusine)</text>
+  <rect x="530" y="188" width="265" height="48" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.6"/>
+  <text x="662" y="218" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#2C465C">aIF5A gene (Lys51)</text>
+  <line x1="355" y1="238" x2="355" y2="284" stroke="#527694" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+  <rect x="275" y="290" width="160" height="38" rx="19" fill="#DCE6EE" stroke="#527694" stroke-width="1.5"/>
+  <text x="355" y="315" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#2C465C">DS enzyme</text>
+  <path d="M 435 309 Q 478 309 536 382" fill="none" stroke="#527694" stroke-width="1.6" marker-end="url(#arr-slate)"/>
+  <text x="456" y="295" class="sans" font-size="15" fill="#2C465C">modifies Lys51</text>
+  <path d="M 275 390 Q 320 440 305 515 L 235 515 Q 250 440 215 390 Z" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="262" y="457" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">25S</text>
+  <text x="262" y="477" text-anchor="middle" class="sans" font-size="15" fill="#5C5952">rRNA</text>
+  <text x="262" y="537" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">A2439</text>
+  <rect x="750" y="375" width="128" height="132" rx="14" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="814" y="430" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1E1C">P-site tRNA</text>
+  <text x="814" y="455" text-anchor="middle" class="sans" font-size="15" fill="#5C5952">C75 · A76</text>
+  <text x="814" y="480" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">CCA end</text>
+  <path d="M 520 608 L 520 520 Q 520 478 568 478 Q 616 478 616 520 L 616 608 Z" fill="#DCE6EE" stroke="#527694" stroke-width="1.8"/>
+  <text x="568" y="558" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#2C465C">aIF5A</text>
+  <text x="568" y="581" text-anchor="middle" class="sans" font-size="15" fill="#2C465C">active loop</text>
+  <line x1="568" y1="478" x2="568" y2="398" stroke="#527694" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="568" cy="398" r="19" fill="#527694" stroke="#2C465C" stroke-width="1.6"/>
+  <text x="568" y="403" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Hpu</text>
+  <line x1="548" y1="402" x2="314" y2="429" stroke="#527694" stroke-width="2.2"/>
+  <line x1="588" y1="402" x2="748" y2="422" stroke="#527694" stroke-width="2.2"/>
+  <text x="424" y="403" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#2C465C">3.0 Å</text>
+  <text x="670" y="400" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#2C465C">2.7 Å</text>
+  <text x="620" y="362" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#2C465C">Hypusine arm (9.5 Å)</text>
+  <circle cx="290" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="336" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="382" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="428" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="474" cy="686" r="17" fill="#DCE6EE" stroke="#527694" stroke-width="1.5"/>
+  <text x="474" y="692" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#2C465C">P</text>
+  <circle cx="520" cy="686" r="17" fill="#DCE6EE" stroke="#527694" stroke-width="1.5"/>
+  <text x="520" y="692" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#2C465C">P</text>
+  <circle cx="566" cy="686" r="17" fill="#DCE6EE" stroke="#527694" stroke-width="1.5"/>
+  <text x="566" y="692" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#2C465C">P</text>
+  <circle cx="612" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="658" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="704" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="750" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="520" y="728" text-anchor="middle" class="sans" font-size="16" fill="#6B6860">Poly-proline tracts (PPP) rescued efficiently (1.5% of proteins)</text>
+  <g transform="translate(1335, 134)">
+    <ellipse cx="0" cy="0" rx="22" ry="12" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.6" transform="rotate(-18)"/>
+    <circle cx="-5" cy="-1" r="3" fill="#D96B43"/>
+    <text x="34" y="7" class="sans" font-size="21" font-weight="600" fill="#8E3A1C">Three DPANN archaeal phyla</text>
+  </g>
+  <line x1="1065" y1="212" x2="1910" y2="212" stroke="#9C988E" stroke-width="2.5"/>
+  <rect x="1115" y="188" width="235" height="48" rx="6" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="1132" y="201" width="22" height="22" rx="3" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.4"/>
+  <path d="M 1138 207 L 1148 217 M 1148 207 L 1138 217" stroke="#8E3A1C" stroke-width="2.0" stroke-linecap="round"/>
+  <text x="1166" y="218" class="sans" font-size="18" fill="#5C5952">DS not found</text>
+  <rect x="1395" y="188" width="320" height="48" rx="6" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.5"/>
+  <text x="1555" y="218" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#FFFFFF">aIF5A (Lys51 → Arg51)</text>
+  <text x="1555" y="260" text-anchor="middle" class="sans" font-size="15" fill="#8E3A1C">24/24 Arg51 · 13/13 Gly50 → Ser50 · 0/37 EarP</text>
+  <path d="M 1175 385 Q 1220 435 1205 510 L 1135 510 Q 1150 435 1115 385 Z" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="1162" y="452" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">25S</text>
+  <text x="1162" y="472" text-anchor="middle" class="sans" font-size="15" fill="#5C5952">rRNA</text>
+  <text x="1162" y="532" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">A2439 · G2599</text>
+  <rect x="1670" y="370" width="128" height="132" rx="14" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="1734" y="425" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1E1C">P-site tRNA</text>
+  <text x="1734" y="450" text-anchor="middle" class="sans" font-size="15" fill="#5C5952">C75 · A76</text>
+  <text x="1734" y="475" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">CCA end</text>
+  <path d="M 1420 605 L 1420 518 Q 1420 475 1468 475 Q 1516 475 1516 518 L 1516 605 Z" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.8"/>
+  <text x="1468" y="555" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#8E3A1C">aIF5A</text>
+  <text x="1468" y="578" text-anchor="middle" class="sans" font-size="15" fill="#8E3A1C">unmodified</text>
+  <line x1="1468" y1="478" x2="1468" y2="418" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1468" cy="418" r="19" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="1468" y="423" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">Arg</text>
+  <line x1="1448" y1="420" x2="1214" y2="434" stroke="#D96B43" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <line x1="1488" y1="420" x2="1668" y2="426" stroke="#D96B43" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="1332" y="410" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">3.1–3.5 Å</text>
+  <text x="1576" y="408" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">2.8–3.0 Å</text>
+  <text x="1468" y="365" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#8E3A1C">Unmodified Arg51 (6.9 Å)</text>
+  <text x="1468" y="388" text-anchor="middle" class="sans" font-size="15" fill="#6B6860">directly bridges both anchors (proposed)</text>
+  <path d="M 1420 510 Q 1315 510 1212 490" fill="none" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="1318" y="544" text-anchor="middle" class="sans" font-size="14" fill="#8E3A1C">Ser50 variant: 2.7 Å</text>
+  <text x="1318" y="562" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">rRNA anchor (f__QMZS01)</text>
+  <circle cx="1230" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1276" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1322" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1368" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1414" cy="686" r="17" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1414" y="691" text-anchor="middle" class="sans" font-size="14" fill="#D96B43">×</text>
+  <circle cx="1460" cy="686" r="17" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1460" y="691" text-anchor="middle" class="sans" font-size="14" fill="#D96B43">×</text>
+  <circle cx="1506" cy="686" r="17" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1506" y="691" text-anchor="middle" class="sans" font-size="14" fill="#D96B43">×</text>
+  <circle cx="1552" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1598" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1644" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <circle cx="1690" cy="686" r="17" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.5"/>
+  <text x="1468" y="728" text-anchor="middle" class="sans" font-size="16" fill="#8E3A1C">Proteomes purge triple-prolines 2.8× (0.5% of proteins)</text>
+  <line x1="68" y1="766" x2="1932" y2="766" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="72" y="814" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">b</text>
+  <text x="98" y="814" class="sans" font-size="22" font-weight="500" fill="#1F1E1C">Active-loop sequences and loss of the adjacent DS gene</text>
+  <text x="76" y="858" class="sans" font-size="15" font-weight="600" fill="#6B6860">Lineage</text>
+  <text x="643.0" y="858" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8E3A1C">G50</text>
+  <text x="685.0" y="858" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1F1E1C">K51</text>
+  <text x="1020" y="858" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#6B6860">DS</text>
+  <rect x="663" y="871" width="44" height="344" rx="5" fill="none" stroke="#9C988E" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="76" y="896" class="sans" font-size="15" font-weight="600" fill="#2C465C">Human eIF5A</text>
+  <text x="256" y="896" class="sans" font-size="14" fill="#6B6860">Eukarya</text>
+  <rect x="456" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="498" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="876" width="38" height="28" rx="4" fill="#527694"/>
+  <text x="685.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="708" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="834" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="876" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="896" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">V</text>
+  <rect x="984" y="877" width="72" height="26" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1020" y="895" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">DS+</text>
+  <text x="76" y="930" class="sans" font-size="15" font-weight="600" fill="#2C465C">Yeast eIF5A</text>
+  <text x="256" y="930" class="sans" font-size="14" fill="#6B6860">Eukarya</text>
+  <rect x="456" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="498" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="910" width="38" height="28" rx="4" fill="#527694"/>
+  <text x="685.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="708" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="834" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="910" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="930" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">V</text>
+  <rect x="984" y="911" width="72" height="26" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1020" y="929" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">DS+</text>
+  <text x="76" y="964" class="sans" font-size="15" font-weight="600" fill="#2C465C">Saccharolobus</text>
+  <text x="256" y="964" class="sans" font-size="14" fill="#6B6860">Thermoproteota</text>
+  <rect x="456" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="540" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="944" width="38" height="28" rx="4" fill="#527694"/>
+  <text x="685.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="708" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="834" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="944" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="964" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="984" y="945" width="72" height="26" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1020" y="963" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">DS+</text>
+  <text x="76" y="998" class="sans" font-size="15" font-weight="600" fill="#2C465C">Sister f__QMZP01</text>
+  <text x="256" y="998" class="sans" font-size="14" fill="#6B6860">Aenigmatarch.</text>
+  <rect x="456" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">P</text>
+  <rect x="624" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="978" width="38" height="28" rx="4" fill="#527694"/>
+  <text x="685.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="708" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="834" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="978" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="998" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="984" y="979" width="72" height="26" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1020" y="997" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">DS+</text>
+  <line x1="76" y1="1008" x2="1095" y2="1008" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="76" y="1032" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">f__DTGL01</text>
+  <text x="256" y="1032" class="sans" font-size="14" fill="#6B6860">Iainarchaeota</text>
+  <rect x="456" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="582" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">P</text>
+  <rect x="624" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="1012" width="38" height="28" rx="4" fill="#D96B43"/>
+  <text x="685.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="708" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="834" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1012" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1032" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">V</text>
+  <rect x="984" y="1013" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1031" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <text x="76" y="1066" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">g__JAFCFP01</text>
+  <text x="256" y="1066" class="sans" font-size="14" fill="#6B6860">Iainarchaeota</text>
+  <rect x="456" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="624" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="1046" width="38" height="28" rx="4" fill="#D96B43"/>
+  <text x="685.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="708" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="834" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="876" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1046" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1066" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="984" y="1047" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1065" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <text x="76" y="1100" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">g__JAHIRU01</text>
+  <text x="256" y="1100" class="sans" font-size="14" fill="#6B6860">Aenigmatarch.</text>
+  <rect x="456" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">I</text>
+  <rect x="498" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="1080" width="38" height="28" rx="4" fill="#D96B43"/>
+  <text x="685.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="708" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="834" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1080" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1100" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="984" y="1081" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1099" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <text x="76" y="1134" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">f__CAYHUI01</text>
+  <text x="256" y="1134" class="sans" font-size="14" fill="#6B6860">Nanobdellota</text>
+  <rect x="456" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="582" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="1114" width="38" height="28" rx="4" fill="#D96B43"/>
+  <text x="685.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="708" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="834" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1114" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1134" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">Y</text>
+  <rect x="984" y="1115" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1133" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <text x="76" y="1168" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">g__ARS1285</text>
+  <text x="256" y="1168" class="sans" font-size="14" fill="#6B6860">Nanobdellota</text>
+  <rect x="456" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">I</text>
+  <rect x="498" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="540" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="643.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="666" y="1148" width="38" height="28" rx="4" fill="#D96B43"/>
+  <text x="685.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="708" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="834" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">S</text>
+  <rect x="876" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1148" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1168" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">C</text>
+  <rect x="984" y="1149" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1167" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <line x1="76" y1="1178" x2="1095" y2="1178" stroke="#E5E2DA" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="76" y="1202" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">f__QMZS01</text>
+  <text x="256" y="1202" class="sans" font-size="14" fill="#6B6860">34/34 raw reads</text>
+  <rect x="456" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="475.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="517.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">R</text>
+  <rect x="540" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="559.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="582" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="601.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">T</text>
+  <rect x="624" y="1182" width="38" height="28" rx="4" fill="#F8E0D6"/>
+  <text x="643.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#8E3A1C">S</text>
+  <rect x="666" y="1182" width="38" height="28" rx="4" fill="#527694"/>
+  <text x="685.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="708" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="727.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">H</text>
+  <rect x="750" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="769.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">G</text>
+  <rect x="792" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="811.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">E</text>
+  <rect x="834" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="853.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="876" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="895.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">K</text>
+  <rect x="918" y="1182" width="38" height="28" rx="4" fill="#F3F1EB"/>
+  <text x="937.0" y="1202" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#5C5952">A</text>
+  <rect x="984" y="1183" width="72" height="26" rx="4" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1020" y="1201" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">DS−</text>
+  <line x1="1068" y1="1016" x2="1076" y2="1016" stroke="#D96B43" stroke-width="1.5"/>
+  <line x1="1076" y1="1016" x2="1076" y2="1172" stroke="#D96B43" stroke-width="1.5"/>
+  <line x1="1068" y1="1172" x2="1076" y2="1172" stroke="#D96B43" stroke-width="1.5"/>
+  <text x="1086" y="1090.2" class="sans" font-size="15" font-weight="700" fill="#8E3A1C">24/24</text>
+  <text x="1086" y="1110.6" class="sans" font-size="13" fill="#6B6860">3 phyla</text>
+  <text x="1086" y="1202.4" class="sans" font-size="15" font-weight="700" fill="#8E3A1C">13/13</text>
+  <rect x="76" y="1238" width="1065" height="142" rx="8" fill="#F3F1EB" stroke="#E5E2DA" stroke-width="1.2"/>
+  <text x="98" y="1264" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">Operon comparison at the aIF5A locus</text>
+  <text x="98" y="1305" class="sans" font-size="15" font-weight="600" fill="#2C465C">DS+ sisters</text>
+  <line x1="250" y1="1300" x2="1115" y2="1300" stroke="#9C988E" stroke-width="2"/>
+  <rect x="275" y="1285" width="130" height="30" rx="5" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.2"/>
+  <text x="340" y="1305" text-anchor="middle" class="sans" font-size="14" fill="#5C5952">Flanking gene</text>
+  <rect x="440" y="1284" width="225" height="32" rx="5" fill="#527694" stroke="#2C465C" stroke-width="1.3"/>
+  <text x="552" y="1305" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#FFFFFF">DS (hypusine synthase)</text>
+  <rect x="700" y="1284" width="215" height="32" rx="5" fill="#DCE6EE" stroke="#527694" stroke-width="1.3"/>
+  <text x="807" y="1305" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">aIF5A (PGKHG · Lys51)</text>
+  <rect x="950" y="1285" width="130" height="30" rx="5" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.2"/>
+  <text x="1015" y="1305" text-anchor="middle" class="sans" font-size="14" fill="#5C5952">Flanking gene</text>
+  <text x="98" y="1355" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Arg51 archaea</text>
+  <line x1="250" y1="1350" x2="1115" y2="1350" stroke="#9C988E" stroke-width="2"/>
+  <rect x="275" y="1335" width="130" height="30" rx="5" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.2"/>
+  <text x="340" y="1355" text-anchor="middle" class="sans" font-size="14" fill="#5C5952">Flanking gene</text>
+  <rect x="440" y="1334" width="225" height="32" rx="5" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="552" y="1355" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">×  DS deleted (no EarP)</text>
+  <rect x="700" y="1334" width="215" height="32" rx="5" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.3"/>
+  <text x="807" y="1355" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#FFFFFF">aIF5A (xGRHG · Arg51)</text>
+  <rect x="950" y="1335" width="130" height="30" rx="5" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.2"/>
+  <text x="1015" y="1355" text-anchor="middle" class="sans" font-size="14" fill="#5C5952">Flanking gene</text>
+  <text x="1190" y="814" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">c</text>
+  <text x="1216" y="814" class="sans" font-size="22" font-weight="500" fill="#1F1E1C">Sidechain reach in PDB 5GAK and proteome PPP loss</text>
+  <text x="1190" y="858" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Max reach from Cα in the ribosome (Å)</text>
+  <line x1="1702.4" y1="870" x2="1702.4" y2="1038" stroke="#9C988E" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="1708.4" y="1030" class="sans" font-size="13" fill="#6B6860">min bridge (6.8 Å)</text>
+  <text x="1396" y="898" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Hypusine</text>
+  <text x="1396" y="915" text-anchor="end" class="sans" font-size="13" fill="#6B6860">control</text>
+  <rect x="1410" y="884" width="408.5" height="32" rx="3" fill="#527694" stroke="#2C465C" stroke-width="1.4"/>
+  <text x="1422" y="905" class="sans" font-size="14" font-weight="600" fill="#FFFFFF">9.5 Å · bridges both</text>
+  <text x="1396" y="948" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Arg51</text>
+  <text x="1396" y="965" text-anchor="end" class="sans" font-size="13" fill="#6B6860">unmodified</text>
+  <rect x="1410" y="934" width="305.3" height="32" rx="3" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.4"/>
+  <text x="1422" y="955" class="sans" font-size="14" font-weight="600" fill="#FFFFFF">7.1 Å · 21 bridging poses</text>
+  <text x="1396" y="998" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Lys51</text>
+  <text x="1396" y="1015" text-anchor="end" class="sans" font-size="13" fill="#6B6860">unmodified</text>
+  <rect x="1410" y="984" width="270.9" height="32" rx="3" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="1422" y="1005" class="sans" font-size="14" font-weight="600" fill="#5C5952">6.3 Å · 0 of 3,448 poses</text>
+  <line x1="1410" y1="872" x2="1410" y2="1040" stroke="#9C988E" stroke-width="1.4"/>
+  <line x1="1410" y1="1040" x2="1840" y2="1040" stroke="#9C988E" stroke-width="1.4"/>
+  <line x1="1410.0" y1="1040" x2="1410.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1410.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">0</text>
+  <line x1="1496.0" y1="1040" x2="1496.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1496.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">2</text>
+  <line x1="1582.0" y1="1040" x2="1582.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1582.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">4</text>
+  <line x1="1668.0" y1="1040" x2="1668.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1668.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">6</text>
+  <line x1="1754.0" y1="1040" x2="1754.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1754.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">8</text>
+  <line x1="1840.0" y1="1040" x2="1840.0" y2="1046" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1840.0" y="1062" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">10</text>
+  <text x="1625.0" y="1084" text-anchor="middle" class="sans" font-size="15" fill="#6B6860">Reach from Cα (Å)</text>
+  <text x="1190" y="1130" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Proteins containing triple-proline motifs (%)</text>
+  <text x="1396" y="1170" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">DS+ sisters</text>
+  <text x="1396" y="1187" text-anchor="end" class="sans" font-size="13" fill="#6B6860">control (n = 11)</text>
+  <rect x="1410" y="1156" width="316.1" height="32" rx="3" fill="#527694" stroke="#2C465C" stroke-width="1.4"/>
+  <text x="1738.0" y="1177" class="sans" font-size="15" font-weight="600" fill="#2C465C">1.5%</text>
+  <text x="1396" y="1222" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Methanonatronarch.</text>
+  <text x="1396" y="1239" text-anchor="end" class="sans" font-size="13" fill="#6B6860">DS−, Lys51 (n = 3)</text>
+  <rect x="1410" y="1208" width="141.9" height="32" rx="3" fill="#DDD9CF" stroke="#D96B43" stroke-width="1.4"/>
+  <text x="1563.9" y="1229" class="sans" font-size="15" font-weight="600" fill="#D96B43">0.7% · 9–10 sites/genome</text>
+  <text x="1396" y="1274" text-anchor="end" class="sans" font-size="16" font-weight="600" fill="#1F1E1C">Arg51 archaea</text>
+  <text x="1396" y="1291" text-anchor="end" class="sans" font-size="13" fill="#6B6860">3 DPANN phyla (n = 9)</text>
+  <rect x="1410" y="1260" width="114.0" height="32" rx="3" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.4"/>
+  <text x="1536.0" y="1281" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">0.5% · 2.8× fewer PPP</text>
+  <line x1="1410" y1="1144" x2="1410" y2="1316" stroke="#9C988E" stroke-width="1.4"/>
+  <line x1="1410" y1="1316" x2="1840" y2="1316" stroke="#9C988E" stroke-width="1.4"/>
+  <line x1="1410.0" y1="1316" x2="1410.0" y2="1322" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1410.0" y="1338" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">0%</text>
+  <line x1="1517.5" y1="1316" x2="1517.5" y2="1322" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1517.5" y="1338" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">0.5%</text>
+  <line x1="1625.0" y1="1316" x2="1625.0" y2="1322" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1625.0" y="1338" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">1%</text>
+  <line x1="1732.5" y1="1316" x2="1732.5" y2="1322" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1732.5" y="1338" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">1.5%</text>
+  <line x1="1840.0" y1="1316" x2="1840.0" y2="1322" stroke="#9C988E" stroke-width="1.3"/>
+  <text x="1840.0" y="1338" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">2%</text>
+  <text x="1625.0" y="1360" text-anchor="middle" class="sans" font-size="15" fill="#6B6860">Median proteins with PPP per genome</text>
+</svg>

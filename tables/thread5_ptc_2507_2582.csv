@@ -1,0 +1,195 @@
+source_db,acc,compartment,phylum,family,species,pair_2507_2582,b2507,b2582,b2555,b2452,w_ptc2506,w_ptc2585
+GTDB_R232_Archaea,GB_GCA_021158665.1,Archaea_23S,p__Aenigmatarchaeota,f__JAHLMP01,s__JAGGUE01 sp021158665,U-A,U,A,U,A,CGUCGUUGUUGGC,CGUUAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_964608845.1,Archaea_23S,p__Aenigmatarchaeota,f__JAHLMP01,s__JAHLMP01 sp964608845,U-A,U,A,C,-,CGUCGUUGUUGGC,CGUUAGCUGAGUUUAA
+GTDB_R232_Archaea,GB_GCA_021654395.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__ARM-1 sp021654395,G-C,G,C,A,A,CACCGAUAUGGGC,CGUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_027365565.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYG01 sp027365565,G-C,G,C,A,A,CAUCGUUAUGGGC,CGUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_049967695.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JBMFSF01 sp049967695,G-C,G,C,A,A,CACCGAUAUGGGC,CGUGAGCUGCGUUCAG
+GTDB_R232_Archaea,RS_GCF_002214165.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Mancarchaeum acidiphilum,G-C,G,C,A,A,CCUCGAUAUGGGC,CAUGAGCUGCGUUUAG
+GTDB_R232_Archaea,RS_GCF_016806735.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Micrarchaeum_A acidiphilum_A,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_902385515.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__CABMGC01 sp902385515,G-A,G,A,U,A,CACCGAUAUGGGC,CACGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_009387755.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Micrarchaeum acidiphilum,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_903884115.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__CAISDH01 sp903884115,G-C,G,C,U,A,CAUCGAUAUGGUC,CGUUAGUUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_023473665.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYM01 sp023473665,G-C,G,C,A,A,CAUCGUUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_023379055.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZNA01 sp023379055,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_023474155.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZMY01 sp023474155,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_023485745.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Micrarchaeum sp023485745,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_023485545.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYW01 sp023485545,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_023476545.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp023476545,G-A,G,A,U,A,CACCGAUAUGGUC,CGCGAGAUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_021817305.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZOD01 sp021817305,G-A,G,A,U,A,CACCGAUAUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021817505.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAUU01 sp021817505,G-A,G,A,U,A,CACCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021817125.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAWC01 sp021817125,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021807115.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp021807115,G-C,G,C,C,A,CAUCGAUAUGGGC,CACGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021790455.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp021790455,G-C,G,C,C,A,CAUCGAUUUGGUC,CACGAGAUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021792095.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp021792095,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_021792775.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYXL01 sp021792775,G-C,G,C,U,A,CUUCGAUAUGGGC,CGCGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021792295.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYUY01 sp021792295,G-A,G,A,U,A,CAUCGAUAUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021791245.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYWY01 sp021791245,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021791725.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVZ01 sp021791725,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021802765.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZNA01 sp021802765,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021797575.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYB01 sp021797575,G-A,G,A,U,A,CAUCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021797995.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAVK01 sp021797995,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021797745.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZZD01 sp021797745,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_021799475.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp021799475,G-C,G,C,U,A,CAUCGAUAUGGCC,CGCGAGCUGCGUUAAG
+GTDB_R232_Archaea,GB_GCA_021799635.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp021799635,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021812105.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAKATY01 sp021812105,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021812185.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAON01 sp021812185,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021803245.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZND01 sp021803245,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021789815.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp021789815,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021789155.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYJW01 sp021789155,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021785805.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp021785805,G-C,G,C,C,A,CAUCGAUAUGGGC,CGCGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021827525.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYB01 sp021827525,G-A,G,A,U,A,CAUCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021827605.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp021827605,G-C,G,C,C,A,CAUCGAUUUGGUC,CACGAGAUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021827995.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAKATK01 sp021827995,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021827925.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKATZ01 sp021827925,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021796295.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYIA01 sp021796295,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021811435.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAKATK01 sp021811435,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021816885.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYXL01 sp021816885,G-C,G,C,U,A,CUUCGAUAUGGGC,CGCGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021816895.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAKAWW01 sp021816895,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021851065.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZNA01 sp021851065,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021810105.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp021810105,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021828705.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZDT01 sp021828705,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021828155.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYM01 sp021828155,G-C,G,C,A,A,CAACGUUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021787495.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__A-MIC-10 sp021787495,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021848065.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZNA01 sp021848065,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021822165.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAKARM01 sp021822165,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021805625.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZEU01 sp021805625,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021793035.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYB01 sp021793035,G-A,G,A,U,A,CAUCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021801785.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYXL01 sp021801785,G-C,G,C,U,A,CUUCGAUAUGGGC,CGCGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_021821445.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Mancarchaeum sp021821445,G-C,G,C,A,A,CCUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_030037075.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp030037075,G-A,G,A,U,A,CAUCGAUAUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_030037495.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp030037495,G-C,G,C,C,A,CAUCGAUAUGGUC,CGCGAGAUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_030039935.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp030039935,G-A,G,A,U,A,CAUCGAUAUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_030043435.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAVK01 sp030043435,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_030040895.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp030040895,G-C,G,C,C,A,CAUCGAUAUGGGC,CGCGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_030040265.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAWC01 sp030040265,G-A,G,A,U,A,CACCGAUAUGGGC,CAAGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027310755.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp027310755,G-C,G,C,C,A,CAUCGAUAUGGUC,CGCGAGAUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_027310825.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp027310825,G-C,G,C,C,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_027310535.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__A-MIC-10 sp027310535,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027449585.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZNA01 sp027449585,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027365175.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAUU01 sp027365175,G-A,G,A,U,A,CACCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027315135.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAUU01 sp027315135,G-A,G,A,U,A,CACCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027328425.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp027328425,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_027334165.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAKAVK01 sp027334165,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027340645.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZOD01 sp027340645,G-A,G,A,U,A,CACCGAUUUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_027332905.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYW01 sp027332905,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_028866905.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAGWHI01 sp028866905,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_028866775.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYUY01 sp028866775,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_028867335.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGWGI01 sp028867335,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_028867025.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp028867025,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_028867135.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGWGW01 sp028867135,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963799075.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYUY01 sp963799075,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963729635.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__CABMGC01 sp963729635,G-A,G,A,U,A,CACCGAUAUGGGC,CACGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_963741095.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__CAIOIN01 sp963741095,G-C,G,C,U,A,CACCGAUAUGGAC,CGCGAGUUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_963787745.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYUY01 sp963787745,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963787445.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZOD01 sp963787445,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963753785.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp963753785,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_963704435.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__CABMGC01 sp963704435,G-A,G,A,U,A,CACCGAUAUGGAC,CAUGAGUUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_963698035.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp963698035,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963833485.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGWGI01 sp963833485,G-A,G,A,U,A,CAUCGAUAUGGUC,CGCGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963804175.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__UBA12276 sp963804175,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963705375.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__CAISDH01 sp963705375,G-C,G,C,U,A,CAUCGAUAUGGAC,CGUGAGUUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_963760035.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJYUY01 sp963760035,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963752955.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__CABMGC01 sp963752955,G-A,G,A,U,A,CACCGAUAUGGGC,CACGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_963762345.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZYD01 sp963762345,G-C,G,C,C,A,CAUCGAUAUGGUC,CGCGAGAUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_963755385.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__UBA12276 sp963755385,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_963773985.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__UBA12276 sp963773985,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_038729265.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__Micrarchaeum_A sp038729265,G-C,G,C,A,A,CAUCGAUAUGGGC,CAUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_038882355.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAVZOJ01 sp038882355,G-C,G,C,A,A,CAUCGAUAUGGGC,CCUGAGCUGCGUUCAG
+GTDB_R232_Archaea,GB_GCA_038877255.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGDXZ01 sp038877255,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_038878295.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAVZDR01 sp038878295,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_035508815.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZIZ01 sp035508815,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_035509375.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZAB01 sp035509375,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_041476285.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__UBA12276 sp041476285,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_964640735.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp964640735,G-A,G,A,U,A,CACCGAUAUGGUC,CGCGAGAUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_964398805.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__CAISDH01 sp964398805,G-C,G,C,U,A,CAUCGAUGUGAGC,CGCUAGUCUCGUUCAG
+GTDB_R232_Archaea,GB_GCA_964604635.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAJZMY01 sp964604635,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_964548595.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp964548595,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_964390895.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__A-MIC-10 sp964390895,G-A,G,A,U,A,CAUCGAUAUGGUC,CACGAGAUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_039793645.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGDYD01 sp039793645,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_046536795.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGDYD01 sp046536795,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_050749785.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGWGI01 sp050749785,G-A,G,A,U,A,CAUCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_049976305.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGDXZ01 sp049976305,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_049520335.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJYVH01 sp049520335,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_049966915.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAGDXZ01 sp049966915,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_049965155.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__JAMCYB01 sp049965155,G-A,G,A,U,A,CAUCGAUAUGGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_049517195.1,Archaea_23S,p__Micrarchaeota,f__Micrarchaeaceae,s__UBA12276 sp8261u,G-A,G,A,U,A,CAUCGAUAUGGGC,CACGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_049964835.1,Archaea_23S,p__Micrarchaeota,f__CABMGC01,s__JAJZOD01 sp049964835,G-A,G,A,U,A,CACCGAUAUGGGC,CAUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_002412065.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum acidiphilum,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_002412085.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum acidophilus,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_003559395.1,Archaea_23S,p__Iainarchaeota,f__CSSED10-239,s__CSSED10-239 sp003559395,U-A,U,A,U,A,CCUCGCUGUUGGC,CAUUAGCUUAGUUAAG
+GTDB_R232_Archaea,GB_GCA_013152905.1,Archaea_23S,p__Aenigmatarchaeota,f__JAADFI01,s__JAADFI01 sp013152905,U-A,U,A,U,A,CUCCGCUGUUGGC,CGUUAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_018920315.1,Archaea_23S,p__Aenigmatarchaeota,f__JAHLMP01,s__JAHLMP01 sp018920315,U-A,U,A,C,A,CGUCGUUGUUGGC,CGUUAGCUGAGUUUAA
+GTDB_R232_Archaea,GB_GCA_018304505.1,Archaea_23S,p__B1Sed10-29,f__JAGVWA01,s__JAGVWA01 sp018304505,U-A,U,A,U,A,CCUCGCUUUUGGC,CGCGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_016932615.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__JAFGCN01 sp016932615,U-A,U,A,U,A,CGUCGUUGUUGGC,CGCUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_017608775.1,Archaea_23S,p__Iainarchaeota,f__JAFCFF01,s__JAFCFF01 sp017608775,U-A,U,A,U,A,CUCCGUCGUUGGC,CGUUAGUUUAGUUUAG
+GTDB_R232_Archaea,GB_GCA_015121965.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Acidifodinimicrobium mancum,U-A,U,A,C,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_023269965.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Acidifodinimicrobium sp023269965,U-A,U,A,C,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_023380435.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp023380435,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_023380615.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp023380615,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_023659895.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__JAGXOL01 sp023659895,U-A,U,A,U,A,CUUCGUUGUUGGC,CGUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_023659975.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__QMZS01 sp023659975,U-A,U,A,U,A,CUACGUUGUUGGC,CAUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_023659935.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__QMZS01 sp023659935,U-A,U,A,U,A,CUACGUUGUUGGC,CAUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_025920435.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Rehaiarchaeum fermentans,U-A,U,A,C,A,CACAGAUUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021817165.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021817165,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021163805.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__QMZS01 sp021163805,U-A,U,A,U,A,CUCCGUUGUUGGC,CGUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_021807085.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021807085,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021807125.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021807125,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_021818905.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021818905,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021791655.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021791655,U-A,U,A,C,A,CACAGUCUUUAGC,CGUGAGCCGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021802105.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021802105,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_021852265.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp021852265,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_030614705.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__QMZS01 sp030614705,U-A,U,A,U,A,CUCCGUUGUUGGC,CGUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_038998585.1,Archaea_23S,p__Aenigmatarchaeota,f__SCSR01,s__JAVZGQ01 sp038998585,U-A,U,A,C,A,CGUCGAUGUUGGC,CGCUAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_038874115.1,Archaea_23S,p__B1Sed10-29,f__JAVZDC01,s__JAVZDC01 sp038874115,U-A,U,A,C,A,CCUCGAUUUUGGC,CGUGAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_964428495.1,Archaea_23S,p__Aenigmatarchaeota,f__JAHLMP01,s__CAYRXY01 sp964428495,U-A,U,A,C,A,CGUCGAUGUUGGC,CGUUAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_964547015.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__JAFGCN01 sp964547015,U-A,U,A,U,A,CUCCGUUGUUGGC,CGUUAGCUGAGUUAAG
+GTDB_R232_Archaea,GB_GCA_039000375.1,Archaea_23S,p__Aenigmatarchaeota,f__JAHLMP01,s__JAHLMP01 sp039000375,U-A,U,A,C,A,CGUCGUUGUUGGC,CGUUAGCUGAGUUUAA
+GTDB_R232_Archaea,GB_GCA_039090665.1,Archaea_23S,p__Aenigmatarchaeota,f__SCSR01,s__JAVZGQ01 sp039090665,U-A,U,A,C,A,CGUCGAUGUUGGC,CGCUAGCUGAGUUCAG
+GTDB_R232_Archaea,GB_GCA_037443005.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Parvarchaeum sp037443005,U-A,U,A,U,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_049967035.1,Archaea_23S,p__Nanobdellota,f__Parvarchaeaceae,s__Acidifodinimicrobium sp049967035,U-A,U,A,C,A,CACAGUCUUUGGC,CGUGAGCUGAGUUUAG
+GTDB_R232_Archaea,GB_GCA_049975565.1,Archaea_23S,p__Aenigmatarchaeota,f__QMZS01,s__JAFGCN01 sp049975565,U-A,U,A,U,A,CUCCGUUGUUGGC,CGUUAGCUGAGUUAAG
+SILVA_138.2_LSU,GU002153.30092.33590,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Ulnaria acus,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,KY021079.28075.30837,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Asterionella formosa,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,KY682864.2.2508,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Oscarella pearsei,U-A,U,A,U,A,CCUCGAUGUUGAA,CAUGAUUUGAGUUCAG
+SILVA_138.2_LSU,KX889125.28475.31203,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Didymosphenia geminata,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,GAPN01000567.4353.7055,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Cylindrotheca closterium,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,DQ365900.384.4310,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Oltmannsiellopsis viridis,U-A,U,A,U,A,CCUCGAUGUUGCU,CAUGAGGUGAGUUUAA
+SILVA_138.2_LSU,GFAZ01105722.171.2916,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Galaxea fascicularis,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,FUWD012929910.1028.3627,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,FUFK010449746.890.2809,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,FUFK010446066.2194.4812,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,FUFK010036545.4517.7037,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,FUFK010036952.677.3256,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,FUFK010713538.8.2504,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,metagenome,U-A,U,A,U,A,CCUCGAUGUUGAA,CAUGAUUUGAGUUUAA
+SILVA_138.2_LSU,CENQ01051456.1490.4111,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,marine metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,JFJP01051270.2997.5701,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,microbial mat metagenome,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,AGNL01038168.1403.4220,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Thalassiosira oceanica,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,ATZN01000151.2.2639,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Proteobacteria bacterium JGI 0000113-L05,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,CEUE01567914.1009.3628,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,marine metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,CESI01034253.927.3889,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,marine metagenome,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,FMBT01000739.296.3028,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Fragilariopsis cylindrus CCMP1102,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,CEPK01106064.1807.4414,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,marine metagenome,U-A,U,A,U,A,CCUCGAUGUUGAC,CCUGAGUUGAGUUUAG
+SILVA_138.2_LSU,CESU01107384.162.2771,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,marine metagenome,U-A,U,A,U,A,CCUCGAUGUUGAA,CAUGAUUUGAGUUUAA
+SILVA_138.2_LSU,JN378735.32566.35294,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Endosymbiont of Durinskia baltica,U-A,U,A,U,A,CCUCGAUGUUGGA,CGUGAUCUGAGUUCAG
+SILVA_138.2_LSU,KT363689.28184.30844,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Fistulifera solaris,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,HQ840789.15.3843,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Phaeodactylum tricornutum,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,HQ908424.1172.4411,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Pavlova lutheri,U-A,U,A,U,A,CCUCGAUGUUGAC,CGUGAGUUGAGUUCAG
+SILVA_138.2_LSU,MG182051.32325.35048,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia sp. (in: Bacillariophyta),U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUCAG
+SILVA_138.2_LSU,AP015014.43658.46381,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Diphylleia rotans,U-A,U,A,U,A,CCUCGAUGUUGGC,CGUGAGCUGAGUUUAA
+SILVA_138.2_LSU,AP018507.204.2939,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia sp. PL1-4,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUCAG
+SILVA_138.2_LSU,AP018505.770.3503,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia sp. PL3-2,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUCAG
+SILVA_138.2_LSU,AP018512.1185.3908,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia palea,U-A,U,A,U,A,CCUCGAUGUUGGA,CGUGAUCUGAGUUCAG
+SILVA_138.2_LSU,MF997420.29368.33978,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Halamphora coffeaeformis,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,AP018509.203.2939,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia sp. NIES-3576,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUCAG
+SILVA_138.2_LSU,MF997422.32313.35042,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Nitzschia alba (marine diatom),U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUCAG
+SILVA_138.2_LSU,MG271845.34813.37534,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Cylindrotheca closterium,U-A,U,A,U,A,CCUCGAUGUUGGA,CAUGAUCUGAGUUUAG
+SILVA_138.2_LSU,MF997424.59485.73778,Mitochondria,Pseudomonadota,Bacteria;Pseudomonadota;Alphaproteobacteria;Rickettsiales;Mitochondria;Incertae Sedis,Halamphora sp. CSP-2018a,U-A,U,A,U,A,CCUCGAUGUUGAG,CGUGAUUUGAGUUUAG
+SILVA_138.2_LSU,GBCY01060678.5100.7974,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Caulerpa taxifolia,U-A,U,A,U,A,CCUCGAUGUUGAC,CAUGAGUUGAGUUCAG
+SILVA_138.2_LSU,GBCF01019662.90.2845,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Nitzschia sp. ChengR-2013,U-A,U,A,U,A,CCUCGAUGUUGGA,CGUGAUCUGAGUUCAG
+SILVA_138.2_LSU,GBCY01060674.6653.9519,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Caulerpa taxifolia,U-A,U,A,U,A,CCUCGAUGUUGAC,CAUGAGUUGAGUUCAG
+SILVA_138.2_LSU,GBCY01060673.6757.9750,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Caulerpa taxifolia,U-A,U,A,U,A,CCUCGAUGUUGAC,CAUGAGUUGAGUUCAG
+SILVA_138.2_LSU,KY819068.7227.18236,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Caulerpa manorensis,U-A,U,A,U,A,CCUCGAUGUUGAC,CAUGAGUUGAGUGAAG
+SILVA_138.2_LSU,KX808498.70588.77780,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Caulerpa cliftonii,U-A,U,A,U,A,CCUCGAUGUUGAC,CAUGAGUUGAGUUCAG
+SILVA_138.2_LSU,LPXJ01009285.691068.694063,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Ziziphus jujuba,U-A,U,A,U,A,CCUCGAUGUUGGC,--------GAGUUUAG
+SILVA_138.2_LSU,JREP01022593.6160.9191,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Ziziphus jujuba,U-A,U,A,U,A,CCUCAAUGUUGGC,--------GAGUUUAG
+SILVA_138.2_LSU,MH591103.47848.51495,Plastid,Cyanobacteriota,Bacteria;Cyanobacteriota;Cyanobacteriia;Chloroplast;Incertae Sedis;Incertae Sedis,Boodleopsis pusilla,U-A,U,A,U,A,CCUCGAUGUUGAC,CACGAGUUGAGUUCAG

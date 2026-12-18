@@ -1,0 +1,827 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1450" viewBox="0 0 2000 1450">
+  <defs>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#9C988E"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D96B43"/>
+    </marker>
+  </defs>
+  <style>
+    .sans { font-family: Liberation Sans, DejaVu Sans, sans-serif; }
+    .mono { font-family: DejaVu Sans Mono, Liberation Mono, monospace; }
+  </style>
+  <rect x="0" y="0" width="2000" height="1450" fill="#FAF9F5"/>
+  <rect x="34" y="30" width="1932" height="1390" rx="10" fill="#FDFCFA" stroke="#E2DFD7" stroke-width="1.5"/>
+  <text x="72" y="82" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">a</text>
+  <text x="98" y="82" class="sans" font-size="23" font-weight="500" fill="#1F1E1C">Four-stage dismantling of iron-sulfur clusters and deletion of archaeal ABCE1</text>
+  <rect x="1690" y="64" width="22" height="16" rx="3" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6"/>
+  <text x="1720" y="78" class="sans" font-size="17" fill="#6B6860">seen</text>
+  <rect x="1784" y="64" width="22" height="16" rx="3" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1814" y="78" class="sans" font-size="17" fill="#6B6860">proposed</text>
+  <line x1="504" y1="365" x2="534" y2="365" stroke="#9C988E" stroke-width="2.2" marker-end="url(#arr-muted)"/>
+  <line x1="974" y1="365" x2="1004" y2="365" stroke="#9C988E" stroke-width="2.2" marker-end="url(#arr-muted)"/>
+  <line x1="1444" y1="365" x2="1474" y2="365" stroke="#9C988E" stroke-width="2.2" marker-end="url(#arr-muted)"/>
+  <rect x="72" y="122" width="426" height="548" rx="10" fill="#FDFCFA" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="285.0" y="158" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#2C465C">Stage 1 · 8-Cys</text>
+  <text x="285.0" y="182" text-anchor="middle" class="sans" font-size="15.5" fill="#6B6860">Most archaea &amp; eukaryotes</text>
+  <line x1="96" y1="200" x2="474" y2="200" stroke="#E5E2DA" stroke-width="1.2"/>
+  <rect x="106" y="240" width="108" height="42" rx="6" fill="#527694" stroke="#2C465C" stroke-width="1.5"/>
+  <text x="160" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Fe-S (8C)</text>
+  <rect x="222" y="240" width="116" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="280" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD1</text>
+  <rect x="346" y="240" width="118" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="405" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD2</text>
+  <text x="285.0" y="304" text-anchor="middle" class="sans" font-size="13.5" fill="#6B6860">593–600 aa · full length</text>
+  <rect x="124" y="340" width="322" height="136" rx="14" fill="#F3F1EB" stroke="#527694" stroke-width="1.6"/>
+  <rect x="191.0" y="374" width="44" height="44" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.8"/>
+  <circle cx="205.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="221.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="205.0" cy="404" r="3.6" fill="#527694"/>
+  <circle cx="221.0" cy="404" r="3.6" fill="#527694"/>
+  <line x1="205.0" y1="388" x2="221.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <line x1="221.0" y1="388" x2="205.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <rect x="335.0" y="374" width="44" height="44" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.8"/>
+  <circle cx="349.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="365.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="349.0" cy="404" r="3.6" fill="#527694"/>
+  <circle cx="365.0" cy="404" r="3.6" fill="#527694"/>
+  <line x1="349.0" y1="388" x2="365.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <line x1="365.0" y1="388" x2="349.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <text x="213.0" y="440" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#2C465C">Cluster I</text>
+  <text x="213.0" y="458" text-anchor="middle" class="sans" font-size="12.5" fill="#6B6860">Cys 4, 5, 6, 7</text>
+  <text x="357.0" y="440" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#2C465C">Cluster II</text>
+  <text x="357.0" y="458" text-anchor="middle" class="sans" font-size="12.5" fill="#6B6860">Cys 1, 2, 3, 8</text>
+  <text x="285.0" y="554" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">Two cross-ligated [4Fe-4S] clusters</text>
+  <text x="285.0" y="578" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">Rigid Fe-S lever swings into ribosome</text>
+  <text x="285.0" y="600" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">to split 50S and 30S subunits</text>
+  <text x="285.0" y="638" text-anchor="middle" class="sans" font-size="13.5" fill="#2C465C">7/8 Cys essential in yeast (Barthelme)</text>
+  <rect x="542" y="122" width="426" height="548" rx="10" fill="#FDFCFA" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="755.0" y="158" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#8E3A1C">Stage 2 · 4-Cys</text>
+  <text x="755.0" y="182" text-anchor="middle" class="sans" font-size="15.5" fill="#6B6860">Woesearchaeales (32/32)</text>
+  <line x1="566" y1="200" x2="944" y2="200" stroke="#E5E2DA" stroke-width="1.2"/>
+  <rect x="576" y="240" width="108" height="42" rx="6" fill="#F8E0D6" stroke="#8E3A1C" stroke-width="1.5"/>
+  <text x="630" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8E3A1C">Fe-S (4C)</text>
+  <rect x="692" y="240" width="116" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="750" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD1</text>
+  <rect x="816" y="240" width="118" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="875" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD2</text>
+  <text x="755.0" y="304" text-anchor="middle" class="sans" font-size="13.5" fill="#6B6860">582–584 aa · AR4 &amp; AR15</text>
+  <rect x="594" y="340" width="322" height="136" rx="14" fill="#F3F1EB" stroke="#D96B43" stroke-width="1.6"/>
+  <rect x="661.0" y="374" width="44" height="44" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.8"/>
+  <circle cx="675.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="691.0" cy="388" r="3.6" fill="#527694"/>
+  <circle cx="675.0" cy="404" r="3.6" fill="#527694"/>
+  <circle cx="691.0" cy="404" r="3.6" fill="#527694"/>
+  <line x1="675.0" y1="388" x2="691.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <line x1="691.0" y1="388" x2="675.0" y2="404" stroke="#527694" stroke-width="1.2"/>
+  <rect x="805.0" y="374" width="44" height="44" rx="6" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <path d="M 820.0 389 L 834.0 403 M 834.0 389 L 820.0 403" stroke="#8E3A1C" stroke-width="2.0" stroke-linecap="round"/>
+  <text x="683.0" y="440" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#2C465C">Cluster I intact</text>
+  <text x="683.0" y="458" text-anchor="middle" class="sans" font-size="12.5" fill="#2C465C">100% Cys 4–7</text>
+  <text x="827.0" y="440" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#8E3A1C">Cluster II gone</text>
+  <text x="827.0" y="458" text-anchor="middle" class="sans" font-size="12.5" fill="#8E3A1C">C1/2/3/8 → L/Q/I/A</text>
+  <text x="755.0" y="554" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">Surgical single-cluster deletion</text>
+  <text x="755.0" y="578" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">Removes only ABCE1-specific Cluster II;</text>
+  <text x="755.0" y="600" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">retains ferredoxin-like Cluster I</text>
+  <text x="755.0" y="638" text-anchor="middle" class="sans" font-size="13.5" fill="#8E3A1C">Natural evolutionary intermediate</text>
+  <rect x="1012" y="122" width="426" height="548" rx="10" fill="#FDFCFA" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="1225.0" y="158" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#8E3A1C">Stage 3 · 0-Cys</text>
+  <text x="1225.0" y="182" text-anchor="middle" class="sans" font-size="15.5" fill="#6B6860">Nanosalinaceae (4/4 RefSeq)</text>
+  <line x1="1036" y1="200" x2="1414" y2="200" stroke="#E5E2DA" stroke-width="1.2"/>
+  <rect x="1046" y="240" width="108" height="42" rx="6" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.5"/>
+  <text x="1100" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">0-Cys</text>
+  <rect x="1162" y="240" width="116" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="1220" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD1</text>
+  <rect x="1286" y="240" width="118" height="42" rx="6" fill="#DDD9CF" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="1345" y="266" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#1F1E1C">ABC NBD2</text>
+  <text x="1225.0" y="304" text-anchor="middle" class="sans" font-size="13.5" fill="#6B6860">593–603 aa · 23/23 genomes</text>
+  <rect x="1064" y="340" width="322" height="136" rx="14" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="1131.0" y="374" width="44" height="44" rx="6" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1153.0" y="401" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">0 Fe</text>
+  <rect x="1275.0" y="374" width="44" height="44" rx="6" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="1297.0" y="401" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">0 Fe</text>
+  <text x="1225.0" y="440" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8E3A1C">Metal-free lever arm (proposed)</text>
+  <text x="1225.0" y="460" text-anchor="middle" class="sans" font-size="12.5" fill="#8E3A1C">CP1 → DP  ·  CP2 → YP  (0/8 Cys)</text>
+  <text x="1225.0" y="554" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">Iron-sulfur-free full-length ABCE1</text>
+  <text x="1225.0" y="578" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">All 8 cysteines replaced by hydrophobic</text>
+  <text x="1225.0" y="600" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">and aromatic residues (44–47% id.)</text>
+  <text x="1225.0" y="638" text-anchor="middle" class="sans" font-size="13.5" fill="#8E3A1C">Aerobic hypersaline ectosymbionts</text>
+  <rect x="1482" y="122" width="426" height="548" rx="10" fill="#FDFCFA" stroke="#E5E2DA" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="1695.0" y="158" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#8E3A1C">Stage 4 · Deleted</text>
+  <text x="1695.0" y="182" text-anchor="middle" class="sans" font-size="15.5" fill="#6B6860">Micrarchaeales (86/86)</text>
+  <line x1="1506" y1="200" x2="1884" y2="200" stroke="#E5E2DA" stroke-width="1.2"/>
+  <line x1="1506" y1="261" x2="1884" y2="261" stroke="#9C988E" stroke-width="2"/>
+  <rect x="1560" y="240" width="270" height="42" rx="6" fill="#FDFCFA" stroke="#5C5952" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="1576" y="250" width="22" height="22" rx="3" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.4"/>
+  <path d="M 1582 256 L 1592 266 M 1592 256 L 1582 266" stroke="#8E3A1C" stroke-width="2"/>
+  <text x="1610" y="267" class="sans" font-size="16" fill="#5C5952">ABCE1 not found</text>
+  <text x="1695.0" y="304" text-anchor="middle" class="sans" font-size="13.5" fill="#6B6860">2 complete 1-contig RefSeq + 4 clades</text>
+  <rect x="1534" y="340" width="322" height="136" rx="14" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="1564" y="362" width="118" height="36" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.4"/>
+  <text x="1623" y="385" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2C465C">aIF6 intact</text>
+  <rect x="1696" y="362" width="130" height="36" rx="6" fill="#F3F1EB" stroke="#5C5952" stroke-width="1.4"/>
+  <text x="1761" y="385" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#5C5952">aRF1 · Pelota</text>
+  <text x="1695.0" y="426" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">ABCE1-independent bypass</text>
+  <text x="1695.0" y="448" text-anchor="middle" class="sans" font-size="13" fill="#6B6860">spontaneous / aEF2 splitting + aIF6</text>
+  <text x="1695.0" y="466" text-anchor="middle" class="sans" font-size="13" fill="#6B6860">trapping (proposed)</text>
+  <text x="1695.0" y="554" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#1F1E1C">Complete chromosomal deletion</text>
+  <text x="1695.0" y="578" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">Zero ABCE1, RRF, or HflX by 6-frame</text>
+  <text x="1695.0" y="600" text-anchor="middle" class="sans" font-size="14" fill="#6B6860">TBLASTN; sisters retain 8–10 Cys WT</text>
+  <text x="1695.0" y="638" text-anchor="middle" class="sans" font-size="13.5" fill="#6B6860">Plus 4 independent DPANN / Hadarch. losses</text>
+  <line x1="68" y1="696" x2="1932" y2="696" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="72" y="746" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">b</text>
+  <text x="98" y="746" class="sans" font-size="22" font-weight="500" fill="#1F1E1C">N-terminal ABCE1 iron-sulfur motifs across complete genomes</text>
+  <text x="72" y="794" class="sans" font-size="14.5" font-weight="600" fill="#6B6860">Organism</text>
+  <text x="563.0" y="790" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#1F1E1C">Motif 1  (C1 · C2 · C3 = Cl. II  |  C4 = Cl. I)</text>
+  <text x="960" y="790" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#1F1E1C">Motif 2  (C5–C7 = Cl. I  |  C8 = Cl. II)</text>
+  <text x="1156" y="794" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#6B6860">Cys</text>
+  <text x="380.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">C1</text>
+  <text x="510.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">C2</text>
+  <text x="640.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">C3</text>
+  <text x="744.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2C465C">C4</text>
+  <text x="816.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2C465C">C5</text>
+  <text x="894.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2C465C">C6</text>
+  <text x="972.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2C465C">C7</text>
+  <text x="1076.0" y="822" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">C8</text>
+  <text x="72" y="853" class="sans" font-size="15" font-weight="600" fill="#2C465C">Human (P61221)</text>
+  <text x="72" y="871" class="sans" font-size="13" fill="#6B6860">Eukarya · WT</text>
+  <rect x="342" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="380.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="394" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="420" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="472" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="510.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="524" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="550" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="576" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Q</text>
+  <rect x="602" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="628" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="640.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="654" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="680" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="706" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">S</text>
+  <rect x="732" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="744.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="758" y="840" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="861" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="816.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="830" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="856" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="882" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="894.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="908" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="934" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="972.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="986" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="1012" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1038" y="840" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1064" y="840" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="1076.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="1090" y="840" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="861" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="842" width="60" height="28" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1156" y="861" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2C465C">8/8</text>
+  <text x="72" y="911" class="sans" font-size="15" font-weight="600" fill="#2C465C">Pyrococcus abyssi</text>
+  <text x="72" y="929" class="sans" font-size="13" fill="#6B6860">Archaea · WT</text>
+  <rect x="342" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="380.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="394" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="420" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="472" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="498" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="510.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="524" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="550" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="576" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="602" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="628" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="640.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="654" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="680" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="706" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="732" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="744.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="758" y="898" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="919" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="816.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="830" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="856" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="882" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="894.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="908" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="934" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="972.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="986" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="1012" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="1038" y="898" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1064" y="898" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="1076.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="1090" y="898" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="919" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="900" width="60" height="28" rx="4" fill="#DCE6EE" stroke="#527694" stroke-width="1.2"/>
+  <text x="1156" y="919" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2C465C">8/8</text>
+  <line x1="72" y1="944" x2="1186" y2="944" stroke="#E5E2DA" stroke-width="1.4"/>
+  <text x="72" y="969" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Woesearch. AR4</text>
+  <text x="72" y="987" class="sans" font-size="13" fill="#6B6860">19/19 genomes</text>
+  <rect x="342" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="956" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">L</text>
+  <rect x="394" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="420" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="446" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">M</text>
+  <rect x="472" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Q</text>
+  <rect x="498" y="956" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">Q</text>
+  <rect x="524" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="550" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="576" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="602" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="956" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="654" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Q</text>
+  <rect x="680" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">S</text>
+  <rect x="706" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="732" y="956" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="744.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="758" y="956" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="977" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="956" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="816.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="830" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="856" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="882" y="956" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="894.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="908" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="934" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="956" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="972.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="986" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="1012" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1038" y="956" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="1064" y="956" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="1090" y="956" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="977" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="958" width="60" height="28" rx="4" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.2"/>
+  <text x="1156" y="977" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8E3A1C">4/8</text>
+  <text x="72" y="1027" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Woesearch. AR15</text>
+  <text x="72" y="1045" class="sans" font-size="13" fill="#6B6860">13/13 genomes</text>
+  <rect x="342" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="1014" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">L</text>
+  <rect x="394" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="420" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="446" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">M</text>
+  <rect x="472" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="498" y="1014" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="524" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="550" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="576" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="602" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="1014" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="654" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Q</text>
+  <rect x="680" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">S</text>
+  <rect x="706" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="732" y="1014" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="744.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="758" y="1014" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="1035" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="1014" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="816.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="830" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="856" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="882" y="1014" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="894.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="908" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">G</text>
+  <rect x="934" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="1014" width="24" height="32" rx="3" fill="#527694"/>
+  <text x="972.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">C</text>
+  <rect x="986" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="1012" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1038" y="1014" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="1064" y="1014" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="1090" y="1014" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="1035" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="1016" width="60" height="28" rx="4" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.2"/>
+  <text x="1156" y="1035" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8E3A1C">4/8</text>
+  <line x1="72" y1="1060" x2="1186" y2="1060" stroke="#E5E2DA" stroke-width="1.4"/>
+  <text x="72" y="1085" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Nanosalina</text>
+  <text x="72" y="1103" class="sans" font-size="13" fill="#6B6860">RefSeq 1-contig</text>
+  <rect x="342" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="394" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="420" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="472" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="498" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="524" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="550" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="576" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="602" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">V</text>
+  <rect x="654" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="680" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="706" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="732" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="744.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">D</text>
+  <rect x="758" y="1072" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="1093" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="816.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="830" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="856" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="882" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="894.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">M</text>
+  <rect x="908" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="934" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="972.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">N</text>
+  <rect x="986" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1012" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1038" y="1072" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1064" y="1072" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">Y</text>
+  <rect x="1090" y="1072" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="1093" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="1074" width="60" height="28" rx="4" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.2"/>
+  <text x="1156" y="1093" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">0/8</text>
+  <text x="72" y="1143" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Nanohalococcus</text>
+  <text x="72" y="1161" class="sans" font-size="13" fill="#6B6860">RefSeq 1-contig</text>
+  <rect x="342" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="394" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="420" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="472" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="498" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="524" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="550" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="576" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="602" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">V</text>
+  <rect x="654" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="680" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="706" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="732" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="744.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">D</text>
+  <rect x="758" y="1130" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="1151" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="816.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="830" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="856" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="882" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="894.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">M</text>
+  <rect x="908" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="934" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="972.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">K</text>
+  <rect x="986" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1012" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1038" y="1130" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1064" y="1130" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">Y</text>
+  <rect x="1090" y="1130" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="1151" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="1132" width="60" height="28" rx="4" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.2"/>
+  <text x="1156" y="1151" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">0/8</text>
+  <text x="72" y="1201" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Nanohalobium</text>
+  <text x="72" y="1219" class="sans" font-size="13" fill="#6B6860">RefSeq 1-contig</text>
+  <rect x="342" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="394" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="420" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="472" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="498" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="524" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="550" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="576" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="602" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">V</text>
+  <rect x="654" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="680" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="706" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Y</text>
+  <rect x="732" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="744.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">D</text>
+  <rect x="758" y="1188" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="1209" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="816.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="830" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="856" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="882" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="894.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">M</text>
+  <rect x="908" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="934" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="972.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">N</text>
+  <rect x="986" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1012" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1038" y="1188" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1064" y="1188" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">Y</text>
+  <rect x="1090" y="1188" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="1209" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="1190" width="60" height="28" rx="4" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.2"/>
+  <text x="1156" y="1209" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">0/8</text>
+  <text x="72" y="1259" class="sans" font-size="15" font-weight="600" fill="#8E3A1C">Nanohalovita</text>
+  <text x="72" y="1277" class="sans" font-size="13" fill="#6B6860">RefSeq 1-contig</text>
+  <rect x="342" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="354.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="368" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="380.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">I</text>
+  <rect x="394" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="406.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="420" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="432.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">P</text>
+  <rect x="446" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="458.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="472" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="484.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <rect x="498" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="510.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="524" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="536.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="550" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="562.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">E</text>
+  <rect x="576" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="588.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="602" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="614.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="628" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="640.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">V</text>
+  <rect x="654" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="666.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="680" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="692.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="706" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="718.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Y</text>
+  <rect x="732" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="744.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">D</text>
+  <rect x="758" y="1246" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="770.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <text x="792" y="1267" text-anchor="middle" class="sans" font-size="16" fill="#9C988E">·</text>
+  <rect x="804" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="816.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
+  <rect x="830" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="842.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="856" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="868.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="882" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="894.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">M</text>
+  <rect x="908" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="920.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="934" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="946.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="960" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="972.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">N</text>
+  <rect x="986" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="998.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">K</text>
+  <rect x="1012" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1024.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1038" y="1246" width="24" height="32" rx="3" fill="#F3F1EB"/>
+  <text x="1050.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">-</text>
+  <rect x="1064" y="1246" width="24" height="32" rx="3" fill="#D96B43"/>
+  <text x="1076.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">Y</text>
+  <rect x="1090" y="1246" width="24" height="32" rx="3" fill="#DDD9CF"/>
+  <text x="1102.0" y="1267" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">P</text>
+  <rect x="1126" y="1248" width="60" height="28" rx="4" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.2"/>
+  <text x="1156" y="1267" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">0/8</text>
+  <rect x="72" y="1316" width="1114" height="62" rx="8" fill="#F3F1EB" stroke="#E5E2DA" stroke-width="1.2"/>
+  <rect x="92" y="1337" width="18" height="18" rx="3" fill="#527694"/>
+  <text x="118" y="1351" class="sans" font-size="14.5" fill="#1F1E1C">Intact [4Fe-4S] cysteine</text>
+  <rect x="330" y="1337" width="18" height="18" rx="3" fill="#D96B43"/>
+  <text x="356" y="1351" class="sans" font-size="14.5" fill="#1F1E1C">Replaced residue</text>
+  <text x="530" y="1351" class="sans" font-size="14.5" fill="#6B6860">Woesearchaeales keep Cluster I (C4–7) intact; Nanosalinaceae replace all 8/8</text>
+  <line x1="1218" y1="718" x2="1218" y2="1386" stroke="#E5E2DA" stroke-width="1.5"/>
+  <text x="1246" y="746" class="sans" font-size="25" font-weight="700" fill="#1F1E1C">c</text>
+  <text x="1272" y="746" class="sans" font-size="22" font-weight="500" fill="#1F1E1C">Active-site histidine migration in sole-copy Pth</text>
+  <rect x="1246" y="772" width="684" height="222" rx="8" fill="#F3F1EB" stroke="#E5E2DA" stroke-width="1.2"/>
+  <rect x="1262" y="790" width="302" height="186" rx="8" fill="#FDFCFA" stroke="#527694" stroke-width="1.4"/>
+  <text x="1413" y="814" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#2C465C">Canonical Pth (99.97%)</text>
+  <rect x="1288" y="838" width="84" height="36" rx="6" fill="#527694" stroke="#2C465C" stroke-width="1.3"/>
+  <text x="1330" y="861" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF">His20</text>
+  <text x="1330" y="892" text-anchor="middle" class="sans" font-size="12.5" fill="#2C465C">catalytic base</text>
+  <line x1="1372" y1="856" x2="1424" y2="856" stroke="#527694" stroke-width="2.2"/>
+  <text x="1398" y="848" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2C465C">2.7 Å</text>
+  <rect x="1426" y="838" width="116" height="36" rx="6" fill="#DCE6EE" stroke="#527694" stroke-width="1.3"/>
+  <text x="1484" y="861" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2C465C">Asp93 · Glu94</text>
+  <text x="1484" y="892" text-anchor="middle" class="sans" font-size="12.5" fill="#6B6860">acid + tRNA wall</text>
+  <text x="1413" y="932" text-anchor="middle" class="sans" font-size="13.5" fill="#5C5952">Met67 wall (3.2 Å from His20)</text>
+  <text x="1413" y="954" text-anchor="middle" class="sans" font-size="13" fill="#6B6860">Lab His20 → Arg is catalytically dead</text>
+  <line x1="1570" y1="882" x2="1604" y2="882" stroke="#D96B43" stroke-width="2.2" marker-end="url(#arr-terra)"/>
+  <rect x="1610" y="790" width="304" height="186" rx="8" fill="#FDFCFA" stroke="#D96B43" stroke-width="1.4"/>
+  <text x="1762" y="814" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#8E3A1C">f__JACRBR01 sole-copy (28/28)</text>
+  <rect x="1632" y="838" width="84" height="36" rx="6" fill="#F8E0D6" stroke="#D96B43" stroke-width="1.4"/>
+  <text x="1674" y="861" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#8E3A1C">Arg20</text>
+  <text x="1674" y="892" text-anchor="middle" class="sans" font-size="12.5" fill="#8E3A1C">+ Asn67 wall</text>
+  <line x1="1716" y1="856" x2="1758" y2="856" stroke="#D96B43" stroke-width="2.0" stroke-dasharray="4,3"/>
+  <rect x="1760" y="838" width="134" height="36" rx="6" fill="#D96B43" stroke="#8E3A1C" stroke-width="1.4"/>
+  <text x="1827" y="861" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">Asp93 · His94</text>
+  <text x="1827" y="892" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#8E3A1C">new His (proposed)</text>
+  <text x="1762" y="932" text-anchor="middle" class="sans" font-size="13.5" fill="#1F1E1C">1 copy only · zero PTH2 or ArfB</text>
+  <text x="1762" y="954" text-anchor="middle" class="sans" font-size="13" fill="#8E3A1C">28/28 lock H20R + E94H (24/28 M67N)</text>
+  <text x="1246" y="1032" class="sans" font-size="15.5" font-weight="600" fill="#1F1E1C">Pth active-site alignment vs 2-copy Turneriella control</text>
+  <text x="1246" y="1062" class="sans" font-size="13" font-weight="600" fill="#6B6860">Genome / copy</text>
+  <text x="1554.0" y="1062" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1F1E1C">His20</text>
+  <text x="1678.0" y="1062" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1F1E1C">Met67</text>
+  <text x="1806.0" y="1062" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8E3A1C">Glu94</text>
+  <text x="1246" y="1087" class="sans" font-size="14" font-weight="600" fill="#2C465C">E. coli (2PTH)</text>
+  <text x="1246" y="1103" class="sans" font-size="12.5" fill="#6B6860">1 copy · WT</text>
+  <rect x="1490" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1502.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="1516" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1528.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1542" y="1076" width="24" height="28" rx="3" fill="#527694"/>
+  <text x="1554.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">H</text>
+  <rect x="1568" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1580.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1594" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1606.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="1640" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1652.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="1666" y="1076" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1678.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">M</text>
+  <rect x="1692" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1704.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1742" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1754.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="1768" y="1076" width="24" height="28" rx="3" fill="#DDD9CF"/>
+  <text x="1780.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">D</text>
+  <rect x="1794" y="1076" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1806.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">E</text>
+  <rect x="1820" y="1076" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1832.0" y="1095" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <text x="1246" y="1135" class="sans" font-size="14" font-weight="600" fill="#2C465C">Basal g__DATLZC01</text>
+  <text x="1246" y="1151" class="sans" font-size="12.5" fill="#6B6860">1 copy · WT</text>
+  <rect x="1490" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1502.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1516" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1528.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1542" y="1124" width="24" height="28" rx="3" fill="#527694"/>
+  <text x="1554.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">H</text>
+  <rect x="1568" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1580.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1594" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1606.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="1640" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1652.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Y</text>
+  <rect x="1666" y="1124" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1678.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">M</text>
+  <rect x="1692" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1704.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1742" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1754.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">Y</text>
+  <rect x="1768" y="1124" width="24" height="28" rx="3" fill="#DDD9CF"/>
+  <text x="1780.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">D</text>
+  <rect x="1794" y="1124" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1806.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">E</text>
+  <rect x="1820" y="1124" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1832.0" y="1143" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <line x1="1246" y1="1162" x2="1924" y2="1162" stroke="#E5E2DA" stroke-width="1.3"/>
+  <text x="1246" y="1183" class="sans" font-size="14" font-weight="600" fill="#8E3A1C">f__JACRBR01 (0154)</text>
+  <text x="1246" y="1199" class="sans" font-size="12.5" fill="#6B6860">1 copy · 99%</text>
+  <rect x="1490" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1502.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1516" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1528.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1542" y="1172" width="24" height="28" rx="3" fill="#D96B43"/>
+  <text x="1554.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">R</text>
+  <rect x="1568" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1580.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1594" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1606.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <rect x="1640" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1652.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="1666" y="1172" width="24" height="28" rx="3" fill="#F8E0D6"/>
+  <text x="1678.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#8E3A1C">N</text>
+  <rect x="1692" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1704.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1742" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1754.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">C</text>
+  <rect x="1768" y="1172" width="24" height="28" rx="3" fill="#DDD9CF"/>
+  <text x="1780.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">D</text>
+  <rect x="1794" y="1172" width="24" height="28" rx="3" fill="#D96B43"/>
+  <text x="1806.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">H</text>
+  <rect x="1820" y="1172" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1832.0" y="1191" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">L</text>
+  <line x1="1246" y1="1210" x2="1924" y2="1210" stroke="#E5E2DA" stroke-width="1.3"/>
+  <text x="1246" y="1231" class="sans" font-size="14" font-weight="600" fill="#2C465C">Turneriella Copy 1</text>
+  <text x="1246" y="1247" class="sans" font-size="12.5" fill="#6B6860">2 copies · WT</text>
+  <rect x="1490" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1502.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">T</text>
+  <rect x="1516" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1528.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1542" y="1220" width="24" height="28" rx="3" fill="#527694"/>
+  <text x="1554.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">H</text>
+  <rect x="1568" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1580.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1594" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1606.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">A</text>
+  <rect x="1640" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1652.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="1666" y="1220" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1678.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">M</text>
+  <rect x="1692" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1704.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1742" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1754.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="1768" y="1220" width="24" height="28" rx="3" fill="#DDD9CF"/>
+  <text x="1780.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">D</text>
+  <rect x="1794" y="1220" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1806.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">E</text>
+  <rect x="1820" y="1220" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1832.0" y="1239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">V</text>
+  <text x="1246" y="1279" class="sans" font-size="14" font-weight="600" fill="#5C5952">Turneriella Copy 2</text>
+  <text x="1246" y="1295" class="sans" font-size="12.5" fill="#6B6860">2 copies · dead</text>
+  <rect x="1490" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1502.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1516" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1528.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">R</text>
+  <rect x="1542" y="1268" width="24" height="28" rx="3" fill="#F8E0D6"/>
+  <text x="1554.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#8E3A1C">K</text>
+  <rect x="1568" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1580.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">N</text>
+  <rect x="1594" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1606.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <rect x="1640" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1652.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">F</text>
+  <rect x="1666" y="1268" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1678.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">M</text>
+  <rect x="1692" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1704.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">D</text>
+  <rect x="1742" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1754.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">H</text>
+  <rect x="1768" y="1268" width="24" height="28" rx="3" fill="#DDD9CF"/>
+  <text x="1780.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#1F1E1C">D</text>
+  <rect x="1794" y="1268" width="24" height="28" rx="3" fill="#DCE6EE"/>
+  <text x="1806.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#2C465C">D</text>
+  <rect x="1820" y="1268" width="24" height="28" rx="3" fill="#F3F1EB"/>
+  <text x="1832.0" y="1287" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5C5952">I</text>
+  <text x="1854" y="1287" class="sans" font-size="13" font-weight="600" fill="#6B6860">no E94H</text>
+  <text x="1246" y="1338" class="sans" font-size="14" fill="#6B6860">Global control across 136,778 bacteria: E94H occurs in 20/20 sole-copy H20R</text>
+  <text x="1246" y="1360" class="sans" font-size="14" fill="#6B6860">f__JACRBR01 vs 62/133,078 His20 Pth (0.05%) and 0/31 2-copy Turneriellales</text>
+</svg>
