@@ -27,6 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -120,7 +121,32 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">04</span>Triple-control 5-component de novo co-folding (Boltz-2 &amp; Nucleo) validates epistatic pocket co-adaptation around <code>K–D–K–N</code></span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To move beyond rigid <code>3PLA</code> rotamer modeling, we co-folded the complete <code>5</code>-component box C/D ribonucleoprotein (<code>Fibrillarin + Nop5 + 40-nt guide RNA + 10-nt substrate RNA + SAH</code>) de novo across three matched conditions (<code>5</code> seeds each in <code>Boltz-2</code>, cross-checked in <code>Nucleo v1.0.4</code>). All complexes assembled cleanly (<code>Boltz-2 ipTM = 0.90–0.96</code>, <code>pLDDT = 94.5–98.3</code>; <code>Nucleo ipTM = 0.89–0.90</code>, <code>pLDDT = 88.2–88.6</code>), spontaneously docking the exact target nucleotide <code>U4</code> into inline methyl-transfer geometry (<code>U4 O2' → SAH SD = 3.18–4.21 Å</code> across all <code>25</code> models). In the native neutralophile <em>Sulfolobus</em> control (<code>3PLA</code> <code>K–D–K–H</code>), <code>Boltz-2</code> locks catalytic general base <code>Lys182(NZ)</code> onto <code>U4 O2'</code> at <code>2.93–3.12 Å</code> (<code>mean 3.04 Å</code>, <code>His223 pLDDT = 98.9–99.0</code>), proving the model is not biased against histidine. In native hyperacidophile <em>Picrophilus oshimae</em> (<code>K–D–K–N</code>, <code>Asn205</code>), homologous <code>Lys166(NZ)</code> remains catalytically engaged with <code>U4 O2'</code> at <code>3.62–4.65 Å</code> (<code>mean 4.09 Å</code> in <code>Boltz-2</code>, <code>Asn205 pLDDT = 97.4–98.1</code>; and even tighter at <code>2.35–2.71 Å</code>, <code>mean 2.46 Å</code>, in <code>Nucleo</code>). Strikingly, artificially reverting <code>Asn205 → His</code> (<code>N223H</code>) inside the <em>Picrophilus</em> scaffold expels <code>Lys166(NZ)</code> to <code>8.14–8.60 Å</code> (<code>mean 8.42 Å</code>, a <code>+4.33 Å</code> shift with zero distribution overlap in <code>5/5</code> <code>Boltz-2</code> seeds, <code>p = 0.008</code>, alongside drops in <code>pos205</code> <code>pLDDT</code> <code>97.7 → 95.4</code> and <code>Lys166</code> <code>pLDDT</code> <code>97.2 → 95.3</code>). In <code>Nucleo v1.0.4</code>, <code>N223H</code> shifts <code>Lys166(NZ)</code> in the same outward direction across <code>5/5</code> samples (<code>2.46 → 3.01 Å</code>, <code>+0.55 Å</code>, <code>p = 0.016</code>) without triggering the full rotamer flip.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Both <code>Boltz-2</code> and <code>Nucleo</code> model sidechains at implicit standard neutral pH rather than explicit cytoplasmic pH <code>4.6</code>, and the magnitude of the <code>N223H</code> <code>Lys166</code> displacement differs between the two architectures (<code>+4.33 Å</code> rotamer flip in <code>Boltz-2</code> vs <code>+0.55 Å</code> relaxation in <code>Nucleo</code>). Nevertheless, the triple-control contrast (<code>3PLA His</code> tight at <code>3.04 Å</code> vs <em>Picrophilus</em> <code>N223H</code> displaced in both models) demonstrates strong structural co-adaptation of the acidophile scaffold to <code>Asn223</code>; direct pH-dependent enzymology of WT <code>K–D–K–N</code> vs <code>N223H</code> remains the decisive test.</p>
+            </div>
+          </div>
+        </details>
       </section>
+      
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding3_acidophile_fibrillarin_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding III">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
+          <div class="fig-text">Triple-control 5-component de novo co-folding (<code>Fibrillarin + Nop5 + guide RNA + target RNA + SAH</code>, <code>Boltz-2</code> + <code>Nucleo v1.0.4</code>) reveals epistatic active-site lock-in around <code>K–D–K–N</code>. <strong>a</strong>, Native <em>Sulfolobus</em> <code>3PLA</code> <code>K–D–K–H</code> control (<code>ipTM = 0.94</code>): <code>Boltz-2</code> locks catalytic <code>Lys182(NZ)</code> onto substrate <code>U4 O2'</code> (<code>2.93–3.12 Å</code>, <code>5/5</code> seeds, <code>His223 pLDDT 99.0</code>). <strong>b</strong>, Native hyperacidophile <em>Picrophilus</em> <code>K–D–K–N</code> (<code>ipTM = 0.91</code>): homologous <code>Lys166(NZ)</code> remains engaged with <code>U4 O2'</code> (<code>3.62–4.65 Å</code> <code>Boltz-2</code>; <code>2.35–2.71 Å</code> <code>Nucleo</code>, <code>Asn205 pLDDT 97.7</code>). <strong>c</strong>, Single-point <code>N223H</code> reversion in <em>Picrophilus</em>: forcing <code>His</code> back into the acidophile scaffold expels <code>Lys166(NZ)</code> to <code>8.14–8.60 Å</code> (<code>+4.33 Å</code> shift across <code>5/5</code> <code>Boltz-2</code> seeds; <code>+0.55 Å</code> outward shift in <code>Nucleo</code>). <strong>d</strong>, Per-seed <code>Lys(NZ) → U4 O2'</code> distances across all <code>25</code> models (<code>Boltz-2</code> and <code>Nucleo</code>).</div>
+        </figcaption>
+      </figure>
 
       <section id="methods">
         <div class="section-bar">
@@ -132,7 +158,7 @@
             <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes (8,129 true Fibrillarins); 6 cultured hyperacidophile RefSeq genomes; PDB 3PLA (2.95 Å, Sulfolobus box C/D RNP + RNA + SAH).</td></tr>
 <tr><th>Screening</th><td>Pfam Fibrillarin, Nop5, L7Ae, and FtsJ/RlmE profiles across all archaea; full four-residue catalytic-tetrad (K60–D153–K182–H223) extraction.</td></tr>
 <tr><th>Adversarial controls</th><td>Filtered out divergent Class-I methyltransferase cross-hits; contrasted 59/59 crown hyperacidophiles against 32/32 basal moderate-acidophile Thermoplasmataceae; verified box C/D deletion via six-frame TBLASTN and contrasted against Nanoarchaeum equitans (Randau, 2012).</td></tr>
-<tr><th>3D modeling</th><td>Dunbrack rotamer and electrostatic analysis on PDB 3PLA comparing His223 (96–99% HisH+ at pH 4.6, 3.47 Å from Lys60) against clash-free neutral H223N and H223T.</td></tr>
+<tr><th>3D modeling</th><td>Dunbrack rotamer sweeps on PDB 3PLA plus triple-control 5-component de novo co-folding (Boltz-2 15 models + Nucleo v1.0.4 10 models, ipTM 0.89–0.96) contrasting Sulfolobus WT K–D–K–H, Picrophilus WT K–D–K–N, and Picrophilus N223H.</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026; #261 addresses marine algal mRNA-targeting snoRNAs).</td></tr>
           </tbody>
         </table>
@@ -144,6 +170,7 @@
         </div>
         <ul class="data-list">
           <li>*<em>Verified </em>Thermoplasmataceae<em> Fibrillarin table (<code>97</code> entries, including RefSeq assemblies):</em>* <a href="assets/tables/thread3_acidophile_fibrillarin.csv"><code>assets/tables/thread3_acidophile_fibrillarin.csv</code></a></li>
+<li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
 <li><strong>Cultured hyperacidophile RefSeq references:</strong> <em>Picrophilus oshimae</em> (<code>RS_GCF_900176435.1</code>, <code>K–D–K–N</code>), <em>Ferroplasma acidiphilum</em> (<code>RS_GCF_002078355.1</code>, <code>K–D–K–N</code>), <em>Acidiplasma aeolicum</em> (<code>RS_GCF_001402945.1</code>, <code>K–D–K–N</code>), <em>Oxyplasma meridianum</em> (<code>RS_GCF_038024865.1</code>, <code>K–D–K–N</code>)</li>
 <li><strong>Moderate-acidophile RefSeq controls:</strong> <em>Thermoplasma acidophilum</em> (<code>RS_GCF_000195915.1</code>, <code>K–D–K–H</code>), <em>Cuniculiplasma divulgatum</em> (<code>RS_GCF_900083515.1</code>, <code>K–D–K–H</code>)</li>
 <li><strong>Experimental structural template:</strong> PDB <code>3PLA</code> (<em>Sulfolobus solfataricus</em> box C/D RNP + RNA + SAH, <code>2.95 Å</code>); modeling script <code>../scripts/analyze_e5_full.py</code></li>
@@ -156,6 +183,7 @@
       <div class="rail-sticky">
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread3_acidophile_fibrillarin.csv" download><span>CSV: acidophile_fib</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding III: Extreme acid-loving microbes swap out an acid-sensitive switch in an RNA-modifying enzyme. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

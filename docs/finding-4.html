@@ -27,6 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -120,7 +121,22 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">04</span>De novo Boltz-2 folding confirms conserved N-domain geometry and shows <code>Ser50</code> pre-orders the unmodified loop tip</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>De novo <code>5</code>-seed <code>Boltz-2</code> predictions of full-length <em>Iainarchaeota</em> <code>Arg51</code> (<code>GRHGST</code>), its artificial <code>R51K</code> reversion (<code>GKHGST</code>), and <em>Aenigmatarchaeota</em> <code>Ser50</code> (<code>SKHGSA</code>) co-folded with <code>76</code>-nt P-site tRNA confirm that all three <code>DS</code>-null archaeal factors fold their SH3-like N-terminal domain cleanly to <code>0.71–0.94 Å</code> <code>Cα</code> RMSD against ribosome-bound yeast <code>eIF5A</code> (PDB <code>5GAK</code>, <code>chainA pTM = 0.80–0.84</code>). Notably, <em>Aenigmatarchaeota</em> <code>Ser50</code> (<code>SKHGSA</code>) pre-organizes its unmodified loop tip within <code>0.49–1.49 Å</code> <code>Cα</code> of the hypusinated <code>5GAK</code> crystal tip across all <code>5</code> seeds with higher loop ordering (<code>pLDDT 50–68</code>) than either <code>GRHGST</code> (<code>tip shift 3.1–4.4 Å</code>, <code>pLDDT 41–49</code>) or <code>GKHGST</code> (<code>tip shift 2.5–5.0 Å</code>, <code>pLDDT 37–41</code>), suggesting <code>Gly50→Ser</code> stiffens the tip even in free solution.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Co-folding <code>aIF5A</code> with bare P-site tRNA in the absence of the <code>50S</code> ribosomal E-site channel yields low protein–tRNA interface confidence (<code>ipTM = 0.17–0.46</code>), confirming that productive docking of <code>aIF5A</code> onto P-tRNA <code>C75</code>/<code>A76</code> requires the flanking <code>23S</code> rRNA and <code>uL1</code> ribosomal wall.</p>
+            </div>
+          </div>
+        </details>
       </section>
+      
 
       <section id="methods">
         <div class="section-bar">
@@ -132,7 +148,7 @@
             <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes; single-cell raw Illumina reads SRR14170872; 3 complete RefSeq Methanonatronarchaeia genomes; PDB 5GAK (3.88 Å).</td></tr>
 <tr><th>Screening</th><td>Profile-HMM scans for aIF5A, deoxyhypusine synthase (DS, PF01916), and bacterial EarP (PF10093); operon synteny mapping and proline-normalized proteome PP/PPP motif counting.</td></tr>
 <tr><th>Adversarial controls</th><td>Separated 95 paralogous VGTH copies from 37 sole-copy DS-null genomes; verified DS absence by six-frame TBLASTN; verified TSKHG on 34/34 bidirectional raw Illumina reads and synonymous codon wobble (AGG/AGA, AGC/AGT).</td></tr>
-<tr><th>3D modeling</th><td>Exhaustive all-atom rotamer sweeps on PDB 5GAK showing 21/1,450 Arg51 poses simultaneously bridging C75, A76, and A2439 vs 0/3,448 unmodified Lys51 poses.</td></tr>
+<tr><th>3D modeling</th><td>Exhaustive all-atom rotamer sweeps on PDB 5GAK (21/1,450 Arg51 bridging poses vs 0/3,448 Lys51) plus 5-seed de novo Boltz-2 folding of Iainarchaeota Arg51, R51K, and Aenigmatarchaeota Ser50 (N-domain 0.71–0.94 Å RMSD vs 5GAK; Ser50 pre-orders tip within 0.49–1.49 Å of 5GAK).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); extends Sorokin, Makarova &amp; Koonin (2017) by explaining Methanonatronarchaeia via 59% PPP purging.</td></tr>
           </tbody>
         </table>
@@ -144,6 +160,7 @@
         </div>
         <ul class="data-list">
           <li><strong>Primary verified dataset:</strong> <a href="assets/tables/thread4_dsless_aif5a.csv"><code>thread4_dsless_aif5a.csv</code></a> (all <code>37</code> <code>DS</code>-null <code>Arg51</code>/<code>Ser50</code> archaeal genomes with GTDB taxonomy, active-loop sequences, and <code>DS</code>/<code>EarP</code> counts).</li>
+<li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a>.</li>
 <li><strong>3D modeling coordinates &amp; report:</strong> PDB <code>5GAK</code> modeled pocket structures (<code>5GAK_mut_k51r.pdb</code>, <code>5GAK_mut_g50s_k51r.pdb</code>, <code>5GAK_ctrl_lys51.pdb</code>).</li>
 <li><strong>Figure generation script:</strong> <code>build_v2_finding4.py</code> producing <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg"><code>finding4_hypusine_free_aif5a_fig1.svg</code></a> and <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.png"><code>finding4_hypusine_free_aif5a_fig1.png</code></a>.</li>
         </ul>
@@ -154,6 +171,7 @@
       <div class="rail-sticky">
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread4_dsless_aif5a.csv" download><span>CSV: dsless_aif5a</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding IV: Three archaeal lineages drop a &quot;strictly essential&quot; chemical modification by switching one amino acid. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

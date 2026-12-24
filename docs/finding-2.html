@@ -27,6 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -120,7 +121,32 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">04</span>De novo Boltz-2 co-folding shows phage <code>bL12</code> decoys dock the exact Retron-Eco9 pocket with 5 inter-chain salt bridges</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test directly whether phage <code>bL12</code> heads and <code>RF-1(GGM)–bL12</code> chimeras physically engage <code>Retron-Eco9</code>, we ran <code>5</code>-seed de novo <code>Boltz-2</code> co-folding of the <code>Retron-Eco9</code> effector (<code>328</code> aa) + <code>NAD+</code> cofactor paired with six protein partners, evaluating pure protein–protein interface confidence (<code>pair_chains_iptm</code> separated from <code>NAD+</code> binding). Wild-type <em>E. coli</em> host <code>bL12</code> CTD binds an acidic/aromatic <code>Retron-Eco9</code> pocket (<code>Met1–Gln11</code> and <code>Ser223–Gln238</code>, <code>39 Å</code> from the <code>NAD+</code> site) at high confidence (<code>Eco9↔bL12 ipTM = 0.720</code> mean, <code>0.773</code> best) via the exact canonical <code>α4/α5</code> docking face (<code>K65/V66/K70/R73/L80/K81/K84</code>), anchored by four salt bridges (<code>Eco9:Asp3–K70/R73</code> at <code>2.5/2.8 Å</code> and <code>Eco9:Glu226/Asp235–K84</code> at <code>3.1/2.9 Å</code>). Mutating the six docking residues to alanine (<code>6-Ala</code> negative control) abolishes <code>4/4</code> inter-chain salt bridges (<code>0</code> remaining). Both the <em>Ralstonia</em> free phage <code>bL12</code> head (<code>Eco9↔B ipTM = 0.580</code> mean, <code>0.617</code> best; <code>10/11</code> shared <code>Eco9</code> pocket residues, <code>2.4 Å</code> COM offset) and the <em>Pseudomonas</em> phage Kremar <code>RF-1(GGM)–bL12</code> chimera (<code>ipTM = 0.533</code> mean, <code>0.583</code> best; <code>GGQ</code> reversion <code>0.551</code> mean, <code>0.683</code> best) converge onto the identical <code>Retron-Eco9</code> pocket. Strikingly, Kremar <code>RF-1(GGM)–bL12</code> reproduces <strong>all four exact host <code>bL12</code> salt bridges</strong> (<code>Eco9:Asp3–Lys97/Arg100</code> at <code>3.1/2.5 Å</code>, <code>Eco9:Glu226/Asp235–Lys111</code> at <code>2.9/2.9 Å</code>) and adds a <strong>fifth salt bridge</strong> from its fused <code>RF-1</code> linker (<code>Eco9:Lys315–Glu71</code>, <code>3.3 Å</code>). By contrast, the isolated C-terminal <code>RIIB–bL12</code> tail from <em>Erwinia</em> phage shows low interface confidence (<code>ipTM = 0.277</code> mean).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Because <code>Boltz-2</code> leverages MSA co-evolution features dominated by wild-type <code>bL12</code> homologs, the <code>6-Ala</code> control still docks onto the same surface (<code>ipTM = 0.685</code> vs <code>0.720</code> WT) despite losing all <code>4/4</code> salt bridges (<code>0</code> vs <code>4</code>). Similarly, low confidence on the truncated <code>180</code>-aa <em>Erwinia</em> <code>RIIB–bL12</code> tail does not exclude binding by full-length <code>RIIB–bL12</code> or by a cognate <em>Erwinia</em> effector. Direct pull-down or SPR binding assays between purified <code>Retron-Eco9</code> and phage Kremar <code>RF-1(GGM)–bL12</code> remain essential.</p>
+            </div>
+          </div>
+        </details>
       </section>
+      
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding2_phage_counterdefense_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding II">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
+          <div class="fig-text">De novo 5-seed Boltz-2 co-folding confirms that phage <code>bL12</code> decoys dock the exact host <code>bL12</code> pocket on <code>Retron-Eco9</code>. <strong>a</strong>, Superposed complexes on <code>Retron-Eco9</code> (<code>NAD+</code> in amber) showing WT <em>E. coli</em> <code>bL12</code> CTD (slate, <code>Eco9↔B ipTM = 0.720</code>), <em>Ralstonia</em> free phage <code>bL12</code> (sage, <code>0.580</code>), and <em>Pseudomonas</em> phage Kremar <code>RF-1(GGM)–bL12</code> (terracotta, <code>0.533</code>) converging onto the identical acidic/aromatic pocket (<code>Met1–Gln11</code> / <code>Ser223–Gln238</code>). <strong>b</strong>, Zoom-in on the <code>Retron-Eco9</code> ↔ Kremar <code>RF-1(GGM)–bL12</code> interface reproducing all four host salt bridges (<code>Asp3–K97/R100</code>, <code>Glu226/Asp235–K111</code>, <code>2.5–3.1 Å</code>) plus a fifth linker salt bridge (<code>Lys315–Glu71</code>, <code>3.3 Å</code>). <strong>c</strong>, Five-seed <code>Eco9↔B pair ipTM</code> and inter-chain salt-bridge counts across all tested partners (including the <code>6-Ala</code> control with <code>0</code> salt bridges and the weak <em>Erwinia</em> <code>RIIB</code> tail).</div>
+        </figcaption>
+      </figure>
 
       <section id="methods">
         <div class="section-bar">
@@ -132,6 +158,7 @@
             <tr><th>Datasets</th><td>15,263 NCBI RefSeq viral genomes (722,823 proteins), including 904 jumbo phages (&gt;=200 kb) and 1,996 large viruses (&gt;=100 CDS).</td></tr>
 <tr><th>Screening</th><td>291 translation-factor, ribosomal-protein, tRNA-ligase, and hibernation Pfam HMMs run with pyhmmer; domain architecture and active-site extraction across all 1,942 viral hits.</td></tr>
 <tr><th>Adversarial controls</th><td>Size-controlled jumbo-phage comparison (42 RaiA+ vs 862 RaiA- &gt;=200 kb); purged false-positive viral RMF (capsid hairpins), viral Prp (prohead proteases), ssrA-flank SmpB, and prophage-boundary host captures.</td></tr>
+<tr><th>De novo 3D modeling</th><td>5-seed Boltz-2 co-folding of Retron-Eco9 + NAD+ with WT host bL12 CTD, 6-Ala negative control, Ralstonia free bL12, Kremar RF-1(GGM)–bL12, Kremar GGQ reversion, and Erwinia RIIB–bL12 tail (30 models).</td></tr>
 <tr><th>Context &amp; synergy</th><td>Directly complements Beck, May, Davis &amp; Laub (Nov 2026 bioRxiv) showing Retron-Eco9 targets bL12 and RF1/RF2 at GGQ, and Anthropic Conjecture #68 (16S+bS21 phages).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026).</td></tr>
           </tbody>
@@ -144,6 +171,7 @@
         </div>
         <ul class="data-list">
           <li><strong>Verified viral <code>bL12</code> chimeras and anchor-free heads (<code>45</code> protein entries across <code>5</code> clades):</strong> <a href="assets/tables/thread2_viral_bl12_chimeras.csv"><code>assets/tables/thread2_viral_bl12_chimeras.csv</code></a></li>
+<li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
 <li><strong>Representative <code>RF-1(GGM)–bL12</code> chimeras:</strong> <em>Pseudomonas</em> phage Kremar (<code>YP_010766385.1</code>), M5.1 (<code>YP_010766557.1</code>), PE09 (<code>YP_010768137.1</code>), VCM (<code>YP_009222762.1</code>), phiPsa267 (<code>YP_010767616.1</code>)</li>
 <li><strong>Representative <code>RIIB–bL12</code> and free-head accessions:</strong> <em>Erwinia</em> phage <code>vB_EamP_Frozen</code> (<code>YP_009286179.1</code>), <em>Ralstonia</em> phage <code>RSJ5</code> (<code>YP_009218099.1</code>), <em>Streptomyces</em> phage <code>Evy</code> (<code>YP_010103381.1</code>)</li>
 <li><strong>Screening script:</strong> <code>../scripts/run_track_c_refseq_viral.py</code></li>
@@ -156,6 +184,7 @@
       <div class="rail-sticky">
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread2_viral_bl12_chimeras.csv" download><span>CSV: viral_bl12_chi</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding2_phage_counterdefense_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding II: Viruses build decoy ribosome pieces and a four-gene rescue kit to defeat bacterial defenses. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

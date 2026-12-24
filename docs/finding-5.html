@@ -27,6 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -120,7 +121,32 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">04</span>De novo Boltz-2 &amp; Nucleo v1.0.4 modeling recovers the <code>23S C2555–RF2 Met244</code> contact and separates local vs. tertiary RNA shifts</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test both co-evolving interfaces de novo without ribosomal crystal templates, we ran <code>5</code>-seed <code>Boltz-2</code> RNA–protein co-folding and <code>Nucleo v1.0.4</code> (<code>nucleo_post_casp</code>) RNA 3D + chemical-reactivity (<code>ChemMap</code>) predictions. Remarkably, even on an isolated <code>116</code>-nt <code>23S</code> PTC fragment, <code>Boltz-2</code> spontaneously docks <em>Erysipelotrichaceae</em> <code>RF2 Met244</code> directly onto mutated A-loop nucleotide <code>C2555</code> in <code>5/5</code> independent seeds (<code>d(Met244 → C2555) = 3.12–3.63 Å</code>, <code>mean 3.41 ± 0.18 Å</code>, <code>ipTM = 0.504–0.576</code>), independently recovering the physical contact underlying our co-evolution screen; wild-type <em>E. coli</em> <code>RF2 Tyr244</code> docks onto <code>U2555</code> at <code>4.57–5.18 Å</code> in its top <code>2/5</code> seeds (<code>ipTM 0.42–0.47</code>). In <code>Nucleo v1.0.4</code>, the <code>23S U2555C</code> substitution leaves the intrinsic <code>116</code>-nt A-loop 3D fold completely intact (<code>local 7-nt C4' RMSD = 0.12 Å</code>, <code>global = 1.35 Å</code>, <code>pLDDT 69.6 → 70.2</code>), with <code>ChemMap</code> reactivity changes strictly localized to position <code>2555</code> itself (<code>mean |Δ| = 0.009</code> across flanking bases)—confirming a pure surface contact swap. By sharp contrast, <code>Nucleo</code> predicts that the archaeal <code>16S C1054U</code> mutation strongly perturbs the isolated <code>80</code>-nt <code>h34</code> decoding-latch fold (<code>pLDDT</code> drops <code>60.0 → 45.8</code>, <code>rna_pTM</code> drops <code>0.445 → 0.322</code>, <code>global C4' RMSD = 14.60 Å</code>, <code>3–4×</code> larger delocalized <code>ChemMap</code> shifts spilling onto <code>G1053</code>), helping explain why <em>Iainarchaeales</em> required coupled <code>aRF1</code> remodeling (<code>NIKS-P</code> + <code>YWCD</code>), while <code>Boltz-2</code> co-folding shows crown <code>aRF1</code> docking stop-codon mRNA (<code>AAAUAAAAA</code>) with higher confidence (<code>pair ipTM 0.740</code> vs <code>0.597</code> basal).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>On bare <code>116</code>-nt <code>23S</code> RNA, the <code>M244Y</code> reversion also docks near <code>C2555</code> (<code>2.77–4.06 Å</code>), and on isolated <code>80</code>-nt <code>16S h34</code> RNA without the surrounding <code>30S</code> head proteins, <code>aRF1</code> <code>NIKS+1</code> does not lock directly onto base <code>1054</code> (<code>18–60 Å</code>). Full kinetic and cryo-EM validation inside intact <code>70S</code> ribosomes remains necessary to measure the energetic discrimination of <code>Met244</code> vs <code>Tyr244</code> and <code>NIKS-P</code> vs <code>NIKS-K</code>.</p>
+            </div>
+          </div>
+        </details>
       </section>
+      
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding5_rrna_rf_coevolution_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding V">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
+          <div class="fig-text">De novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> validation of cross-subunit rRNA–release-factor co-evolution. <strong>a</strong>, <code>Boltz-2</code> de novo docking of <em>Erysipelotrichaceae</em> <code>RF2 Met244</code> (terracotta) directly onto mutated <code>23S</code> A-loop base <code>C2555</code> (slate) at <code>3.12–3.63 Å</code> across <code>5/5</code> seeds (<code>ipTM = 0.504–0.576</code>). <strong>b</strong>, <code>Nucleo v1.0.4</code> RNA-only 3D superpositions showing <code>23S U2555C</code> leaves the A-loop intact (<code>0.12 Å</code> local, <code>1.35 Å</code> global <code>C4'</code> RMSD) while archaeal <code>16S h34 C1054U</code> perturbs the isolated decoding-latch junction (<code>rna_pTM 0.445 → 0.322</code>, <code>14.6 Å</code> <code>C4'</code> RMSD). <strong>c</strong>, Five-seed <code>d(RF2 pos244 → 23S base 2555)</code> distances (top) and <code>Nucleo ChemMap</code> reactivity <code>|Δ|</code> profiles (bottom), confirming a strictly local site-56 swap in <code>23S U2555C</code> versus delocalized perturbation in <code>16S C1054U</code>.</div>
+        </figcaption>
+      </figure>
 
       <section id="methods">
         <div class="section-bar">
@@ -132,7 +158,7 @@
             <tr><th>Datasets</th><td>78,087 GTDB R232 23S rRNAs, 95,278 SILVA 138.2 LSU rRNAs, 93,770 GTDB R232 16S rRNAs paired 1-to-1 with 199,923 proteomes; PDB 6OG7 (3.30 Å), 7K00 (2.0 Å), 1VQN (2.4 Å), 6D90 (3.20 Å).</td></tr>
 <tr><th>Screening</th><td>nhmmer + hmmalign (RF02541/RF02540/RF00177/RF01959) mapped onto exact E. coli 7K00 coordinates with copy-homogeneity verification, joined against RF1, RF2, aRF1, and uL3 alignments.</td></tr>
 <tr><th>Adversarial controls</th><td>Purged all 8 apparent bacterial U2507–A2582 MAGs (mitochondrial/chimeric contigs), zombie 16S–23S pseudo-operons (DTJY01, Arsenophonus, Steffania), and fungal/plant SILVA 28S artifacts; family-stratified co-evolution checks excluding ArfB.</td></tr>
-<tr><th>3D modeling</th><td>All-atom base-pair and rotamer mutagenesis on PDB 6OG7 (C2555 N4-H···Met244 Sδ = 3.27 Å) and PDB 7K00 (U2507–A2582 0 clashes vs G2507–C2582 1.95 Å H22↔H22 clash).</td></tr>
+<tr><th>3D modeling</th><td>All-atom mutagenesis on PDB 6OG7/7K00 plus de novo 5-seed Boltz-2 RF–rRNA co-folding (25 models; Met244→C2555 = 3.12–3.63 Å in 5/5 seeds) and Nucleo v1.0.4 RNA-3D/ChemMap predictions (20 models).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); builds explicitly on Nissley et al. (2023 NAR; 2025 Nat. Microbiol.).</td></tr>
           </tbody>
         </table>
@@ -144,6 +170,7 @@
         </div>
         <ul class="data-list">
           <li><strong>Primary verified datasets:</strong> <a href="assets/tables/thread5_u2555c_rf_coev.csv"><code>thread5_u2555c_rf_coev.csv</code></a>, <a href="assets/tables/thread5_iainarchaeota_c1054u_arf1.csv"><code>thread5_iainarchaeota_c1054u_arf1.csv</code></a>, and <a href="assets/tables/thread5_ptc_2507_2582.csv"><code>thread5_ptc_2507_2582.csv</code></a>.</li>
+<li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a>.</li>
 <li><strong>3D atomic modeling templates:</strong> Model E3 (PDB <code>6OG7</code>) and Model E4 (PDB <code>7K00</code> &amp; <code>1VQN</code>).</li>
 <li><strong>Figure generation script:</strong> <code>build_v2_finding5.py</code> producing <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.svg"><code>finding5_rrna_rf_coevolution_fig1.svg</code></a> and <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.png"><code>finding5_rrna_rf_coevolution_fig1.png</code></a>.</li>
         </ul>
@@ -156,6 +183,7 @@
         <a class="rail-btn" href="assets/tables/thread5_u2555c_rf_coev.csv" download><span>CSV: u2555c_rf_coev</span><span>&darr;</span></a>
 <a class="rail-btn" href="assets/tables/thread5_iainarchaeota_c1054u_arf1.csv" download><span>CSV: iainarchaeota_</span><span>&darr;</span></a>
 <a class="rail-btn" href="assets/tables/thread5_ptc_2507_2582.csv" download><span>CSV: ptc_2507_2582</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding5_rrna_rf_coevolution_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding V: Single-letter changes in ribosomal RNA repeatedly force protein termination factors to co-evolve. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

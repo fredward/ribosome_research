@@ -63,6 +63,7 @@
             <tr><td>Prokaryotic 16S Decoding</td><td>93,770 GTDB R232 16S rRNAs (88,481 bacteria, 5,289 archaea)</td><td>Decoding center (C1054, U1498, C1402), h45 &times; KsgA, anti-SD tails</td></tr>
             <tr><td>tRNA-Mod &amp; Quality Control</td><td>199,923 GTDB R232 proteomes &times; 99 tRNA-mod &amp; RQC/recycling HMMs</td><td>2.5M alignments: ABCE1 Fe-S dismantling, Pth His20 migration, MnmA</td></tr>
             <tr><td>All-Atom 3D Mutagenesis</td><td>9 cryo-EM / X-ray PDB structures (1.2–3.88 &Aring;)</td><td>Dunbrack rotamer sweeps, clash/H-bond audits, ChimeraX models</td></tr>
+            <tr><td>De Novo 3D Co-Folding</td><td>39 target complexes &times; 5 seeds = 195 models (31 Boltz-2 v2.2.1 + 8 Nucleo v1.0.4)</td><td>Independent two-model structural validation, ChemMap RNA reactivity, salt-bridge &amp; active-site geometry</td></tr>
           </tbody>
         </table>
       </section>
@@ -114,6 +115,10 @@
           <h4>4. Genetic Code 25 (UGA &rarr; Gly) translation artifacts &amp; paralog traps</h4>
           <p>Apparent <code>G &rarr; W</code> active-site substitutions in <em>Absconditabacterales</em> and <em>UBA6164</em> (<code>SmpB</code>, <code>TGT</code>, <code>TsaD</code>, <code>TrmD</code>) traced to Table 4 translation of Code-25 <code>UGA</code> codons. Separately, 496 <code>aVLRF-1</code> paralogs, 95 <code>VGTH</code> <code>aIF5A</code> paralogs, 14 short-HMM <code>Fer4_RLI</code> false negatives, bacterial <code>Ter</code>-operon <code>PELOTA_1</code> fusions, and archaeal <code>acVLRF1</code> <code>Balon</code> cross-hits were cleanly filtered out.</p>
         </div>
+        <div class="debunk-card">
+          <h4>5. Direct Pth His94 catalytic-base migration refuted by de novo 3D co-folding</h4>
+          <p>In sole-copy <em>Chloroflexota</em> <code>f__JACRBR01</code> <code>Pth</code> (Finding VI), <code>Glu94 &rarr; His</code> co-occurs 100% with <code>His20 &rarr; Arg</code> directly adjacent to catalytic <code>Asp93</code> in 1D sequence. However, 10/10 independent de novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> models show that alternating &beta;-strand geometry points <code>His94</code> 180&deg; backward onto the opposite face of the central &beta;-sheet (<code>12.1 &Aring;</code> from ancestral <code>His20 NE2</code>, <code>7.9 &Aring;</code> from <code>Asp93</code>), refuting direct general-base replacement without &beta;-sheet unfolding and pointing instead to <code>Arg20&ndash;Asp93&ndash;Gln139</code> pocket remodeling.</p>
+        </div>
       </section>
 
       <section id="overlap">
@@ -133,8 +138,8 @@
         <div class="section-bar"><h2>Reproducibility &amp; downloads</h2></div>
         <table class="method-table">
           <tbody>
-            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>.</td></tr>
-            <tr><th>Verified CSV Tables</th><td>All 9 lightweight CSV tables are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
+            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>, <code>Boltz-2 v2.2.1</code>, <code>Nucleo v1.0.4</code>.</td></tr>
+            <tr><th>Verified CSV Tables</th><td>All 10 lightweight CSV tables (including <code>colab_3d_validation_summary.csv</code> across 195 de novo 3D models) are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
             <tr><th>License</th><td>MIT License. All figures, CSV tables, and screening scripts may be reused freely with attribution.</td></tr>
           </tbody>
         </table>

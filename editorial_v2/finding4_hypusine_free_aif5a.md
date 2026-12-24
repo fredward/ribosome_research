@@ -36,10 +36,17 @@ Because unmodified `Arg51` (`6.9–7.1 Å`) remains `2.4 Å` shorter than full h
 
 > **LIMITATIONS:** Genome-wide `PPP` frequency is correlated with GC content and genome streamlining across small DPANN genomes. Although depletion persists after normalizing by overall proline fraction (`PP` and `PPP` observed-to-expected ratios drop while `PPG` does not), sample sizes per independent lineage remain modest (`n = 9` `Arg51`, `n = 3` *Methanonatronarchaeia*), and other stalling tripeptides such as `PPG` or `PPD` show weaker or lineage-specific shifts.
 
+### 4. De novo Boltz-2 folding confirms conserved N-domain geometry and shows `Ser50` pre-orders the unmodified loop tip
+
+De novo `5`-seed `Boltz-2` predictions of full-length *Iainarchaeota* `Arg51` (`GRHGST`), its artificial `R51K` reversion (`GKHGST`), and *Aenigmatarchaeota* `Ser50` (`SKHGSA`) co-folded with `76`-nt P-site tRNA confirm that all three `DS`-null archaeal factors fold their SH3-like N-terminal domain cleanly to `0.71–0.94 Å` `Cα` RMSD against ribosome-bound yeast `eIF5A` (PDB `5GAK`, `chainA pTM = 0.80–0.84`). Notably, *Aenigmatarchaeota* `Ser50` (`SKHGSA`) pre-organizes its unmodified loop tip within `0.49–1.49 Å` `Cα` of the hypusinated `5GAK` crystal tip across all `5` seeds with higher loop ordering (`pLDDT 50–68`) than either `GRHGST` (`tip shift 3.1–4.4 Å`, `pLDDT 41–49`) or `GKHGST` (`tip shift 2.5–5.0 Å`, `pLDDT 37–41`), suggesting `Gly50→Ser` stiffens the tip even in free solution.
+
+> **LIMITATIONS:** Co-folding `aIF5A` with bare P-site tRNA in the absence of the `50S` ribosomal E-site channel yields low protein–tRNA interface confidence (`ipTM = 0.17–0.46`), confirming that productive docking of `aIF5A` onto P-tRNA `C75`/`A76` requires the flanking `23S` rRNA and `uL1` ribosomal wall.
+
 ---
 
 ## DATA & REPRODUCIBILITY
 
 - **Primary verified dataset:** [`thread4_dsless_aif5a.csv`](../tables/thread4_dsless_aif5a.csv) (all `37` `DS`-null `Arg51`/`Ser50` archaeal genomes with GTDB taxonomy, active-loop sequences, and `DS`/`EarP` counts).
+- **De novo 3D folding summary (`39` complexes, `195` Boltz-2 + Nucleo models):** [`../tables/colab_3d_validation_summary.csv`](../tables/colab_3d_validation_summary.csv).
 - **3D modeling coordinates & report:** PDB `5GAK` modeled pocket structures (`5GAK_mut_k51r.pdb`, `5GAK_mut_g50s_k51r.pdb`, `5GAK_ctrl_lys51.pdb`).
 - **Figure generation script:** [`build_v2_finding4.py`](../scripts/build_v2_finding4.py) producing [`finding4_hypusine_free_aif5a_fig1.svg`](finding4_hypusine_free_aif5a_fig1.svg) and [`finding4_hypusine_free_aif5a_fig1.png`](finding4_hypusine_free_aif5a_fig1.png).

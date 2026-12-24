@@ -31,7 +31,7 @@ FINDINGS = [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes; raw paired-end Illumina reads SRR17771679 (Zestosphaera tikiterensis NZ3); PDB 6D90 (3.20 Å) and 6XA1 (2.80 Å)."),
             ("Screening", "Profile-HMM search (pyhmmer, Pfam eRF1_1 + eRF1_2) extracting the GGQ catalytic loop and intein insertions (>=80 aa) across all archaeal proteomes."),
             ("Adversarial controls", "Removed 496 aVLRF-1 rescue paralogs (Burroughs & Aravind, 2019); verified zero backup GGQ copies via six-frame genomic TBLASTN; verified GGW codon on 5/5 bidirectional Q38 Illumina reads; confirmed canonical 23S PTC and zero stop-codon readthrough."),
-            ("3D modeling", "All-atom rotamer sweeps on PDB 6D90/6XA1 testing Trp/Met/Phe/Tyr/Ser at slot 0 paired with Ala187→Gln (+2' rescue; 1,226 clash-free poses, 3.0 Å H-bond to A2602)."),
+            ("3D modeling", "All-atom rotamer sweeps on PDB 6D90/6XA1 (1,226 clash-free poses, 3.0 Å H-bond to A2602) plus 5-seed de novo Boltz-2 folding across 4 aRF1+PTC complexes (Domain N 0.54–0.82 Å RMSD vs PDB 3VMF; native GGWSQ tracks basal GGQSQ loop within 1.13–1.86 Å vs GGWSA reversion drift 2.90 Å)."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); cleanly separated from paralogous aVLRF-1 (Burroughs & Aravind, 2019)."),
         ],
     },
@@ -43,6 +43,8 @@ FINDINGS = [
         "thread": "finding2_thread.md",
         "fig_png": "finding2_phage_counterdefense_fig1.png",
         "fig_svg": "finding2_phage_counterdefense_fig1.svg",
+        "fig2_png": "finding2_phage_counterdefense_fig2_3d.png",
+        "fig2_caption": "De novo 5-seed Boltz-2 co-folding confirms that phage `bL12` decoys dock the exact host `bL12` pocket on `Retron-Eco9`. **a**, Superposed complexes on `Retron-Eco9` (`NAD+` in amber) showing WT *E. coli* `bL12` CTD (slate, `Eco9↔B ipTM = 0.720`), *Ralstonia* free phage `bL12` (sage, `0.580`), and *Pseudomonas* phage Kremar `RF-1(GGM)–bL12` (terracotta, `0.533`) converging onto the identical acidic/aromatic pocket (`Met1–Gln11` / `Ser223–Gln238`). **b**, Zoom-in on the `Retron-Eco9` ↔ Kremar `RF-1(GGM)–bL12` interface reproducing all four host salt bridges (`Asp3–K97/R100`, `Glu226/Asp235–K111`, `2.5–3.1 Å`) plus a fifth linker salt bridge (`Lys315–Glu71`, `3.3 Å`). **c**, Five-seed `Eco9↔B pair ipTM` and inter-chain salt-bridge counts across all tested partners (including the `6-Ala` control with `0` salt bridges and the weak *Erwinia* `RIIB` tail).",
         "csvs": [("thread2_viral_bl12_chimeras.csv", "45 viral bL12 chimeras & anchor-free heads")],
         "short_hook": "Bacteria stop viral infections by sabotaging their own protein factories—tagging release factors or locking ribosomes into dormant pairs. Across 15,263 viral genomes, phages build free-floating decoy targets mimicking that exact defense checkpoint, alongside 42 giant phages carrying a four-gene kit to keep host ribosomes running.",
         "topics": ["Phages", "Release factors", "Ribosome hibernation", "Bacteria"],
@@ -50,6 +52,7 @@ FINDINGS = [
             ("Datasets", "15,263 NCBI RefSeq viral genomes (722,823 proteins), including 904 jumbo phages (>=200 kb) and 1,996 large viruses (>=100 CDS)."),
             ("Screening", "291 translation-factor, ribosomal-protein, tRNA-ligase, and hibernation Pfam HMMs run with pyhmmer; domain architecture and active-site extraction across all 1,942 viral hits."),
             ("Adversarial controls", "Size-controlled jumbo-phage comparison (42 RaiA+ vs 862 RaiA- >=200 kb); purged false-positive viral RMF (capsid hairpins), viral Prp (prohead proteases), ssrA-flank SmpB, and prophage-boundary host captures."),
+            ("De novo 3D modeling", "5-seed Boltz-2 co-folding of Retron-Eco9 + NAD+ with WT host bL12 CTD, 6-Ala negative control, Ralstonia free bL12, Kremar RF-1(GGM)–bL12, Kremar GGQ reversion, and Erwinia RIIB–bL12 tail (30 models)."),
             ("Context & synergy", "Directly complements Beck, May, Davis & Laub (Nov 2026 bioRxiv) showing Retron-Eco9 targets bL12 and RF1/RF2 at GGQ, and Anthropic Conjecture #68 (16S+bS21 phages)."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026)."),
         ],
@@ -62,6 +65,8 @@ FINDINGS = [
         "thread": "finding3_thread.md",
         "fig_png": "finding3_acidophile_fibrillarin_fig1.png",
         "fig_svg": "finding3_acidophile_fibrillarin_fig1.svg",
+        "fig2_png": "finding3_acidophile_fibrillarin_fig2_3d.png",
+        "fig2_caption": "Triple-control 5-component de novo co-folding (`Fibrillarin + Nop5 + guide RNA + target RNA + SAH`, `Boltz-2` + `Nucleo v1.0.4`) reveals epistatic active-site lock-in around `K–D–K–N`. **a**, Native *Sulfolobus* `3PLA` `K–D–K–H` control (`ipTM = 0.94`): `Boltz-2` locks catalytic `Lys182(NZ)` onto substrate `U4 O2'` (`2.93–3.12 Å`, `5/5` seeds, `His223 pLDDT 99.0`). **b**, Native hyperacidophile *Picrophilus* `K–D–K–N` (`ipTM = 0.91`): homologous `Lys166(NZ)` remains engaged with `U4 O2'` (`3.62–4.65 Å` `Boltz-2`; `2.35–2.71 Å` `Nucleo`, `Asn205 pLDDT 97.7`). **c**, Single-point `N223H` reversion in *Picrophilus*: forcing `His` back into the acidophile scaffold expels `Lys166(NZ)` to `8.14–8.60 Å` (`+4.33 Å` shift across `5/5` `Boltz-2` seeds; `+0.55 Å` outward shift in `Nucleo`). **d**, Per-seed `Lys(NZ) → U4 O2'` distances across all `25` models (`Boltz-2` and `Nucleo`).",
         "csvs": [("thread3_acidophile_fibrillarin.csv", "97 Thermoplasmataceae Fibrillarin entries & RefSeq controls")],
         "short_hook": "Microbes living in near-battery-acid springs keep an unusually acidic cell interior (pH 4.6), flipping the electric charge on histidine. Across 8,129 archaea, 58 of 59 exceptions to an essential RNA-modifying enzyme's active site occur inside these hyperacidophiles—swapping charged histidine for permanently neutral amino acids.",
         "topics": ["RNA modification", "Archaea", "Protein structure"],
@@ -69,7 +74,7 @@ FINDINGS = [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes (8,129 true Fibrillarins); 6 cultured hyperacidophile RefSeq genomes; PDB 3PLA (2.95 Å, Sulfolobus box C/D RNP + RNA + SAH)."),
             ("Screening", "Pfam Fibrillarin, Nop5, L7Ae, and FtsJ/RlmE profiles across all archaea; full four-residue catalytic-tetrad (K60–D153–K182–H223) extraction."),
             ("Adversarial controls", "Filtered out divergent Class-I methyltransferase cross-hits; contrasted 59/59 crown hyperacidophiles against 32/32 basal moderate-acidophile Thermoplasmataceae; verified box C/D deletion via six-frame TBLASTN and contrasted against Nanoarchaeum equitans (Randau, 2012)."),
-            ("3D modeling", "Dunbrack rotamer and electrostatic analysis on PDB 3PLA comparing His223 (96–99% HisH+ at pH 4.6, 3.47 Å from Lys60) against clash-free neutral H223N and H223T."),
+            ("3D modeling", "Dunbrack rotamer sweeps on PDB 3PLA plus triple-control 5-component de novo co-folding (Boltz-2 15 models + Nucleo v1.0.4 10 models, ipTM 0.89–0.96) contrasting Sulfolobus WT K–D–K–H, Picrophilus WT K–D–K–N, and Picrophilus N223H."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026; #261 addresses marine algal mRNA-targeting snoRNAs)."),
         ],
     },
@@ -88,7 +93,7 @@ FINDINGS = [
             ("Datasets", "10,122 GTDB R232 archaeal proteomes; single-cell raw Illumina reads SRR14170872; 3 complete RefSeq Methanonatronarchaeia genomes; PDB 5GAK (3.88 Å)."),
             ("Screening", "Profile-HMM scans for aIF5A, deoxyhypusine synthase (DS, PF01916), and bacterial EarP (PF10093); operon synteny mapping and proline-normalized proteome PP/PPP motif counting."),
             ("Adversarial controls", "Separated 95 paralogous VGTH copies from 37 sole-copy DS-null genomes; verified DS absence by six-frame TBLASTN; verified TSKHG on 34/34 bidirectional raw Illumina reads and synonymous codon wobble (AGG/AGA, AGC/AGT)."),
-            ("3D modeling", "Exhaustive all-atom rotamer sweeps on PDB 5GAK showing 21/1,450 Arg51 poses simultaneously bridging C75, A76, and A2439 vs 0/3,448 unmodified Lys51 poses."),
+            ("3D modeling", "Exhaustive all-atom rotamer sweeps on PDB 5GAK (21/1,450 Arg51 bridging poses vs 0/3,448 Lys51) plus 5-seed de novo Boltz-2 folding of Iainarchaeota Arg51, R51K, and Aenigmatarchaeota Ser50 (N-domain 0.71–0.94 Å RMSD vs 5GAK; Ser50 pre-orders tip within 0.49–1.49 Å of 5GAK)."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); extends Sorokin, Makarova & Koonin (2017) by explaining Methanonatronarchaeia via 59% PPP purging."),
         ],
     },
@@ -100,6 +105,8 @@ FINDINGS = [
         "thread": "finding5_thread.md",
         "fig_png": "finding5_rrna_rf_coevolution_fig1.png",
         "fig_svg": "finding5_rrna_rf_coevolution_fig1.svg",
+        "fig2_png": "finding5_rrna_rf_coevolution_fig2_3d.png",
+        "fig2_caption": "De novo `Boltz-2` and `Nucleo v1.0.4` validation of cross-subunit rRNA–release-factor co-evolution. **a**, `Boltz-2` de novo docking of *Erysipelotrichaceae* `RF2 Met244` (terracotta) directly onto mutated `23S` A-loop base `C2555` (slate) at `3.12–3.63 Å` across `5/5` seeds (`ipTM = 0.504–0.576`). **b**, `Nucleo v1.0.4` RNA-only 3D superpositions showing `23S U2555C` leaves the A-loop intact (`0.12 Å` local, `1.35 Å` global `C4'` RMSD) while archaeal `16S h34 C1054U` perturbs the isolated decoding-latch junction (`rna_pTM 0.445 → 0.322`, `14.6 Å` `C4'` RMSD). **c**, Five-seed `d(RF2 pos244 → 23S base 2555)` distances (top) and `Nucleo ChemMap` reactivity `|Δ|` profiles (bottom), confirming a strictly local site-56 swap in `23S U2555C` versus delocalized perturbation in `16S C1054U`.",
         "csvs": [
             ("thread5_u2555c_rf_coev.csv", "429 bacterial 23S U2555C + paired RF1/RF2 entries"),
             ("thread5_iainarchaeota_c1054u_arf1.csv", "102 Iainarchaeota 16S C1054U + paired aRF1 entries"),
@@ -111,7 +118,7 @@ FINDINGS = [
             ("Datasets", "78,087 GTDB R232 23S rRNAs, 95,278 SILVA 138.2 LSU rRNAs, 93,770 GTDB R232 16S rRNAs paired 1-to-1 with 199,923 proteomes; PDB 6OG7 (3.30 Å), 7K00 (2.0 Å), 1VQN (2.4 Å), 6D90 (3.20 Å)."),
             ("Screening", "nhmmer + hmmalign (RF02541/RF02540/RF00177/RF01959) mapped onto exact E. coli 7K00 coordinates with copy-homogeneity verification, joined against RF1, RF2, aRF1, and uL3 alignments."),
             ("Adversarial controls", "Purged all 8 apparent bacterial U2507–A2582 MAGs (mitochondrial/chimeric contigs), zombie 16S–23S pseudo-operons (DTJY01, Arsenophonus, Steffania), and fungal/plant SILVA 28S artifacts; family-stratified co-evolution checks excluding ArfB."),
-            ("3D modeling", "All-atom base-pair and rotamer mutagenesis on PDB 6OG7 (C2555 N4-H···Met244 Sδ = 3.27 Å) and PDB 7K00 (U2507–A2582 0 clashes vs G2507–C2582 1.95 Å H22↔H22 clash)."),
+            ("3D modeling", "All-atom mutagenesis on PDB 6OG7/7K00 plus de novo 5-seed Boltz-2 RF–rRNA co-folding (25 models; Met244→C2555 = 3.12–3.63 Å in 5/5 seeds) and Nucleo v1.0.4 RNA-3D/ChemMap predictions (20 models)."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); builds explicitly on Nissley et al. (2023 NAR; 2025 Nat. Microbiol.)."),
         ],
     },
@@ -123,17 +130,19 @@ FINDINGS = [
         "thread": "finding6_thread.md",
         "fig_png": "finding6_abce1_and_pth_fig1.png",
         "fig_svg": "finding6_abce1_and_pth_fig1.svg",
+        "fig2_png": "finding6_abce1_and_pth_fig2_3d.png",
+        "fig2_caption": "De novo `Boltz-2` and `Nucleo v1.0.4` 3D validation confirms the `ABCE1` metal-free wedge and **refutes** direct `His94` catalytic-base migration in `Pth`. **Top (ABCE1, 25 Boltz-2 models):** `N1–75` folds cleanly across Stage 1 `8-Cys` *P. abyssi* (`2× SF4`, `pLDDT 92.2`), Stage 2 `4-Cys` *Woesearchaeales* (`1× SF4`, `RMSD 2.2 Å`, `pLDDT 91.5`), and Stage 3 `0-Cys` *Nanosalina* (`pLDDT 86.3`, `+41%` hydrophobic packing + `Asp32–His62` `3.0 Å` salt bridge; `Zn2+` rejected `15–32 Å` away to the Walker-A ATP site in `5/5` seeds). **Bottom (Pth, 10/10 Boltz-2 + Nucleo consensus):** Whereas `Boltz-2` reproduces *E. coli* `3VJR` to `0.25 Å`, in `f__JACRBR01` (`H20R + E94H`), alternating β-strand geometry points `His94` `180°` backward onto the opposite β-sheet face (`12.1 Å` from ancestral `His20 NE2`, `7.9 Å` from `Asp93`, `cos = −0.67` `Boltz-2` / `−0.97` `Nucleo`), refuting direct `His94` general-base substitution while placing `Arg20` directly in the `His20` pocket (`3.1 Å` from `Asp93`, `2.7 Å` from `Gln139`).",
         "csvs": [
             ("thread6_abce1_dismantling.csv", "259 archaeal genomes spanning all four ABCE1 stages"),
             ("thread6_pth_his_migration.csv", "100 bacterial Pth genes (JACRBR01 + Turneriellales controls)"),
         ],
-        "short_hook": "After a protein finishes, archaea and eukaryotes split the ribosome apart with an iron-sulfur motor (ABCE1), while bacteria clear dropped-off chains with an enzyme (Pth) conserved in 99.97% of species. Complete archaeal chromosomes dismantle ABCE1 in four clean steps—and a sole-copy bacterial family moves Pth's catalytic switch across its active pocket.",
+        "short_hook": "After a protein finishes, archaea and eukaryotes split the ribosome apart with an iron-sulfur motor (ABCE1), while bacteria clear dropped-off chains with an enzyme (Pth) conserved in 99.97% of species. Complete archaeal chromosomes dismantle ABCE1 into a folded metal-free wedge all the way to deletion—while 3D folding of sole-copy bacterial Pth catches a 1D sequence trap and reveals an Arg20-rewired active site.",
         "topics": ["Ribosome recycling", "Archaea", "Bacteria", "Protein structure"],
         "methods": [
-            ("Datasets", "199,923 GTDB R232 proteomes (120,230 high-completeness bacteria, 4,442 archaea; 2.5M detailed active-site alignments), including 10 complete single-contig archaeal RefSeq chromosomes; PDB 2PTH (1.2 Å) and 3VJR."),
+            ("Datasets", "199,923 GTDB R232 proteomes (120,230 high-completeness bacteria, 4,442 archaea; 2.5M detailed active-site alignments), including 10 complete single-contig archaeal RefSeq chromosomes; PDB 2PTH (1.2 Å), 3VJR, and 3BK7."),
             ("Screening", "99 curated tRNA-modification, ribosome-recycling, and RQC Pfam HMMs streamed via pyhmmer; automated invariant-column breaker scan across 24 catalytic domains."),
             ("Adversarial controls", "BLASTP + six-frame genomic TBLASTN across 27 archaea cleanly filtered 14 short-HMM Fer4_RLI false negatives from true 4-Cys, 0-Cys, and deleted clades; Pth H20R+E94H sole-copy lineage verified Pth=1/PTH2=0/ArfB=0 by TBLASTN and contrasted against 2-copy Turneriellales natural controls."),
-            ("3D mapping", "Exact structural mapping of ABCE1 Cluster I/II cross-ligation (Barthelme et al., 2007) and Pth His20–Met67–Asp93–Glu94 distances to tRNA G3 in PDB 2PTH/3VJR."),
+            ("De novo 3D modeling", "60 de novo models (25 Boltz-2 ABCE1 across 8/4/0-Cys + Zn2+ negative test; 25 Boltz-2 + 10 Nucleo v1.0.4 Pth–tRNA complexes superposed onto PDB 3VJR and 3BK7)."),
             ("Overlap audit", "0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026)."),
         ],
     },
@@ -504,6 +513,22 @@ def build_finding_page(idx: int, f: dict, parsed: dict, posts: list[str]) -> str
           <div class="thread-post-body">{html.escape(post)}</div>
         </div>""")
 
+    fig2_html = ""
+    fig2_toc = ""
+    if f.get("fig2_png"):
+        fig2_toc = '<li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>'
+        fig2_html = f"""
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/{f['fig2_png']}" alt="Figure 2 (De novo 3D validation) for Finding {f['roman']}">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
+          <div class="fig-text">{md_inline(f.get('fig2_caption', ''))}</div>
+        </figcaption>
+      </figure>"""
+
     cite_str = f"Translation Atlas (2026). Finding {f['roman']}: {parsed['title']}. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."
 
     return f"""<!DOCTYPE html>
@@ -524,6 +549,7 @@ def build_finding_page(idx: int, f: dict, parsed: dict, posts: list[str]) -> str
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          {fig2_toc}
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -575,6 +601,7 @@ def build_finding_page(idx: int, f: dict, parsed: dict, posts: list[str]) -> str
         </div>
         {''.join(ev_blocks)}
       </section>
+      {fig2_html}
 
       <section id="methods">
         <div class="section-bar">
@@ -602,6 +629,7 @@ def build_finding_page(idx: int, f: dict, parsed: dict, posts: list[str]) -> str
       <div class="rail-sticky">
         <div class="rail-label">Download &amp; Share</div>
         {csv_btns}
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/{f['fig_svg']}" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread ({len(posts)})</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="{html.escape(cite_str, quote=True)}"><span>Copy Citation</span><span>&#x2398;</span></button>
@@ -700,6 +728,7 @@ def build_methods_page() -> str:
             <tr><td>Prokaryotic 16S Decoding</td><td>93,770 GTDB R232 16S rRNAs (88,481 bacteria, 5,289 archaea)</td><td>Decoding center (C1054, U1498, C1402), h45 &times; KsgA, anti-SD tails</td></tr>
             <tr><td>tRNA-Mod &amp; Quality Control</td><td>199,923 GTDB R232 proteomes &times; 99 tRNA-mod &amp; RQC/recycling HMMs</td><td>2.5M alignments: ABCE1 Fe-S dismantling, Pth His20 migration, MnmA</td></tr>
             <tr><td>All-Atom 3D Mutagenesis</td><td>9 cryo-EM / X-ray PDB structures (1.2–3.88 &Aring;)</td><td>Dunbrack rotamer sweeps, clash/H-bond audits, ChimeraX models</td></tr>
+            <tr><td>De Novo 3D Co-Folding</td><td>39 target complexes &times; 5 seeds = 195 models (31 Boltz-2 v2.2.1 + 8 Nucleo v1.0.4)</td><td>Independent two-model structural validation, ChemMap RNA reactivity, salt-bridge &amp; active-site geometry</td></tr>
           </tbody>
         </table>
       </section>
@@ -751,6 +780,10 @@ def build_methods_page() -> str:
           <h4>4. Genetic Code 25 (UGA &rarr; Gly) translation artifacts &amp; paralog traps</h4>
           <p>Apparent <code>G &rarr; W</code> active-site substitutions in <em>Absconditabacterales</em> and <em>UBA6164</em> (<code>SmpB</code>, <code>TGT</code>, <code>TsaD</code>, <code>TrmD</code>) traced to Table 4 translation of Code-25 <code>UGA</code> codons. Separately, 496 <code>aVLRF-1</code> paralogs, 95 <code>VGTH</code> <code>aIF5A</code> paralogs, 14 short-HMM <code>Fer4_RLI</code> false negatives, bacterial <code>Ter</code>-operon <code>PELOTA_1</code> fusions, and archaeal <code>acVLRF1</code> <code>Balon</code> cross-hits were cleanly filtered out.</p>
         </div>
+        <div class="debunk-card">
+          <h4>5. Direct Pth His94 catalytic-base migration refuted by de novo 3D co-folding</h4>
+          <p>In sole-copy <em>Chloroflexota</em> <code>f__JACRBR01</code> <code>Pth</code> (Finding VI), <code>Glu94 &rarr; His</code> co-occurs 100% with <code>His20 &rarr; Arg</code> directly adjacent to catalytic <code>Asp93</code> in 1D sequence. However, 10/10 independent de novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> models show that alternating &beta;-strand geometry points <code>His94</code> 180&deg; backward onto the opposite face of the central &beta;-sheet (<code>12.1 &Aring;</code> from ancestral <code>His20 NE2</code>, <code>7.9 &Aring;</code> from <code>Asp93</code>), refuting direct general-base replacement without &beta;-sheet unfolding and pointing instead to <code>Arg20&ndash;Asp93&ndash;Gln139</code> pocket remodeling.</p>
+        </div>
       </section>
 
       <section id="overlap">
@@ -770,8 +803,8 @@ def build_methods_page() -> str:
         <div class="section-bar"><h2>Reproducibility &amp; downloads</h2></div>
         <table class="method-table">
           <tbody>
-            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>.</td></tr>
-            <tr><th>Verified CSV Tables</th><td>All 9 lightweight CSV tables are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
+            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>, <code>Boltz-2 v2.2.1</code>, <code>Nucleo v1.0.4</code>.</td></tr>
+            <tr><th>Verified CSV Tables</th><td>All 10 lightweight CSV tables (including <code>colab_3d_validation_summary.csv</code> across 195 de novo 3D models) are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
             <tr><th>License</th><td>MIT License. All figures, CSV tables, and screening scripts may be reused freely with attribution.</td></tr>
           </tbody>
         </table>
@@ -812,8 +845,12 @@ def main():
     for f in FINDINGS:
         for fn in (f["fig_png"], f["fig_svg"]):
             shutil.copy2(ED_DIR / fn, ASSETS_FIG / fn)
+        if f.get("fig2_png") and (ED_DIR / f["fig2_png"]).exists():
+            shutil.copy2(ED_DIR / f["fig2_png"], ASSETS_FIG / f["fig2_png"])
         for fn, _ in f["csvs"]:
             shutil.copy2(TBL_DIR / fn, ASSETS_TBL / fn)
+    if (TBL_DIR / "colab_3d_validation_summary.csv").exists():
+        shutil.copy2(TBL_DIR / "colab_3d_validation_summary.csv", ASSETS_TBL / "colab_3d_validation_summary.csv")
 
     parsed_map = {}
     posts_map = {}

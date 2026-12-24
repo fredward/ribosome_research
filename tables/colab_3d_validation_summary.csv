@@ -1,0 +1,40 @@
+wave,model,finding,target_id,n_models,conf_mean,conf_best,ptm_mean,iptm_mean,iptm_best,pair01_iptm_mean,plddt_mean,plddt_best
+Wave1_Boltz2,Boltz-2 (v2.2.1),I (Non-GGQ aRF1),f1_basal_zesto_ggqsq_ptc,5,0.654,0.6618,0.4758,0.1718,0.1972,0.1658,77.46,78.47
+Wave1_Boltz2,Boltz-2 (v2.2.1),I (Non-GGQ aRF1),f1_micrarch_ggssa_ptc,5,0.5852,0.6028,0.5025,0.1772,0.2585,0.1649,68.72,70.74
+Wave1_Boltz2,Boltz-2 (v2.2.1),I (Non-GGQ aRF1),f1_zestosphaera_ggwsa_rev_ptc,5,0.6778,0.6849,0.5258,0.2677,0.3143,0.2367,78.03,79.95
+Wave1_Boltz2,Boltz-2 (v2.2.1),I (Non-GGQ aRF1),f1_zestosphaera_ggwsq_ptc,5,0.6698,0.6827,0.4317,0.2239,0.2439,0.2182,78.13,79.24
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_ctrl_eco9_ecoli_bl12_wt_nad,5,0.8711,0.8799,0.907,0.7987,0.8291,0.7199,88.92,89.62
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_eco9_erwinia_riib_bl12_nad,5,0.6775,0.6995,0.6924,0.3886,0.4556,0.2768,74.97,76.05
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_eco9_kremar_ggq_rev_nad,5,0.754,0.7862,0.8032,0.5801,0.6939,0.5512,79.74,81.03
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_eco9_kremar_rf1ggm_bl12_nad,5,0.7588,0.7855,0.782,0.5908,0.6358,0.5327,80.09,82.29
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_eco9_ralstonia_free_bl12_nad,5,0.7977,0.8104,0.8489,0.633,0.6657,0.5795,83.89,84.66
+Wave1_Boltz2,Boltz-2 (v2.2.1),II (Phage bL12 & Retron-Eco9),f2_negctrl_eco9_bl12_6ala_nad,5,0.8574,0.8667,0.8907,0.7585,0.794,0.6853,88.21,88.73
+Wave1_Boltz2,Boltz-2 (v2.2.1),III (Acidophile Fibrillarin),f3_3pla_sulfolobus_wt_compact,5,0.974,0.9777,0.9386,0.9388,0.9561,0.8717,98.28,98.31
+Wave1_Boltz2,Boltz-2 (v2.2.1),III (Acidophile Fibrillarin),f3_picrophilus_n223h_rev,5,0.9339,0.94,0.9239,0.9248,0.9355,0.8861,93.62,94.49
+Wave1_Boltz2,Boltz-2 (v2.2.1),III (Acidophile Fibrillarin),f3_picrophilus_wt_kdkn,5,0.9375,0.9439,0.9058,0.9063,0.9156,0.854,94.53,95.09
+Wave1_Boltz2,Boltz-2 (v2.2.1),IV (Hypusine-Free aIF5A),f4_aenig_ser50_trna,5,0.6405,0.6682,0.6002,0.2728,0.4563,0.27,73.24,75.12
+Wave1_Boltz2,Boltz-2 (v2.2.1),IV (Hypusine-Free aIF5A),f4_iain_arg51_trna,5,0.6065,0.6174,0.5829,0.1646,0.2267,0.1615,71.69,72.52
+Wave1_Boltz2,Boltz-2 (v2.2.1),IV (Hypusine-Free aIF5A),f4_iain_r51k_ctrl_trna,5,0.6045,0.6164,0.5816,0.1819,0.2703,0.1779,71.02,72.27
+Wave1_Boltz2,Boltz-2 (v2.2.1),V (rRNA-RF Co-Evolution),f5_16s_basal_c1054_arf1k,5,0.6332,0.6612,0.5182,0.2291,0.3448,0.1749,73.42,74.9
+Wave1_Boltz2,Boltz-2 (v2.2.1),V (rRNA-RF Co-Evolution),f5_16s_iain_u1054_arf1p,5,0.6352,0.6718,0.6538,0.3119,0.4471,0.2224,71.6,73.18
+Wave1_Boltz2,Boltz-2 (v2.2.1),V (rRNA-RF Co-Evolution),f5_23s_ecoli_u2555_rf2y,5,0.6599,0.701,0.5088,0.3454,0.4687,0.2863,73.85,75.9
+Wave1_Boltz2,Boltz-2 (v2.2.1),V (rRNA-RF Co-Evolution),f5_23s_erysip_c2555_m244y_rev,5,0.6997,0.7073,0.5518,0.5363,0.5975,0.4243,74.06,74.97
+Wave1_Boltz2,Boltz-2 (v2.2.1),V (rRNA-RF Co-Evolution),f5_23s_erysip_c2555_rf2m,5,0.7036,0.7133,0.5628,0.5289,0.5756,0.409,74.72,75.08
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-A (ABCE1 FeS Dismantling),f6_abce1_nanohalococcus_0cys_apo,5,0.8919,0.895,0.8986,0.8888,0.8971,0.8129,89.26,89.44
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-A (ABCE1 FeS Dismantling),f6_abce1_nanosalina_0cys_apo,5,0.8786,0.8946,0.8382,0.8738,0.9146,0.7841,87.99,88.97
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-A (ABCE1 FeS Dismantling),f6_abce1_nanosalina_0cys_zn,5,0.8789,0.8845,0.8437,0.8772,0.8942,0.4723,87.93,88.45
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-A (ABCE1 FeS Dismantling),f6_abce1_pabyssi_8cys_2sf4,5,0.8993,0.9048,0.878,0.8521,0.8576,0.5914,91.1,91.81
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-A (ABCE1 FeS Dismantling),f6_abce1_woese_4cys_1sf4,5,0.9029,0.906,0.8805,0.8617,0.8681,0.5859,91.32,91.55
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-B (Pth Active-Site Divergence),f6_pth_basal_datlzc01_wt_trna,5,0.9246,0.9365,0.9343,0.9156,0.9259,0.8884,92.68,94.1
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-B (Pth Active-Site Divergence),f6_pth_ecoli_wt_trna,5,0.9306,0.9694,0.9585,0.8455,0.9592,0.8322,95.19,97.32
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-B (Pth Active-Site Divergence),f6_pth_jacrbr01_h94e_rev_trna,5,0.9151,0.9197,0.9283,0.9002,0.914,0.8676,91.88,92.26
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-B (Pth Active-Site Divergence),f6_pth_jacrbr01_mut_trna,5,0.9162,0.9201,0.9323,0.9147,0.9459,0.8837,91.66,92.49
+Wave1_Boltz2,Boltz-2 (v2.2.1),VI-B (Pth Active-Site Divergence),f6_pth_turneriella_copy2_dead_trna,5,0.8629,0.8764,0.8984,0.7699,0.8236,0.7282,88.62,89.17
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),V (rRNA-RF Co-Evolution),nuc_16s_h34_mut_u1054,5,,,0.3074,0.0,0.0,,44.37,45.82
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),V (rRNA-RF Co-Evolution),nuc_16s_h34_wt_c1054,5,,,0.4546,0.0,0.0,,59.1,59.99
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),V (rRNA-RF Co-Evolution),nuc_23s_ptc_mut_c2555,5,,,0.646,0.0,0.0,,69.76,70.16
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),V (rRNA-RF Co-Evolution),nuc_23s_ptc_wt_u2555,5,,,0.6346,0.0,0.0,,69.1,69.61
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),III (Acidophile Fibrillarin),nuc_f3_picrophilus_n223h_rev,5,,,0.901,0.9006,0.902,,88.52,88.55
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),III (Acidophile Fibrillarin),nuc_f3_picrophilus_wt_kdkn,5,,,0.8864,0.8856,0.888,,88.18,88.21
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),VI-B (Pth Active-Site Divergence),nuc_f6_pth_ecoli_wt_trna,5,,,0.9522,0.8678,0.876,,90.91,91.29
+Wave2_Nucleo,Nucleo (v1.0.4 post_casp),VI-B (Pth Active-Site Divergence),nuc_f6_pth_jacrbr01_mut_trna,5,,,0.9058,0.853,0.854,,90.88,91.02

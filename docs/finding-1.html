@@ -27,6 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
+          
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -120,7 +121,22 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">04</span>De novo multi-seed Boltz-2 folding tests Domain M preservation and <code>+2' Gln</code> loop stabilization</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test whether replacing <code>GGQ</code> with bulky <code>Trp</code> (<code>GGWSQ</code>) perturbs the native archaeal <code>aRF1</code> fold independently of static crystal templates, we ran <code>5</code>-seed de novo <code>Boltz-2</code> predictions across four complexes: basal stepping-stone <em>Zestosphaeraceae</em> (<code>GGQSQ</code>), cultured <em>Zestosphaera tikiterensis</em> (<code>GGWSQ</code>), an artificial <code>+2'</code> reversion (<code>GGWSQ → GGWSA</code>), and <em>Micrarchaeota</em> (<code>GGSSA</code>), each co-folded with the <code>116</code>-nt <code>23S</code> peptidyl-transferase center RNA. Across all <code>15</code> <em>Zestosphaerales</em> models, Domain N matches experimental archaeal <code>aRF1</code> (PDB <code>3VMF</code>) to <code>0.54–0.82 Å</code> <code>Cα</code> RMSD. Native <code>Zestosphaera</code> <code>GGWSQ</code> preserves Domain M (<code>pLDDT 66.3–68.9</code>) and tracks the basal <code>GGQSQ</code> <code>5</code>-residue catalytic loop backbone within <code>1.13–1.86 Å</code> <code>Cα</code> RMSD (<code>4/5</code> seeds; mean <code>1.88 Å</code>, motif <code>pLDDT 44.7</code>). Reverting the compensatory <code>+2'</code> glutamine back to alanine (<code>GGWSA</code>) lowers Domain M <code>pLDDT</code> (<code>64.1–66.6</code>), lowers motif <code>pLDDT</code> (<code>42.4</code> mean), and increases loop drift from canonical <code>GGQSQ</code> (<code>1.55–3.94 Å</code>, mean <code>2.90 Å</code>), consistent with a stabilizing structural role for <code>+2' Gln</code>.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Isolated <code>116</code>-nt <code>23S</code> PTC RNA does not stably dock <code>aRF1</code> Domain M in solution (<code>ipTM = 0.17–0.31</code> across all four targets), reflecting the fact that release factors require the rigid <code>50S</code>/<code>30S</code> ribosomal cleft and P-site tRNA to lock Domain M into the PTC. Testing catalytic water positioning by <code>+2' Gln</code> de novo therefore awaits full ribosome-pocket restraint modeling or experimental cryo-EM.</p>
+            </div>
+          </div>
+        </details>
       </section>
+      
 
       <section id="methods">
         <div class="section-bar">
@@ -132,7 +148,7 @@
             <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes; raw paired-end Illumina reads SRR17771679 (Zestosphaera tikiterensis NZ3); PDB 6D90 (3.20 Å) and 6XA1 (2.80 Å).</td></tr>
 <tr><th>Screening</th><td>Profile-HMM search (pyhmmer, Pfam eRF1_1 + eRF1_2) extracting the GGQ catalytic loop and intein insertions (&gt;=80 aa) across all archaeal proteomes.</td></tr>
 <tr><th>Adversarial controls</th><td>Removed 496 aVLRF-1 rescue paralogs (Burroughs &amp; Aravind, 2019); verified zero backup GGQ copies via six-frame genomic TBLASTN; verified GGW codon on 5/5 bidirectional Q38 Illumina reads; confirmed canonical 23S PTC and zero stop-codon readthrough.</td></tr>
-<tr><th>3D modeling</th><td>All-atom rotamer sweeps on PDB 6D90/6XA1 testing Trp/Met/Phe/Tyr/Ser at slot 0 paired with Ala187→Gln (+2' rescue; 1,226 clash-free poses, 3.0 Å H-bond to A2602).</td></tr>
+<tr><th>3D modeling</th><td>All-atom rotamer sweeps on PDB 6D90/6XA1 (1,226 clash-free poses, 3.0 Å H-bond to A2602) plus 5-seed de novo Boltz-2 folding across 4 aRF1+PTC complexes (Domain N 0.54–0.82 Å RMSD vs PDB 3VMF; native GGWSQ tracks basal GGQSQ loop within 1.13–1.86 Å vs GGWSA reversion drift 2.90 Å).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); cleanly separated from paralogous aVLRF-1 (Burroughs &amp; Aravind, 2019).</td></tr>
           </tbody>
         </table>
@@ -144,6 +160,7 @@
         </div>
         <ul class="data-list">
           <li><strong>Verified non-<code>GGQ</code> sole-copy archaeal <code>aRF1</code> table (<code>281</code> entries across <code>8</code> phyla):</strong> <a href="assets/tables/thread1_non_ggq_arf1.csv"><code>assets/tables/thread1_non_ggq_arf1.csv</code></a></li>
+<li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
 <li><strong>Cultured isolate reference:</strong> <em>Zestosphaera tikiterensis</em> NZ3 (<code>GB_GCA_003056265.1</code>, gene <code>NBVN01000004.1_111</code>), raw Illumina reads <code>SRR17771679</code></li>
 <li><strong>Basal stepping-stone reference:</strong> <em>Zestosphaeraceae</em> <code>GB_GCA_038844925.1</code> (<code>JAWBQY010000001.1_23</code>, <code>GGQ–SQ</code>)</li>
 <li><strong>Polar <code>GGS–SA</code> reference:</strong> <em>Micrarchaeota</em> order <code>CABMEP01</code> (<code>GB_GCA_038880755.1</code>, <code>JAVZRC010000012.1_17</code>)</li>
@@ -157,6 +174,7 @@
       <div class="rail-sticky">
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread1_non_ggq_arf1.csv" download><span>CSV: non_ggq_arf1</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding1_non_ggq_arf1_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding I: Archaea replace the universal three-letter motif (GGQ) that cuts finished proteins free. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

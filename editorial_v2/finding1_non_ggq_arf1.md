@@ -34,9 +34,16 @@ In-silico mutagenesis of the uninhibited ribosomal termination complex (PDB `6D9
 
 > **LIMITATIONS:** Static rotamer modeling on a mammalian `80S` ribosome structure (`6D90`) does not capture backbone flexibility, archaeal-specific rRNA nucleotide differences, or the transition-state energetics of ester hydrolysis. Reconstituted in-vitro peptide-release assays and cryo-EM of *Z. tikiterensis* `aRF1` bound to an archaeal `70S` ribosome are needed to test catalytic rate and mechanism directly.
 
+### 4. De novo multi-seed Boltz-2 folding tests Domain M preservation and `+2' Gln` loop stabilization
+
+To test whether replacing `GGQ` with bulky `Trp` (`GGWSQ`) perturbs the native archaeal `aRF1` fold independently of static crystal templates, we ran `5`-seed de novo `Boltz-2` predictions across four complexes: basal stepping-stone *Zestosphaeraceae* (`GGQSQ`), cultured *Zestosphaera tikiterensis* (`GGWSQ`), an artificial `+2'` reversion (`GGWSQ → GGWSA`), and *Micrarchaeota* (`GGSSA`), each co-folded with the `116`-nt `23S` peptidyl-transferase center RNA. Across all `15` *Zestosphaerales* models, Domain N matches experimental archaeal `aRF1` (PDB `3VMF`) to `0.54–0.82 Å` `Cα` RMSD. Native `Zestosphaera` `GGWSQ` preserves Domain M (`pLDDT 66.3–68.9`) and tracks the basal `GGQSQ` `5`-residue catalytic loop backbone within `1.13–1.86 Å` `Cα` RMSD (`4/5` seeds; mean `1.88 Å`, motif `pLDDT 44.7`). Reverting the compensatory `+2'` glutamine back to alanine (`GGWSA`) lowers Domain M `pLDDT` (`64.1–66.6`), lowers motif `pLDDT` (`42.4` mean), and increases loop drift from canonical `GGQSQ` (`1.55–3.94 Å`, mean `2.90 Å`), consistent with a stabilizing structural role for `+2' Gln`.
+
+> **LIMITATIONS:** Isolated `116`-nt `23S` PTC RNA does not stably dock `aRF1` Domain M in solution (`ipTM = 0.17–0.31` across all four targets), reflecting the fact that release factors require the rigid `50S`/`30S` ribosomal cleft and P-site tRNA to lock Domain M into the PTC. Testing catalytic water positioning by `+2' Gln` de novo therefore awaits full ribosome-pocket restraint modeling or experimental cryo-EM.
+
 ## DATA & REPRODUCIBILITY
 
 - **Verified non-`GGQ` sole-copy archaeal `aRF1` table (`281` entries across `8` phyla):** [`../tables/thread1_non_ggq_arf1.csv`](../tables/thread1_non_ggq_arf1.csv)
+- **De novo 3D folding summary (`39` complexes, `195` Boltz-2 + Nucleo models):** [`../tables/colab_3d_validation_summary.csv`](../tables/colab_3d_validation_summary.csv)
 - **Cultured isolate reference:** *Zestosphaera tikiterensis* NZ3 (`GB_GCA_003056265.1`, gene `NBVN01000004.1_111`), raw Illumina reads `SRR17771679`
 - **Basal stepping-stone reference:** *Zestosphaeraceae* `GB_GCA_038844925.1` (`JAWBQY010000001.1_23`, `GGQ–SQ`)
 - **Polar `GGS–SA` reference:** *Micrarchaeota* order `CABMEP01` (`GB_GCA_038880755.1`, `JAVZRC010000012.1_17`)

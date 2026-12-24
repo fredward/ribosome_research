@@ -36,10 +36,17 @@ Immediately behind the `23S` A-loop, the canonical Watson-Crick pair `C2507–G2
 
 > **LIMITATIONS:** Why `U2507–A2582` is tolerated repeatedly in archaea and organelles yet never fixed across `78,087` bacterial `23S` rRNAs remains an open question, potentially reflecting subtle bacterial-specific constraints during `50S` assembly or peptidyl-transferase kinetics not captured in static `7K00` modeling. Likewise, the exact backbone displacement in *Micrarchaeota* `G2507–C2582` ribosomes awaits an experimental cryo-EM structure.
 
+### 4. De novo Boltz-2 & Nucleo v1.0.4 modeling recovers the `23S C2555–RF2 Met244` contact and separates local vs. tertiary RNA shifts
+
+To test both co-evolving interfaces de novo without ribosomal crystal templates, we ran `5`-seed `Boltz-2` RNA–protein co-folding and `Nucleo v1.0.4` (`nucleo_post_casp`) RNA 3D + chemical-reactivity (`ChemMap`) predictions. Remarkably, even on an isolated `116`-nt `23S` PTC fragment, `Boltz-2` spontaneously docks *Erysipelotrichaceae* `RF2 Met244` directly onto mutated A-loop nucleotide `C2555` in `5/5` independent seeds (`d(Met244 → C2555) = 3.12–3.63 Å`, `mean 3.41 ± 0.18 Å`, `ipTM = 0.504–0.576`), independently recovering the physical contact underlying our co-evolution screen; wild-type *E. coli* `RF2 Tyr244` docks onto `U2555` at `4.57–5.18 Å` in its top `2/5` seeds (`ipTM 0.42–0.47`). In `Nucleo v1.0.4`, the `23S U2555C` substitution leaves the intrinsic `116`-nt A-loop 3D fold completely intact (`local 7-nt C4' RMSD = 0.12 Å`, `global = 1.35 Å`, `pLDDT 69.6 → 70.2`), with `ChemMap` reactivity changes strictly localized to position `2555` itself (`mean |Δ| = 0.009` across flanking bases)—confirming a pure surface contact swap. By sharp contrast, `Nucleo` predicts that the archaeal `16S C1054U` mutation strongly perturbs the isolated `80`-nt `h34` decoding-latch fold (`pLDDT` drops `60.0 → 45.8`, `rna_pTM` drops `0.445 → 0.322`, `global C4' RMSD = 14.60 Å`, `3–4×` larger delocalized `ChemMap` shifts spilling onto `G1053`), helping explain why *Iainarchaeales* required coupled `aRF1` remodeling (`NIKS-P` + `YWCD`), while `Boltz-2` co-folding shows crown `aRF1` docking stop-codon mRNA (`AAAUAAAAA`) with higher confidence (`pair ipTM 0.740` vs `0.597` basal).
+
+> **LIMITATIONS:** On bare `116`-nt `23S` RNA, the `M244Y` reversion also docks near `C2555` (`2.77–4.06 Å`), and on isolated `80`-nt `16S h34` RNA without the surrounding `30S` head proteins, `aRF1` `NIKS+1` does not lock directly onto base `1054` (`18–60 Å`). Full kinetic and cryo-EM validation inside intact `70S` ribosomes remains necessary to measure the energetic discrimination of `Met244` vs `Tyr244` and `NIKS-P` vs `NIKS-K`.
+
 ---
 
 ## DATA & REPRODUCIBILITY
 
 - **Primary verified datasets:** [`thread5_u2555c_rf_coev.csv`](../tables/thread5_u2555c_rf_coev.csv), [`thread5_iainarchaeota_c1054u_arf1.csv`](../tables/thread5_iainarchaeota_c1054u_arf1.csv), and [`thread5_ptc_2507_2582.csv`](../tables/thread5_ptc_2507_2582.csv).
+- **De novo 3D folding summary (`39` complexes, `195` Boltz-2 + Nucleo models):** [`../tables/colab_3d_validation_summary.csv`](../tables/colab_3d_validation_summary.csv).
 - **3D atomic modeling templates:** Model E3 (PDB `6OG7`) and Model E4 (PDB `7K00` & `1VQN`).
 - **Figure generation script:** [`build_v2_finding5.py`](../scripts/build_v2_finding5.py) producing [`finding5_rrna_rf_coevolution_fig1.svg`](finding5_rrna_rf_coevolution_fig1.svg) and [`finding5_rrna_rf_coevolution_fig1.png`](finding5_rrna_rf_coevolution_fig1.png).
