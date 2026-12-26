@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -137,16 +137,30 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Mega-complex Boltz-2 (<code>~1,030</code> tokens) tests full <code>ABCE1 + cognate aRF1 + 2×ATP</code> ribosome-splitting complexes across all three FeS stages</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test whether dismantled <code>4-Cys</code> and <code>0-Cys</code> <code>ABCE1</code> motors still assemble functional splitting complexes with their own genome's release factor, we co-folded the complete <code>~1,030</code>-token <strong><code>ABCE1 + cognate aRF1 + 2×ATP (+ SF4)</code></strong> assemblies across all three stages (<code>20</code> models across <em>P. abyssi</em> <code>8-Cys</code>, <em>Woesearchaeales</em> <code>4-Cys</code>, <em>Nanosalina</em> <code>0-Cys</code>, and <em>Nanohalococcus</em> <code>0-Cys</code>, plus <code>10</code> conflict-free <code>clean0cys</code> re-runs after discovering that standard MSAs were <code>96%</code> contaminated with <code>8-Cys</code> homologs), benchmarking directly against the experimental cryo-EM splitting complex (<code>PDB 3JAG</code>). Every single model (<strong><code>20/20</code></strong>) cleanly closes the twin <code>2×ATP</code> nucleotide-binding motor (<code>ATP ipTM = 0.93–0.97</code>, NBD closure <code>11.0–11.4 Å</code> vs semi-open <code>14.5/12.9 Å</code> in <code>3JAG</code>). Both <strong>Stage 1 <code>8-Cys</code> (<code>5/5</code> seeds, <code>9/13</code> <code>3JAG</code> contacts)</strong> and <strong>Stage 2 <code>4-Cys</code> (<code>5/5</code> seeds, <code>8–11/13</code> <code>3JAG</code> contacts!)</strong> lock rigidly onto the exact canonical <code>aRF1 C-domain</code> splitting interface, proving that deleting Cluster II leaves splitting-complex engagement completely intact. For <strong>Stage 3 <code>0-Cys</code></strong> (<em>Nanosalina</em> and <em>Nanohalococcus</em>), replacing the conflicted <code>8-Cys</code>-dominated MSA with conflict-free N-masked Nanohaloarchaeota MSAs (<code>10</code> <code>clean0cys</code> models) retains <code>aRF1 C-domain</code> docking in <strong><code>6/10</code> models</strong> (<code>AB_ipTM</code> up to <code>0.491</code>), while revealing a noticeably more plastic free N-terminal domain (<code>FeS pLDDT 57–62</code>) than in the <code>8-Cys</code>/<code>4-Cys</code> stages—suggesting that the metal-free lever arm may rely on ribosome-assisted folding-upon-binding inside the intact <code>70S</code> cleft. Meanwhile, our independent <code>10/10</code> <code>Boltz-2 + Nucleo</code> consensus refutation of <code>Pth His94</code> direct catalytic-base migration (Section 4 above) stands completely intact.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Isolated binary <code>ABCE1 + aRF1 + 2×ATP</code> complexes lack the surrounding <code>70S</code> ribosomal RNA (<code>SRL</code>, <code>H43/44</code>, <code>h5/h14</code>) that cradles and stabilizes the swung <code>FeS</code> lever arm during active subunit splitting, which likely explains the elevated flexibility (<code>pLDDT 57–62</code>) of the <code>0-Cys</code> N-terminal wedge in solution. Cryo-EM or reconstituted <code>70S</code> splitting assays of purified <em>Nanosalina</em> <code>0-Cys</code> <code>ABCE1</code> remain necessary to measure splitting kinetics directly.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
       <figure id="figure2" class="figure-block">
         <div class="figure-frame">
-          <img src="assets/figures/finding6_abce1_and_pth_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding VI">
+          <img src="assets/figures/finding6_abce1_and_pth_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding VI">
           <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
         </div>
         <figcaption class="figure-caption">
-          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
-          <div class="fig-text">De novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> 3D validation confirms the <code>ABCE1</code> metal-free wedge and <strong>refutes</strong> direct <code>His94</code> catalytic-base migration in <code>Pth</code>. <strong>Top (ABCE1, 25 Boltz-2 models):</strong> <code>N1–75</code> folds cleanly across Stage 1 <code>8-Cys</code> <em>P. abyssi</em> (<code>2× SF4</code>, <code>pLDDT 92.2</code>), Stage 2 <code>4-Cys</code> <em>Woesearchaeales</em> (<code>1× SF4</code>, <code>RMSD 2.2 Å</code>, <code>pLDDT 91.5</code>), and Stage 3 <code>0-Cys</code> <em>Nanosalina</em> (<code>pLDDT 86.3</code>, <code>+41%</code> hydrophobic packing + <code>Asp32–His62</code> <code>3.0 Å</code> salt bridge; <code>Zn2+</code> rejected <code>15–32 Å</code> away to the Walker-A ATP site in <code>5/5</code> seeds). <strong>Bottom (Pth, 10/10 Boltz-2 + Nucleo consensus):</strong> Whereas <code>Boltz-2</code> reproduces <em>E. coli</em> <code>3VJR</code> to <code>0.25 Å</code>, in <code>f__JACRBR01</code> (<code>H20R + E94H</code>), alternating β-strand geometry points <code>His94</code> <code>180°</code> backward onto the opposite β-sheet face (<code>12.1 Å</code> from ancestral <code>His20 NE2</code>, <code>7.9 Å</code> from <code>Asp93</code>, <code>cos = −0.67</code> <code>Boltz-2</code> / <code>−0.97</code> <code>Nucleo</code>), refuting direct <code>His94</code> general-base substitution while placing <code>Arg20</code> directly in the <code>His20</code> pocket (<code>3.1 Å</code> from <code>Asp93</code>, <code>2.7 Å</code> from <code>Gln139</code>).</div>
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text">Track 2B full <code>~1,030</code>-token <code>ABCE1 + cognate aRF1 + 2×ATP</code> splitting complexes across 3 FeS dismantling stages (vs cryo-EM <code>3JAG</code>) and the <code>10/10</code> <code>Pth His94</code> refutation. <strong>a</strong>, Full splitting series (<code>20</code> models + <code>10</code> conflict-free <code>clean0cys</code> re-runs): Stage 1 <code>8-Cys</code> <em>P. abyssi</em> (<code>2× SF4</code>, <code>conf 0.837</code>, <code>AB ipTM 0.682</code>, <code>5/5</code> canonical <code>3JAG</code> <code>C-dom</code> lock) and Stage 2 <code>4-Cys</code> <em>Woesearchaeales</em> (<code>1× SF4</code>, <code>conf 0.803</code>, <code>5/5</code> canonical <code>3JAG</code> lock, <code>8–11/13</code> contacts) both engage <code>aRF1 C-domain</code> rigidly; Stage 3 <code>0-Cys</code> <em>Nanosalina</em> (<code>clean0cys</code>, <code>0× SF4</code>) closes <code>2×ATP</code> (<code>20/20</code>) and retains <code>aRF1 C-domain</code> docking (<code>6/10</code> across both <code>0-Cys</code> species) with a more plastic free wedge (<code>FeS pLDDT 57–62</code>). <strong>b</strong>, <code>Pth</code> <code>f__JACRBR01</code> (<code>H20R + E94H</code>) vs <em>E. coli</em> <code>3VJR</code> (<code>0.25 Å</code> RMSD): <code>10/10</code> <code>Boltz-2 + Nucleo</code> models show alternating <code>β</code>-strand geometry points <code>His94</code> <code>180°</code> onto the opposite <code>β</code>-face (<code>12.1 Å</code> from ancestral <code>His20</code>, <code>7.9 Å</code> from <code>Asp93</code>, <code>β-cos −0.96</code>), refuting direct <code>His94</code> base migration while placing <code>Arg20</code> in the cleft (<code>3.1 Å</code> to <code>Asp93</code>, <code>2.7 Å</code> to <code>Gln139</code>). <strong>c</strong>, Quantitative metrics: <code>2×ATP</code> pocket <code>ipTM</code> (<code>0.93–0.97</code>, <code>20/20</code> closed at <code>11.1 Å</code> vs <code>14.5 Å</code> <code>3JAG</code>), <code>aRF1 C-domain</code> docking rates, and <code>Pth</code> cleft orientation (<code>cos θ</code> vs distance to <code>Asp93 OD</code>).</div>
         </figcaption>
       </figure>
 
@@ -157,10 +171,10 @@
         </div>
         <table class="method-table">
           <tbody>
-            <tr><th>Datasets</th><td>199,923 GTDB R232 proteomes (120,230 high-completeness bacteria, 4,442 archaea; 2.5M detailed active-site alignments), including 10 complete single-contig archaeal RefSeq chromosomes; PDB 2PTH (1.2 Å), 3VJR, and 3BK7.</td></tr>
+            <tr><th>Datasets</th><td>199,923 GTDB R232 proteomes (120,230 high-completeness bacteria, 4,442 archaea; 2.5M detailed active-site alignments), including 10 complete single-contig archaeal RefSeq chromosomes; PDB 3JAG (cryo-EM splitting complex), 2PTH (1.2 Å), 3VJR, and 3BK7.</td></tr>
 <tr><th>Screening</th><td>99 curated tRNA-modification, ribosome-recycling, and RQC Pfam HMMs streamed via pyhmmer; automated invariant-column breaker scan across 24 catalytic domains.</td></tr>
 <tr><th>Adversarial controls</th><td>BLASTP + six-frame genomic TBLASTN across 27 archaea cleanly filtered 14 short-HMM Fer4_RLI false negatives from true 4-Cys, 0-Cys, and deleted clades; Pth H20R+E94H sole-copy lineage verified Pth=1/PTH2=0/ArfB=0 by TBLASTN and contrasted against 2-copy Turneriellales natural controls.</td></tr>
-<tr><th>De novo 3D modeling</th><td>60 de novo models (25 Boltz-2 ABCE1 across 8/4/0-Cys + Zn2+ negative test; 25 Boltz-2 + 10 Nucleo v1.0.4 Pth–tRNA complexes superposed onto PDB 3VJR and 3BK7).</td></tr>
+<tr><th>De novo 3D modeling</th><td>90 de novo models: Track 2B ~1,030-tok ABCE1+aRF1+2×ATP splitting complexes (20 models across 8/4/0-Cys + 10 conflict-free clean0cys re-runs vs 3JAG), plus Wave 1 ABCE1 monomer/Zn2+ tests (25 models) and Boltz-2/Nucleo Pth–tRNA complexes (35 models, 10/10 His94 refutation).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026).</td></tr>
           </tbody>
         </table>
@@ -173,7 +187,9 @@
         <ul class="data-list">
           <li><strong>Primary verified CSV tables:</strong> <a href="assets/tables/thread6_abce1_dismantling.csv"><code>thread6_abce1_dismantling.csv</code></a> (<code>259</code> archaeal genomes spanning all four <code>ABCE1</code> stages plus verified <code>8-Cys</code> sisters) and <a href="assets/tables/thread6_pth_his_migration.csv"><code>thread6_pth_his_migration.csv</code></a> (<code>100</code> <code>Pth</code> genes spanning <code>f__JACRBR01</code>, basal <code>g__DATLZC01</code>, <code>g__SZUA-185</code>, and two-copy <em>Turneriellales</em> controls).</li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a>.</li>
-<li><strong>Figure generation script:</strong> <code>build_v2_finding6.py</code> producing <a href="assets/figures/finding6_abce1_and_pth_fig1.svg"><code>finding6_abce1_and_pth_fig1.svg</code></a> and <a href="assets/figures/finding6_abce1_and_pth_fig1.png"><code>finding6_abce1_and_pth_fig1.png</code></a>.</li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a>.</li>
+<li><strong>Experimental structural benchmarks:</strong> Cryo-EM PDB <code>3JAG</code> (<code>ABCE1–eRF1</code> ribosome-splitting complex) and X-ray PDB <code>2PTH</code> / <code>3VJR</code> / <code>3BK7</code> (<code>Pth</code>–tRNA).</li>
+<li><strong>Figure generation script:</strong> <code>build_v2_finding6.py</code> producing <a href="assets/figures/finding6_abce1_and_pth_fig1.svg"><code>finding6_abce1_and_pth_fig1.svg</code></a>, <a href="assets/figures/finding6_abce1_and_pth_fig1.png"><code>finding6_abce1_and_pth_fig1.png</code></a>, and <a href="assets/figures/finding6_abce1_and_pth_fig2_3d.png"><code>finding6_abce1_and_pth_fig2_3d.png</code></a>.</li>
         </ul>
       </section>
     </main>
@@ -184,6 +200,7 @@
         <a class="rail-btn" href="assets/tables/thread6_abce1_dismantling.csv" download><span>CSV: abce1_dismantl</span><span>&darr;</span></a>
 <a class="rail-btn" href="assets/tables/thread6_pth_his_migration.csv" download><span>CSV: pth_his_migrat</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding6_abce1_and_pth_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding VI: Stepwise dismantling of an &quot;essential&quot; iron-sulfur ribosome splitter—and a rewired active site in bacterial Pth. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

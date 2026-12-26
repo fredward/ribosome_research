@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -135,16 +135,30 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Three-way explicit-protonation MD (<code>7.5 ns</code>) separates co-adapted <code>Asn205</code> catalysis from pure pH <code>4.6</code> <code>HIP⁺¹</code> electrostatic repulsion</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test cytoplasmic pH <code>4.6</code> explicitly rather than relying on neutral-pH neural networks, we ran a three-way <code>7.5 ns</code> explicit-solvent MD campaign (<code>3 × 2.5 ns</code>, <code>~140k</code> atoms) on the <em>Picrophilus</em> box C/D holoenzyme comparing native <code>wt_ASN</code> against two <code>N223H</code> trajectories initialized from <strong>identical clash-free <code>His205</code> coordinates</strong>: neutral histidine (<code>pH 7 HIE</code>, single proton <code>HE2</code>) versus doubly protonated cationic histidine (<code>pH 4.6 HIP⁺¹</code>, both <code>HD1</code> and <code>HE2</code>). Alongside a sub-Ångström Track 2B <code>Boltz-2</code> positive control of the full <code>5</code>-chain <code>3PLA</code> <em>Sulfolobus</em> holoenzyme (<code>conf 0.928</code>, Fibrillarin <code>0.45 Å</code>, catalytic RNA duplex <code>0.63 Å</code>, <code>SAH</code> <code>0.30 Å</code>, <code>K182–U4.O2' = 3.01 Å</code>), the three-way MD cleanly separates two physical forces: <strong>(a) Pocket co-adaptation</strong>—native <code>Asn205</code> tightly locks catalytic <code>K166(NZ)</code> (<code>2.84 Å</code>, <code>98%</code> H-bond) and <code>K166–U4.O2'</code> (<code>3.06 Å</code>, <code>96%</code> H-bond, <code>0.00</code> intruding waters) inside a co-adapted dry pocket that breaks even with neutral <code>HIE</code> (<code>K166–U4.O2'</code> opens to <code>5.20 Å</code>, <code>0%</code> H-bond, <code>p_blk5 = 1.33 × 10⁻⁴</code>, and <code>2.36</code> waters flood the site); and <strong>(b) Pure pH <code>4.6</code> <code>+1</code> electrostatic repulsion</strong>—protonating <code>His205</code> (<code>HIE → HIP⁺¹</code>) destroys the <code>K166→ND1</code> H-bond (<code>59% → 0%</code>), flips the imidazole ring <code>+137°</code>, adds <strong><code>+2.21 Å</code> of pure charge–charge repulsion</strong> (<code>pos205–K166</code>: <code>3.39 → 5.60 Å</code>, <code>p_blk5 = 0.0024</code>), and progressively expels <code>K166</code> away from target <code>U4.O2'</code> (<code>3.60 → 5.76 Å</code> across production blocks).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>These runs use fixed explicit protonation states (<code>HIE</code> vs <code>HIP⁺¹</code> with protonated <code>+1 K166</code>) rather than continuous constant-pH MD that dynamically titrates <code>His205</code> and <code>K166</code> together, and <code>SAH</code> heavy atoms were gently restrained to hold cofactor geometry. Measuring actual catalytic turnover (<code>k_cat</code>/<code>K_m</code>) of purified WT <code>Asn205</code> versus <code>N223H</code> <em>Picrophilus</em> Fibrillarin across pH <code>4.5–7.5</code> remains the definitive wet-lab test.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
       <figure id="figure2" class="figure-block">
         <div class="figure-frame">
-          <img src="assets/figures/finding3_acidophile_fibrillarin_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding III">
+          <img src="assets/figures/finding3_acidophile_fibrillarin_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding III">
           <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
         </div>
         <figcaption class="figure-caption">
-          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
-          <div class="fig-text">Triple-control 5-component de novo co-folding (<code>Fibrillarin + Nop5 + guide RNA + target RNA + SAH</code>, <code>Boltz-2</code> + <code>Nucleo v1.0.4</code>) reveals epistatic active-site lock-in around <code>K–D–K–N</code>. <strong>a</strong>, Native <em>Sulfolobus</em> <code>3PLA</code> <code>K–D–K–H</code> control (<code>ipTM = 0.94</code>): <code>Boltz-2</code> locks catalytic <code>Lys182(NZ)</code> onto substrate <code>U4 O2'</code> (<code>2.93–3.12 Å</code>, <code>5/5</code> seeds, <code>His223 pLDDT 99.0</code>). <strong>b</strong>, Native hyperacidophile <em>Picrophilus</em> <code>K–D–K–N</code> (<code>ipTM = 0.91</code>): homologous <code>Lys166(NZ)</code> remains engaged with <code>U4 O2'</code> (<code>3.62–4.65 Å</code> <code>Boltz-2</code>; <code>2.35–2.71 Å</code> <code>Nucleo</code>, <code>Asn205 pLDDT 97.7</code>). <strong>c</strong>, Single-point <code>N223H</code> reversion in <em>Picrophilus</em>: forcing <code>His</code> back into the acidophile scaffold expels <code>Lys166(NZ)</code> to <code>8.14–8.60 Å</code> (<code>+4.33 Å</code> shift across <code>5/5</code> <code>Boltz-2</code> seeds; <code>+0.55 Å</code> outward shift in <code>Nucleo</code>). <strong>d</strong>, Per-seed <code>Lys(NZ) → U4 O2'</code> distances across all <code>25</code> models (<code>Boltz-2</code> and <code>Nucleo</code>).</div>
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text">Three-way explicit-protonation MD (<code>7.5 ns</code>: <code>wt_ASN</code> vs neutral <code>pH 7 HIE</code> vs cationic <code>pH 4.6 HIP⁺¹</code>) and a sub-Å <code>3PLA</code> <code>5</code>-chain <code>Boltz-2</code> control separate co-adapted <code>Asn205</code> catalysis from pure pH <code>4.6</code> electrostatic repulsion. <strong>a</strong>, Aligned <code>2.5 ns</code> active-site frames (<code>Fibrillarin + SAH + A3/U4 RNA</code>): native <em>Picrophilus</em> <code>wt_ASN</code> (left) locks <code>N205–K166</code> (<code>2.84 Å</code>, <code>98%</code> HB) and <code>K166–U4.O2'</code> (<code>3.06 Å</code>, <code>96%</code> HB, <code>0.00</code> waters), whereas doubly protonated <code>HIP⁺¹</code> at pH <code>4.6</code> (right) repels <code>K166</code> (<code>HIP⁺¹–K166 = 5.60 Å</code>, <code>+2.21 Å</code> vs <code>HIE</code>) and breaks the triad (<code>K166–U4 → 5.76 Å</code>, <code>12%</code> HB). <strong>b</strong>, Equilibrium MD traces (<code>0–2.5 ns</code>, <code>5</code> blocks): <code>K166(NZ)→U4(O2')</code> (top) shows co-adapted pocket disruption even with neutral <code>HIE</code> (<code>5.20 Å</code>, <code>0%</code> HB, <code>p_blk5 = 1.33 × 10⁻⁴</code>, <code>2.36</code> waters) and late-trajectory expulsion in <code>HIP⁺¹</code> (<code>3.60 → 5.76 Å</code>); <code>pos205→K166(NZ)</code> (bottom) isolates <strong><code>+2.21 Å</code> pure electrostatic repulsion</strong> (<code>3.39 → 5.60 Å</code>, <code>p_blk5 = 0.0024</code>). Bottom right callout: Track 2B <code>5</code>-chain <code>3PLA</code> holoenzyme control (<code>Boltz-2</code>, <code>680</code> tokens, <code>conf = 0.928</code>, Fib <code>0.45 Å</code>, catalytic RNA <code>0.63 Å</code>, <code>SAH 0.30 Å</code>, <code>K182–U4.O2' = 3.01 Å</code>).</div>
         </figcaption>
       </figure>
 
@@ -158,7 +172,7 @@
             <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes (8,129 true Fibrillarins); 6 cultured hyperacidophile RefSeq genomes; PDB 3PLA (2.95 Å, Sulfolobus box C/D RNP + RNA + SAH).</td></tr>
 <tr><th>Screening</th><td>Pfam Fibrillarin, Nop5, L7Ae, and FtsJ/RlmE profiles across all archaea; full four-residue catalytic-tetrad (K60–D153–K182–H223) extraction.</td></tr>
 <tr><th>Adversarial controls</th><td>Filtered out divergent Class-I methyltransferase cross-hits; contrasted 59/59 crown hyperacidophiles against 32/32 basal moderate-acidophile Thermoplasmataceae; verified box C/D deletion via six-frame TBLASTN and contrasted against Nanoarchaeum equitans (Randau, 2012).</td></tr>
-<tr><th>3D modeling</th><td>Dunbrack rotamer sweeps on PDB 3PLA plus triple-control 5-component de novo co-folding (Boltz-2 15 models + Nucleo v1.0.4 10 models, ipTM 0.89–0.96) contrasting Sulfolobus WT K–D–K–H, Picrophilus WT K–D–K–N, and Picrophilus N223H.</td></tr>
+<tr><th>3D modeling &amp; MD</th><td>Three-way explicit-protonation MD (7.5 ns: wt_ASN vs neutral pH 7 HIE vs pH 4.6 HIP+1; separating pocket co-adaptation p_blk5 = 1.33e-4 from +2.21 Å pure HIP+1 repulsion p_blk5 = 0.0024), Track 2B 5-chain 3PLA Boltz-2 control (conf 0.928, Fib 0.45 Å, cat6bp RNA 0.63 Å), plus Wave 1 Boltz-2/Nucleo triple controls.</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026; #261 addresses marine algal mRNA-targeting snoRNAs).</td></tr>
           </tbody>
         </table>
@@ -171,10 +185,11 @@
         <ul class="data-list">
           <li>*<em>Verified </em>Thermoplasmataceae<em> Fibrillarin table (<code>97</code> entries, including RefSeq assemblies):</em>* <a href="assets/tables/thread3_acidophile_fibrillarin.csv"><code>assets/tables/thread3_acidophile_fibrillarin.csv</code></a></li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a></li>
 <li><strong>Cultured hyperacidophile RefSeq references:</strong> <em>Picrophilus oshimae</em> (<code>RS_GCF_900176435.1</code>, <code>K–D–K–N</code>), <em>Ferroplasma acidiphilum</em> (<code>RS_GCF_002078355.1</code>, <code>K–D–K–N</code>), <em>Acidiplasma aeolicum</em> (<code>RS_GCF_001402945.1</code>, <code>K–D–K–N</code>), <em>Oxyplasma meridianum</em> (<code>RS_GCF_038024865.1</code>, <code>K–D–K–N</code>)</li>
 <li><strong>Moderate-acidophile RefSeq controls:</strong> <em>Thermoplasma acidophilum</em> (<code>RS_GCF_000195915.1</code>, <code>K–D–K–H</code>), <em>Cuniculiplasma divulgatum</em> (<code>RS_GCF_900083515.1</code>, <code>K–D–K–H</code>)</li>
-<li><strong>Experimental structural template:</strong> PDB <code>3PLA</code> (<em>Sulfolobus solfataricus</em> box C/D RNP + RNA + SAH, <code>2.95 Å</code>); modeling script <code>../scripts/analyze_e5_full.py</code></li>
-<li><strong>Figure source files:</strong> <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.png"><code>finding3_acidophile_fibrillarin_fig1.png</code></a> and <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg"><code>finding3_acidophile_fibrillarin_fig1.svg</code></a></li>
+<li><strong>Experimental structural template:</strong> PDB <code>3PLA</code> (<em>Sulfolobus solfataricus</em> box C/D RNP + RNA + SAH, <code>2.95 Å</code>); modeling script <code>scripts/analyze_e5_full.py</code></li>
+<li><strong>Figure source files:</strong> <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.png"><code>finding3_acidophile_fibrillarin_fig1.png</code></a>, <a href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg"><code>finding3_acidophile_fibrillarin_fig1.svg</code></a>, and <a href="assets/figures/finding3_acidophile_fibrillarin_fig2_3d.png"><code>finding3_acidophile_fibrillarin_fig2_3d.png</code></a></li>
         </ul>
       </section>
     </main>
@@ -184,6 +199,7 @@
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread3_acidophile_fibrillarin.csv" download><span>CSV: acidophile_fib</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding3_acidophile_fibrillarin_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding III: Extreme acid-loving microbes swap out an acid-sensitive switch in an RNA-modifying enzyme. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

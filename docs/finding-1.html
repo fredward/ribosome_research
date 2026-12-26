@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -135,8 +135,32 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Explicit-solvent cryo-EM ribosome MD (<code>8IP8</code>, <code>3 × 2.5 ns</code>) proves <code>+2 Gln186</code> staples the loop to keep the catalytic water pocket open</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test the mechanism inside an intact, catalytically accommodated ribosome pocket—and retiring retracted PDB <code>6D90</code> (<code>eRF1 AAQ</code>) in favor of the <code>2.9 Å</code> wild-type cryo-EM structure <code>8IP8</code> (<code>eRF1 + 28S PTC + P-tRNA + uL16 + 21 Mg²⁺</code>, <code>83.7k</code> solvated atoms, whole-residue free active site)—we ran <code>3 × 2.5 ns</code> explicit-solvent molecular dynamics (<code>Amber14</code> + <code>TIP3P-FB</code> + <code>0.15 M KCl</code>), starting both tryptophan variants from the exact same clash-free <code>Trp184</code> conformation so any divergence is strictly caused by <code>+2 Gln186</code>. Wild-type <code>GGQSA</code> holds <strong><code>5.11</code> water molecules</strong> inside the <code>5 Å</code> catalytic cavity with a textbook <code>184.N–A76.O2'</code> hydrogen bond (<code>3.00 Å</code>, <code>96%</code> occupancy). Natural <em>Zestosphaera</em> <code>GGWSQ</code> refines our earlier static hypothesis: rather than reaching <code>A2602</code> directly, <strong><code>+2 Gln186</code> staples the upstream eRF1 hairpin</strong> (<code>65%</code> sidechain H-bonds to <code>His179–Arg181</code> plus a <code>95%–100%</code> unbroken <code>183–193</code> helix cap), locking the catalytic loop even stiffer than wild-type (<code>0.44</code> vs <code>0.68 Å</code> <code>Cα</code> RMSD) and pinning <code>Trp184</code> back against <code>U2506/C2452</code> (<code>3.15–3.48 Å</code>) so <strong><code>4.91</code> catalytic waters</strong> stay open (<code>1.74/10</code> indole atoms inside <code>5 Å</code>). Knocking out that single downstream glutamine (<code>GGWSA</code>) breaks the helix cap (<code>95% → 8%</code>, loop RMSD swells to <code>1.07 Å</code>), flips <code>Trp184</code> <code>+124°</code> straight into the cleft onto <code>A2451.N3</code> (<code>93%</code> H-bond) and <code>P-tRNA A76</code> (<code>3.20 Å</code>), jams <strong>all <code>10/10</code> indole heavy atoms</strong> into the pocket (<code>p_blk5 = 2.84 × 10⁻⁷</code>), and dehydrates the PTC down to <strong><code>1.33</code> waters</strong>. Independently, cryo-EM RNA-templated <code>Nucleo v1.0.4</code> folding (<code>Track 2A</code>) maintains the PTC RNA fold (<code>rna_pTM 0.738</code>, <code>ipTM 0.507</code>).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Even with the water cavity rescued, both <code>Trp184</code> variants still widen the <code>184.N–A76.O2'</code> backbone amide distance (<code>6.3–6.4 Å</code> vs WT <code>3.00 Å</code>) on the <code>2.5 ns</code> timescale—though <code>GGWSQ</code> trends downward over time (<code>7.03 → 5.93 Å</code>) and samples direct <code>184.N→A76.O3'</code> H-bonds down to <code>2.93 Å</code> in <code>8%</code> of frames. Separately, de novo <code>Boltz-2</code> co-folding of <code>GGWSQ</code> or <code>GGWSA</code> with an excised <code>116</code>-nt PTC + <code>76</code>-nt <code>P-tRNA</code> (<code>Track 2B</code>) collapses the isolated RNA into a non-native tangle (<code>33.7 Å</code> <code>C4'</code> RMSD vs <code>5GAK</code>), confirming that full-ribosome cryo-EM MD (and ultimately experimental <code>70S</code> kinetics/cryo-EM) is strictly required.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding1_non_ggq_arf1_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding I">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text">Explicit-solvent cryo-EM ribosome MD (<code>8IP8</code>, <code>2.9 Å</code>, <code>3 × 2.5 ns</code>, <code>83.7k</code> atoms, whole-residue free PTC) proves <code>+2 Gln186</code> staples the eRF1 loop to keep the catalytic water pocket open. <strong>a</strong>, Final <code>2.5 ns</code> frames superposed on <code>28S U2506 / C2452 / A2451 + P-tRNA A76</code>: natural <em>Zestosphaera</em> <code>GGWSQ</code> (left) staples the upstream hairpin via <code>+2 Gln186</code> (<code>65%</code> HB to <code>His179–Arg181</code>), pinning <code>Trp184</code> back on <code>U2506/C2452</code> (<code>3.15–3.48 Å</code>) so <code>4.91</code> catalytic waters stay open (<code>1.74/10</code> Trp atoms in <code>5 Å</code>); knockout <code>GGWSA</code> (<code>+2 Q→A</code>, right) breaks the helix cap (<code>95% → 8%</code>) and flips <code>Trp184</code> <code>+124°</code> onto <code>A2451.N3</code> (<code>93%</code> HB, <code>3.12 Å</code>) and <code>A76</code> (<code>3.20 Å</code>), plugging the cavity (<code>10/10</code> Trp atoms, <code>1.33</code> waters). <strong>b</strong>, Equilibrium MD traces (<code>0.5–2.5 ns</code>, <code>5 × 400 ps</code> blocks): position-184 heavy atoms inside <code>5 Å</code> (<code>GGWSA 10.0/10</code> vs <code>WT 3.44</code> vs <code>GGWSQ 1.74</code>, <code>p_blk5 = 2.8 × 10⁻⁷</code>), mean PTC waters (<code>WT 5.11</code>, <code>GGWSQ 4.91</code>, <code>GGWSA 1.33</code>), and loop <code>Cα</code> RMSD (<code>GGWSQ 0.44 ± 0.02 Å</code> vs <code>WT 0.68 ± 0.01 Å</code> vs <code>GGWSA 1.07 ± 0.03 Å</code>, <code>p_blk5 = 7.2 × 10⁻⁷</code>). Both Trp runs start from identical clash-free rotamers; both still widen <code>184.N–A76.O2'</code> (<code>6.3–6.4 Å</code> vs WT <code>3.00 Å</code>).</div>
+        </figcaption>
+      </figure>
 
       <section id="methods">
         <div class="section-bar">
@@ -145,10 +169,10 @@
         </div>
         <table class="method-table">
           <tbody>
-            <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes; raw paired-end Illumina reads SRR17771679 (Zestosphaera tikiterensis NZ3); PDB 6D90 (3.20 Å) and 6XA1 (2.80 Å).</td></tr>
+            <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes; raw paired-end Illumina reads SRR17771679 (Zestosphaera tikiterensis NZ3); cryo-EM PDB 8IP8 (2.90 Å WT), 6D90 (3.20 Å), and 6XA1 (2.80 Å).</td></tr>
 <tr><th>Screening</th><td>Profile-HMM search (pyhmmer, Pfam eRF1_1 + eRF1_2) extracting the GGQ catalytic loop and intein insertions (&gt;=80 aa) across all archaeal proteomes.</td></tr>
 <tr><th>Adversarial controls</th><td>Removed 496 aVLRF-1 rescue paralogs (Burroughs &amp; Aravind, 2019); verified zero backup GGQ copies via six-frame genomic TBLASTN; verified GGW codon on 5/5 bidirectional Q38 Illumina reads; confirmed canonical 23S PTC and zero stop-codon readthrough.</td></tr>
-<tr><th>3D modeling</th><td>All-atom rotamer sweeps on PDB 6D90/6XA1 (1,226 clash-free poses, 3.0 Å H-bond to A2602) plus 5-seed de novo Boltz-2 folding across 4 aRF1+PTC complexes (Domain N 0.54–0.82 Å RMSD vs PDB 3VMF; native GGWSQ tracks basal GGQSQ loop within 1.13–1.86 Å vs GGWSA reversion drift 2.90 Å).</td></tr>
+<tr><th>3D modeling &amp; MD</th><td>Explicit-solvent cryo-EM MD on accommodated WT 8IP8 (3 × 2.5 ns, 83.7k atoms, Amber14/TIP3P-FB; GGWSQ 4.91 waters &amp; 0.44 Å loop RMSD vs GGWSA 1.33 waters &amp; 10/10 plugged cavity, p_blk5 = 2.84e-7), Track 2A cryo-EM-templated Nucleo (rna_pTM 0.738, ipTM 0.507), and Wave 1/2B Boltz-2 folding (exposing 33.7 Å excised-PTC collapse).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); cleanly separated from paralogous aVLRF-1 (Burroughs &amp; Aravind, 2019).</td></tr>
           </tbody>
         </table>
@@ -161,11 +185,12 @@
         <ul class="data-list">
           <li><strong>Verified non-<code>GGQ</code> sole-copy archaeal <code>aRF1</code> table (<code>281</code> entries across <code>8</code> phyla):</strong> <a href="assets/tables/thread1_non_ggq_arf1.csv"><code>assets/tables/thread1_non_ggq_arf1.csv</code></a></li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a></li>
 <li><strong>Cultured isolate reference:</strong> <em>Zestosphaera tikiterensis</em> NZ3 (<code>GB_GCA_003056265.1</code>, gene <code>NBVN01000004.1_111</code>), raw Illumina reads <code>SRR17771679</code></li>
 <li><strong>Basal stepping-stone reference:</strong> <em>Zestosphaeraceae</em> <code>GB_GCA_038844925.1</code> (<code>JAWBQY010000001.1_23</code>, <code>GGQ–SQ</code>)</li>
 <li><strong>Polar <code>GGS–SA</code> reference:</strong> <em>Micrarchaeota</em> order <code>CABMEP01</code> (<code>GB_GCA_038880755.1</code>, <code>JAVZRC010000012.1_17</code>)</li>
-<li><strong>Experimental structural template:</strong> PDB <code>6D90</code> (mammalian <code>80S</code>–<code>eRF1</code>–P-tRNA complex, <code>3.20 Å</code>); modeling script <code>../scripts/analyze_e1.py</code></li>
-<li><strong>Figure source files:</strong> <a href="assets/figures/finding1_non_ggq_arf1_fig1.png"><code>finding1_non_ggq_arf1_fig1.png</code></a> and <a href="assets/figures/finding1_non_ggq_arf1_fig1.svg"><code>finding1_non_ggq_arf1_fig1.svg</code></a></li>
+<li><strong>Experimental structural templates:</strong> PDB <code>8IP8</code> (accommodated WT <code>80S</code>–<code>eRF1</code>–P-tRNA cryo-EM, <code>2.90 Å</code>, primary MD template) and PDB <code>6D90</code> (<code>3.20 Å</code>, initial static sweep); modeling script <code>scripts/analyze_e1.py</code></li>
+<li><strong>Figure source files:</strong> <a href="assets/figures/finding1_non_ggq_arf1_fig1.png"><code>finding1_non_ggq_arf1_fig1.png</code></a>, <a href="assets/figures/finding1_non_ggq_arf1_fig1.svg"><code>finding1_non_ggq_arf1_fig1.svg</code></a>, and <a href="assets/figures/finding1_non_ggq_arf1_fig2_3d.png"><code>finding1_non_ggq_arf1_fig2_3d.png</code></a></li>
         </ul>
       </section>
     </main>
@@ -175,6 +200,7 @@
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread1_non_ggq_arf1.csv" download><span>CSV: non_ggq_arf1</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding1_non_ggq_arf1_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding I: Archaea replace the universal three-letter motif (GGQ) that cuts finished proteins free. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

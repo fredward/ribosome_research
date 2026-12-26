@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -135,16 +135,30 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Mega-complex Boltz-2 head-to-head competition shows Phage Kremar seizes Site 1 and expels host <code>bL12</code></span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>Pairwise docking proves a phage chimera <em>can</em> bind <code>Retron-Eco9</code>, but real infection is a competition against abundant host <code>bL12</code> and full-length host <code>RF1</code>. Using Track 2B Mega-Complex <code>Boltz-2</code>, we ran both a <code>566</code>-token <strong>head-to-head competition</strong> (<code>Retron-Eco9 + Host E. coli bL12-CTD + Phage Kremar RF1-GGM::bL12 + NAD+</code>) and a <code>768</code>-token <strong>full host trimer</strong> (<code>Retron-Eco9 + Host bL12-CTD + full-length Host RF1 + NAD+</code>, <code>5</code> seeds each). In the head-to-head competition, Phage <code>Kremar</code> <strong>seizes canonical <code>Site 1</code> in the top-2 highest-confidence models</strong> (<code>conf 0.730</code>, occupying <code>10–11/13</code> canonical Site 1 residues within <code>1.0–2.5 Å</code> of WT <code>bL12</code>) by combining its <code>bL12</code>-mimic head with massive avidity from its fused <code>RF1-GGM</code> domain (<code>454–471</code> atom contacts, <strong><code>5.4×</code> more contacts than host <code>bL12</code></strong>). Host <code>E. coli bL12</code> is completely expelled from canonical <code>Site 1</code> (<code>0/13</code> contacts in <strong><code>5/5</code> seeds</strong>), shunted <code>~81 Å</code> across <code>Eco9</code> onto a secondary acidic patch (<code>Site 2: Asp176–Asp184</code>, <code>83–95</code> contacts). Meanwhile, in the <code>768</code>-token full host trimer, full-length host <code>RF1</code> Domain 1 natively captures <code>6/6</code> canonical <code>bL12</code> patch residues (<code>ipTM 0.61</code>, <code>4/5</code> seeds), blocking <code>Eco9</code> Site 1 (<code>0/13</code>), while <code>Eco9</code> directly engages <code>RF1</code> Domain 1 in <code>5/5</code> seeds (<code>119–297</code> atom contacts)—explaining why fusing <code>RF1-GGM</code> directly onto <code>bL12</code> gives the phage decoy such strong multivalent grip on <code>Eco9</code>.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>In the three lower-ranked head-to-head competition seeds (<code>m2–m4</code>, <code>conf 0.670–0.697</code>), <code>Kremar</code> shifts to a peripheral <code>Eco9</code> patch and leaves canonical <code>Site 1</code> vacant (though host <code>bL12</code> still gets <code>0/13</code> at Site 1 in <code>5/5</code> seeds and remains shunted to Site 2). In vitro competition binding assays (<code>K_d</code> / SPR) and phage-plaque rescue experiments in <code>Retron-Eco9+</code> hosts are needed to measure actual binding affinities and defense-escape titers.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
       <figure id="figure2" class="figure-block">
         <div class="figure-frame">
-          <img src="assets/figures/finding2_phage_counterdefense_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding II">
+          <img src="assets/figures/finding2_phage_counterdefense_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding II">
           <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
         </div>
         <figcaption class="figure-caption">
-          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
-          <div class="fig-text">De novo 5-seed Boltz-2 co-folding confirms that phage <code>bL12</code> decoys dock the exact host <code>bL12</code> pocket on <code>Retron-Eco9</code>. <strong>a</strong>, Superposed complexes on <code>Retron-Eco9</code> (<code>NAD+</code> in amber) showing WT <em>E. coli</em> <code>bL12</code> CTD (slate, <code>Eco9↔B ipTM = 0.720</code>), <em>Ralstonia</em> free phage <code>bL12</code> (sage, <code>0.580</code>), and <em>Pseudomonas</em> phage Kremar <code>RF-1(GGM)–bL12</code> (terracotta, <code>0.533</code>) converging onto the identical acidic/aromatic pocket (<code>Met1–Gln11</code> / <code>Ser223–Gln238</code>). <strong>b</strong>, Zoom-in on the <code>Retron-Eco9</code> ↔ Kremar <code>RF-1(GGM)–bL12</code> interface reproducing all four host salt bridges (<code>Asp3–K97/R100</code>, <code>Glu226/Asp235–K111</code>, <code>2.5–3.1 Å</code>) plus a fifth linker salt bridge (<code>Lys315–Glu71</code>, <code>3.3 Å</code>). <strong>c</strong>, Five-seed <code>Eco9↔B pair ipTM</code> and inter-chain salt-bridge counts across all tested partners (including the <code>6-Ala</code> control with <code>0</code> salt bridges and the weak <em>Erwinia</em> <code>RIIB</code> tail).</div>
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text">Track 2B Mega-Complex <code>Boltz-2</code> competition and host trimer modeling confirm that Phage Kremar <code>RF1-GGM::bL12</code> seizes canonical <code>Retron-Eco9 Site 1</code> and expels host <code>bL12</code>. <strong>a</strong>, Head-to-head <code>566</code>-token competition (<code>model_0</code>, <code>conf = 0.730</code>, <code>ipTM = 0.590</code>, <code>pTM = 0.787</code>): Kremar locks onto canonical <code>Site 1</code> (<code>Met1–Gln11 / Glu226–Asp235</code>, <code>10–11/13</code> residues, <code>454–471</code> atom pairs including <code>364</code> avidity contacts + <code>2</code> salt bridges from its fused <code>RF1-GGM</code> domain), expelling host <em>E. coli</em> <code>bL12-CTD</code> (<code>0/13</code> at Site 1 in <code>5/5</code> seeds) <code>~81 Å</code> away to secondary <code>Site 2</code> (<code>Asp176–Asp184</code>, <code>83–95</code> pairs). <strong>b</strong>, Full <code>768</code>-token host trimer (<code>Eco9 · bL12 · full RF1 + NAD+</code>, <code>model_0</code>, <code>conf = 0.734</code>): <code>RF1</code> Domain 1 (<code>α3: T64–E81</code>) sequesters <code>6/6</code> canonical <code>bL12</code> patch residues (<code>ipTM = 0.61</code>, <code>4/5</code> seeds) to block <code>Eco9 Site 1</code> (<code>0/13</code>), while <code>Eco9</code> directly engages <code>RF1</code> Domain 1 (<code>119–297</code> pairs, <code>5/5</code> seeds). <strong>c</strong>, Five-seed head-to-head <code>Eco9</code> atom contacts (<code>&lt; 4.5 Å</code>, left: Kremar wins Site 1 in top-2 models <code>m0–m1</code> at <code>5.4×</code> host contacts; <code>m2–m4</code> dock peripherally while host <code>bL12</code> stays at Site 2 in <code>5/5</code> seeds) and Wave 1 pairwise <code>Eco9↔B ipTM</code> + salt-bridge counts (right).</div>
         </figcaption>
       </figure>
 
@@ -158,7 +172,7 @@
             <tr><th>Datasets</th><td>15,263 NCBI RefSeq viral genomes (722,823 proteins), including 904 jumbo phages (&gt;=200 kb) and 1,996 large viruses (&gt;=100 CDS).</td></tr>
 <tr><th>Screening</th><td>291 translation-factor, ribosomal-protein, tRNA-ligase, and hibernation Pfam HMMs run with pyhmmer; domain architecture and active-site extraction across all 1,942 viral hits.</td></tr>
 <tr><th>Adversarial controls</th><td>Size-controlled jumbo-phage comparison (42 RaiA+ vs 862 RaiA- &gt;=200 kb); purged false-positive viral RMF (capsid hairpins), viral Prp (prohead proteases), ssrA-flank SmpB, and prophage-boundary host captures.</td></tr>
-<tr><th>De novo 3D modeling</th><td>5-seed Boltz-2 co-folding of Retron-Eco9 + NAD+ with WT host bL12 CTD, 6-Ala negative control, Ralstonia free bL12, Kremar RF-1(GGM)–bL12, Kremar GGQ reversion, and Erwinia RIIB–bL12 tail (30 models).</td></tr>
+<tr><th>De novo 3D modeling</th><td>Wave 1 pairwise 5-seed Boltz-2 co-folding (30 models) plus Track 2B Mega-Complex Boltz-2: 566-tok head-to-head competition (Eco9+bL12+Kremar+NAD; Kremar seizes Site 1 in top-2 models at 5.4× contacts, host bL12 expelled ~81 Å in 5/5) and 768-tok full host trimer (Eco9+bL12+RF1+NAD).</td></tr>
 <tr><th>Context &amp; synergy</th><td>Directly complements Beck, May, Davis &amp; Laub (Nov 2026 bioRxiv) showing Retron-Eco9 targets bL12 and RF1/RF2 at GGQ, and Anthropic Conjecture #68 (16S+bS21 phages).</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026).</td></tr>
           </tbody>
@@ -172,10 +186,11 @@
         <ul class="data-list">
           <li><strong>Verified viral <code>bL12</code> chimeras and anchor-free heads (<code>45</code> protein entries across <code>5</code> clades):</strong> <a href="assets/tables/thread2_viral_bl12_chimeras.csv"><code>assets/tables/thread2_viral_bl12_chimeras.csv</code></a></li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a></li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a></li>
 <li><strong>Representative <code>RF-1(GGM)–bL12</code> chimeras:</strong> <em>Pseudomonas</em> phage Kremar (<code>YP_010766385.1</code>), M5.1 (<code>YP_010766557.1</code>), PE09 (<code>YP_010768137.1</code>), VCM (<code>YP_009222762.1</code>), phiPsa267 (<code>YP_010767616.1</code>)</li>
 <li><strong>Representative <code>RIIB–bL12</code> and free-head accessions:</strong> <em>Erwinia</em> phage <code>vB_EamP_Frozen</code> (<code>YP_009286179.1</code>), <em>Ralstonia</em> phage <code>RSJ5</code> (<code>YP_009218099.1</code>), <em>Streptomyces</em> phage <code>Evy</code> (<code>YP_010103381.1</code>)</li>
-<li><strong>Screening script:</strong> <code>../scripts/run_track_c_refseq_viral.py</code></li>
-<li><strong>Figure source files:</strong> <a href="assets/figures/finding2_phage_counterdefense_fig1.png"><code>finding2_phage_counterdefense_fig1.png</code></a> and <a href="assets/figures/finding2_phage_counterdefense_fig1.svg"><code>finding2_phage_counterdefense_fig1.svg</code></a></li>
+<li><strong>Screening script:</strong> <code>scripts/run_track_c_refseq_viral.py</code></li>
+<li><strong>Figure source files:</strong> <a href="assets/figures/finding2_phage_counterdefense_fig1.png"><code>finding2_phage_counterdefense_fig1.png</code></a>, <a href="assets/figures/finding2_phage_counterdefense_fig1.svg"><code>finding2_phage_counterdefense_fig1.svg</code></a>, and <a href="assets/figures/finding2_phage_counterdefense_fig2_3d.png"><code>finding2_phage_counterdefense_fig2_3d.png</code></a></li>
         </ul>
       </section>
     </main>
@@ -185,6 +200,7 @@
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread2_viral_bl12_chimeras.csv" download><span>CSV: viral_bl12_chi</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding2_phage_counterdefense_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding II: Viruses build decoy ribosome pieces and a four-gene rescue kit to defeat bacterial defenses. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

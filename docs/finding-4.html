@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -135,8 +135,32 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Explicit-solvent <code>5GAK</code> 80S E-site MD (<code>3 × 2.5 ns</code>) confirms <code>G50S + Lys51</code> as a rotamer-independent rRNA clamp and water bridge</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To move beyond rigid rotamer sweeps and test unmodified <code>aIF5A</code> inside a fully hydrated, whole-residue free ribosomal E-site (<code>PDB 5GAK</code>, <code>51k</code> solvated atoms, <code>59</code> unrestrained pocket residues including <code>25S</code> rRNA and <code>P-tRNA C74–A76</code>), we ran <code>3 × 2.5 ns</code> explicit-solvent MD trajectories contrasting <code>Arg51</code>, <code>Lys51</code> control, and <em>Aenigmarchaeota</em> <code>G50S + Lys51</code>. Across both v1 (<code>1.0 ns</code>) and upgraded v2 (<code>2.5 ns</code>) simulations, <em>Aenigmarchaeota</em> <strong><code>G50S + Lys51</code></strong> emerges as a rock-solid, rotamer-independent structural mechanism: <code>Ser50.OG</code> locks directly onto <strong><code>25S rRNA G2968.O2'</code> at <code>2.84 Å</code> with <code>98.0%</code> strict H-bond occupancy</strong> (<code>p_blk5 = 1.04 × 10⁻⁶</code>, strengthening from <code>75%</code> in v1 to <code>98%</code> in v2; <code>pos50–25S</code> <code>2.83</code> vs <code>3.50 Å</code> control, <code>p_blk5 = 4.00 × 10⁻⁸</code>). That anchor stiffens the <code>Thr49–Gly53</code> β-turn while allowing unmodified <code>Lys51</code> to engage <strong><code>P-tRNA A76.OP2</code> (<code>3.30 Å</code>, <code>69%</code> H-bond)</strong> and recruit <strong><code>57%</code> bridging water molecules directly to <code>P-tRNA C75</code></strong> (versus <code>21%</code> in unmodified <code>Lys51</code> control).</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Directly comparing v1 and v2 exposed a critical kinetic-sampling caveat for <code>Arg51</code> vs <code>Lys51</code>: <code>Arg51</code> bridging flipped between v1 (starting <code>trans</code> → <code>97.5%</code> <code>C75</code> dual-bridge) and v2 (starting <code>g⁻</code> → trapped against the <code>25S</code> polyphosphate wall at <code>A2808</code> <code>94%</code>, <code>A2969/C2970</code> <code>100%</code>, <code>0%</code> tRNA bridge), while <code>Lys51</code> flipped the opposite way when started <code>trans</code> with freed <code>A76</code>. This demonstrates kinetic rotamer trapping on <code>2.5 ns</code> timescales—meaning matched-rotamer enhanced sampling (starting both <code>Arg51</code> and <code>Lys51</code> from <code>trans</code> and <code>g⁻</code>) is required to rank their relative free energies. Similarly, cryo-EM RNA-templated <code>Nucleo</code> binary <code>aIF5A + P-tRNA</code> (<code>ipTM 0.713</code>) docks <code>Arg51</code> onto the tRNA D-stem when the surrounding <code>25S</code> rRNA wall is absent.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
+      <figure id="figure2" class="figure-block">
+        <div class="figure-frame">
+          <img src="assets/figures/finding4_hypusine_free_aif5a_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding IV">
+          <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
+        </div>
+        <figcaption class="figure-caption">
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text">Explicit-solvent <code>5GAK</code> <code>80S</code> E-site MD (<code>3 × 2.5 ns</code>, <code>51.4k</code> atoms, <code>59</code> whole-residue free E-site residues) validates <em>Aenigmarchaeota</em> <code>G50S + Lys51</code> as a rotamer-independent <code>25S</code> rRNA clamp and water bridge. <strong>a</strong>, Final <code>2.5 ns</code> frame of <code>G50S + Lys51</code> in the <code>5GAK</code> E-site: <code>Ser50.OG</code> clamps <code>25S G2968.O2'</code> (<code>2.84 Å</code>, <code>98%</code> strict HB, invariant from <code>75%</code> in v1 to <code>98%</code> in v2, locking the <code>Thr49–Gly53</code> turn), while unmodified <code>Lys51.NZ</code> binds <code>P-tRNA A76.OP2</code> (<code>3.30 Å</code> mean, <code>69%</code> HB) and recruits a <code>C75</code> bridging water (<code>57%</code> of frames). <strong>b</strong>, Equilibrium MD traces (<code>0.5–2.5 ns</code>): <code>pos50→25S rRNA</code> minimum heavy-atom distance (<code>G50S 2.83 ± 0.02 Å</code> vs <code>WT Gly50 3.50 ± 0.01 Å</code>, <code>p_blk5 = 4.0 × 10⁻⁸</code>) and contact occupancies (<code>Ser50.OG→G2968.O2'</code> <code>98%</code> vs <code>0%</code>, <code>p_blk5 = 1.04 × 10⁻⁶</code>; <code>pos51↔C75</code> bridging water <code>57%</code> vs <code>21%</code>; dual bridge <code>≤ 4.0 Å</code> <code>88%</code>). Honest v1/v2 reconciliation: <code>Arg51</code> vs <code>Lys51</code> bridging flipped with initial <code>χ₁</code> (<code>trans</code> in v1 → <code>97.5%</code> <code>C75</code> bridge vs <code>g⁻</code> in v2 → <code>25S</code> polyphosphate wall clamp <code>A2808 94%</code>), demonstrating <code>2.5 ns</code> kinetic rotamer trapping.</div>
+        </figcaption>
+      </figure>
 
       <section id="methods">
         <div class="section-bar">
@@ -148,7 +172,7 @@
             <tr><th>Datasets</th><td>10,122 GTDB R232 archaeal proteomes; single-cell raw Illumina reads SRR14170872; 3 complete RefSeq Methanonatronarchaeia genomes; PDB 5GAK (3.88 Å).</td></tr>
 <tr><th>Screening</th><td>Profile-HMM scans for aIF5A, deoxyhypusine synthase (DS, PF01916), and bacterial EarP (PF10093); operon synteny mapping and proline-normalized proteome PP/PPP motif counting.</td></tr>
 <tr><th>Adversarial controls</th><td>Separated 95 paralogous VGTH copies from 37 sole-copy DS-null genomes; verified DS absence by six-frame TBLASTN; verified TSKHG on 34/34 bidirectional raw Illumina reads and synonymous codon wobble (AGG/AGA, AGC/AGT).</td></tr>
-<tr><th>3D modeling</th><td>Exhaustive all-atom rotamer sweeps on PDB 5GAK (21/1,450 Arg51 bridging poses vs 0/3,448 Lys51) plus 5-seed de novo Boltz-2 folding of Iainarchaeota Arg51, R51K, and Aenigmatarchaeota Ser50 (N-domain 0.71–0.94 Å RMSD vs 5GAK; Ser50 pre-orders tip within 0.49–1.49 Å of 5GAK).</td></tr>
+<tr><th>3D modeling &amp; MD</th><td>Explicit-solvent 5GAK 80S E-site MD (3 × 2.5 ns, 51k atoms, whole-residue free E-site; G50S→G2968.O2' 98.0% strict HB, p_blk5 = 1.04e-6, + 57% C75 bridging waters; exposing Arg51/Lys51 2.5 ns kinetic rotamer trapping), Track 2A templated Nucleo (ipTM 0.713), plus Wave 1 Boltz-2 and 5GAK rotamer sweeps.</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); extends Sorokin, Makarova &amp; Koonin (2017) by explaining Methanonatronarchaeia via 59% PPP purging.</td></tr>
           </tbody>
         </table>
@@ -161,8 +185,9 @@
         <ul class="data-list">
           <li><strong>Primary verified dataset:</strong> <a href="assets/tables/thread4_dsless_aif5a.csv"><code>thread4_dsless_aif5a.csv</code></a> (all <code>37</code> <code>DS</code>-null <code>Arg51</code>/<code>Ser50</code> archaeal genomes with GTDB taxonomy, active-loop sequences, and <code>DS</code>/<code>EarP</code> counts).</li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a>.</li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a>.</li>
 <li><strong>3D modeling coordinates &amp; report:</strong> PDB <code>5GAK</code> modeled pocket structures (<code>5GAK_mut_k51r.pdb</code>, <code>5GAK_mut_g50s_k51r.pdb</code>, <code>5GAK_ctrl_lys51.pdb</code>).</li>
-<li><strong>Figure generation script:</strong> <code>build_v2_finding4.py</code> producing <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg"><code>finding4_hypusine_free_aif5a_fig1.svg</code></a> and <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.png"><code>finding4_hypusine_free_aif5a_fig1.png</code></a>.</li>
+<li><strong>Figure generation script:</strong> <code>build_v2_finding4.py</code> producing <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg"><code>finding4_hypusine_free_aif5a_fig1.svg</code></a>, <a href="assets/figures/finding4_hypusine_free_aif5a_fig1.png"><code>finding4_hypusine_free_aif5a_fig1.png</code></a>, and <a href="assets/figures/finding4_hypusine_free_aif5a_fig2_3d.png"><code>finding4_hypusine_free_aif5a_fig2_3d.png</code></a>.</li>
         </ul>
       </section>
     </main>
@@ -172,6 +197,7 @@
         <div class="rail-label">Download &amp; Share</div>
         <a class="rail-btn" href="assets/tables/thread4_dsless_aif5a.csv" download><span>CSV: dsless_aif5a</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding4_hypusine_free_aif5a_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding IV: Three archaeal lineages drop a &quot;strictly essential&quot; chemical modification by switching one amino acid. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

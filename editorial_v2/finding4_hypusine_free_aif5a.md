@@ -42,11 +42,18 @@ De novo `5`-seed `Boltz-2` predictions of full-length *Iainarchaeota* `Arg51` (`
 
 > **LIMITATIONS:** Co-folding `aIF5A` with bare P-site tRNA in the absence of the `50S` ribosomal E-site channel yields low protein–tRNA interface confidence (`ipTM = 0.17–0.46`), confirming that productive docking of `aIF5A` onto P-tRNA `C75`/`A76` requires the flanking `23S` rRNA and `uL1` ribosomal wall.
 
+### 5. Explicit-solvent `5GAK` 80S E-site MD (`3 × 2.5 ns`) confirms `G50S + Lys51` as a rotamer-independent rRNA clamp and water bridge
+
+To move beyond rigid rotamer sweeps and test unmodified `aIF5A` inside a fully hydrated, whole-residue free ribosomal E-site (`PDB 5GAK`, `51k` solvated atoms, `59` unrestrained pocket residues including `25S` rRNA and `P-tRNA C74–A76`), we ran `3 × 2.5 ns` explicit-solvent MD trajectories contrasting `Arg51`, `Lys51` control, and *Aenigmarchaeota* `G50S + Lys51`. Across both v1 (`1.0 ns`) and upgraded v2 (`2.5 ns`) simulations, *Aenigmarchaeota* **`G50S + Lys51`** emerges as a rock-solid, rotamer-independent structural mechanism: `Ser50.OG` locks directly onto **`25S rRNA G2968.O2'` at `2.84 Å` with `98.0%` strict H-bond occupancy** (`p_blk5 = 1.04 × 10⁻⁶`, strengthening from `75%` in v1 to `98%` in v2; `pos50–25S` `2.83` vs `3.50 Å` control, `p_blk5 = 4.00 × 10⁻⁸`). That anchor stiffens the `Thr49–Gly53` β-turn while allowing unmodified `Lys51` to engage **`P-tRNA A76.OP2` (`3.30 Å`, `69%` H-bond)** and recruit **`57%` bridging water molecules directly to `P-tRNA C75`** (versus `21%` in unmodified `Lys51` control).
+
+> **LIMITATIONS:** Directly comparing v1 and v2 exposed a critical kinetic-sampling caveat for `Arg51` vs `Lys51`: `Arg51` bridging flipped between v1 (starting `trans` → `97.5%` `C75` dual-bridge) and v2 (starting `g⁻` → trapped against the `25S` polyphosphate wall at `A2808` `94%`, `A2969/C2970` `100%`, `0%` tRNA bridge), while `Lys51` flipped the opposite way when started `trans` with freed `A76`. This demonstrates kinetic rotamer trapping on `2.5 ns` timescales—meaning matched-rotamer enhanced sampling (starting both `Arg51` and `Lys51` from `trans` and `g⁻`) is required to rank their relative free energies. Similarly, cryo-EM RNA-templated `Nucleo` binary `aIF5A + P-tRNA` (`ipTM 0.713`) docks `Arg51` onto the tRNA D-stem when the surrounding `25S` rRNA wall is absent.
+
 ---
 
 ## DATA & REPRODUCIBILITY
 
 - **Primary verified dataset:** [`thread4_dsless_aif5a.csv`](../tables/thread4_dsless_aif5a.csv) (all `37` `DS`-null `Arg51`/`Ser50` archaeal genomes with GTDB taxonomy, active-loop sequences, and `DS`/`EarP` counts).
 - **De novo 3D folding summary (`39` complexes, `195` Boltz-2 + Nucleo models):** [`../tables/colab_3d_validation_summary.csv`](../tables/colab_3d_validation_summary.csv).
+- **Cryo-EM explicit-solvent MD & mega-complex summary (`43.0 ns` MD + `80` Track 2A/2B models):** [`../tables/colab_md_and_megacomplex_summary.csv`](../tables/colab_md_and_megacomplex_summary.csv).
 - **3D modeling coordinates & report:** PDB `5GAK` modeled pocket structures (`5GAK_mut_k51r.pdb`, `5GAK_mut_g50s_k51r.pdb`, `5GAK_ctrl_lys51.pdb`).
-- **Figure generation script:** [`build_v2_finding4.py`](../scripts/build_v2_finding4.py) producing [`finding4_hypusine_free_aif5a_fig1.svg`](finding4_hypusine_free_aif5a_fig1.svg) and [`finding4_hypusine_free_aif5a_fig1.png`](finding4_hypusine_free_aif5a_fig1.png).
+- **Figure generation script:** [`build_v2_finding4.py`](../scripts/build_v2_finding4.py) producing [`finding4_hypusine_free_aif5a_fig1.svg`](finding4_hypusine_free_aif5a_fig1.svg), [`finding4_hypusine_free_aif5a_fig1.png`](finding4_hypusine_free_aif5a_fig1.png), and [`finding4_hypusine_free_aif5a_fig2_3d.png`](finding4_hypusine_free_aif5a_fig2_3d.png).

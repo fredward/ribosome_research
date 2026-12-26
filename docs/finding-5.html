@@ -27,7 +27,7 @@
           <li><a class="active" href="#summary"><span class="toc-num">01</span><span>Summary</span></a></li>
           <li><a href="#figure1"><span class="toc-num">02</span><span>Figure 1</span></a></li>
           <li><a href="#evidence"><span class="toc-num">03</span><span>Supporting evidence</span></a></li>
-          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D)</span></a></li>
+          <li><a href="#figure2"><span class="toc-num">03b</span><span>Figure 2 (3D + MD)</span></a></li>
           <li><a href="#methods"><span class="toc-num">04</span><span>Brief methods</span></a></li>
           <li><a href="#data"><span class="toc-num">05</span><span>Data &amp; code</span></a></li>
         </ul>
@@ -135,16 +135,30 @@
             </div>
           </div>
         </details>
+        <details class="evidence-item" >
+          <summary class="evidence-summary">
+            <span><span class="evidence-idx">05</span>Unrestrained <code>6OG7</code> A-loop cryo-EM MD (<code>3 × 2.5 ns</code>) and templated <code>Nucleo</code> capture triple-WC rescue and direct <code>Met244 Sδ···C2555</code> switching</span>
+            <span class="evidence-chevron">+</span>
+          </summary>
+          <div class="evidence-body">
+            <p>To test whether <code>Tyr244→Met</code> genuinely rescues <code>23S U2555C</code> inside an intact ribosome without any artificial positional bias on the RNA, we ran <code>3 × 2.5 ns</code> explicit-solvent MD on the <code>6OG7</code> termination complex (<code>158k</code> atoms) with <strong>100% of the <code>23S</code> A-loop (<code>2551–2558</code>) and <code>RF2</code> contact loop (<code>239–276</code>) completely unrestrained</strong>. Even completely free, the A-loop preserves its native hairpin fold (<code>0.75–1.12 Å</code> heavy-atom RMSD). Against wild-type <code>U2555 + Y244</code> (<code>Arg245.O···U2555.N3 = 99%</code> H-bond), introducing the mismatched <code>C2555 + Y244</code> pair crushes <code>Arg245.O···C2555.N4</code> from <strong><code>99%</code> down to <code>6%</code></strong> (<code>p_blk5 = 8.78 × 10⁻⁷</code>), because bulky <code>Tyr244</code> crowds the loop and leaves only a single-bond <code>N···N3</code> contact (<code>1.33</code> HBs/frame). Introducing coevolved <strong><code>C2555 + M244</code></strong> rescues <code>Arg245.O···C2555.N4</code> <strong><code>9.3×</code> (<code>56%</code> overall; <code>85%–100%</code> across <code>0.5–1.7 ns</code>)</strong>, relieves crowding to unlock a <strong>triple Watson–Crick H-bond lock</strong> (<code>2.50–3.15</code> HBs/frame in <code>0.5–1.7 ns</code>, <code>2.04</code> mean vs <code>1.33</code> mismatch, <code>p_W = 5.5 × 10⁻⁷</code>), and then switches at <code>1.65 ns</code> into a second state where <code>Met244</code> swings directly onto the RNA base (<strong><code>Met244 Sδ···C2555.N4</code>, minimum <code>2.99 Å</code></strong>, <code>p_blk5 = 0.0046</code> vs mismatch). Independently, Track 2A cryo-EM-templated <code>Nucleo v1.0.4</code> docking of full <em>Erysipelotrichales</em> <code>RF2</code> onto the <code>6OG7</code>-templated <code>116</code>-nt PTC (<code>pLDDT 76.22</code>, <code>rna_pTM 0.753</code>, <code>ipTM 0.534</code>) places catalytic <code>GGQ Gln251</code> onto <code>U2584/U2585</code> at <code>2.14 Å</code> while orienting <code>RF2 244–258</code> toward <code>C2555</code>.</p>
+            
+            <div class="limitations-box">
+              <div class="limitations-label">Limitations</div>
+              <p>Because the single <code>2.5 ns</code> <code>COEV</code> replicate undergoes a clean two-state transition at <code>1.65 ns</code> (from the State 1 triple Watson–Crick lock to State 2 direct <code>Met244 Sδ···C2555.N4</code> engagement), whole-window block-averaged SEMs are inflated (<code>p_blk5 = 0.085</code> for <code>O···N4</code> despite <code>p_W = 1.0 × 10⁻¹⁵</code> at the frame level). Longer multi-seed <code>10 ns</code> trajectories are needed to determine the exact equilibrium population ratio between State 1 and State 2, and biochemical peptide-release kinetics remain essential.</p>
+            </div>
+          </div>
+        </details>
       </section>
       
       <figure id="figure2" class="figure-block">
         <div class="figure-frame">
-          <img src="assets/figures/finding5_rrna_rf_coevolution_fig2_3d.png" alt="Figure 2 (De novo 3D validation) for Finding V">
+          <img src="assets/figures/finding5_rrna_rf_coevolution_fig2_3d.png" alt="Figure 2 (3D structural and MD validation) for Finding V">
           <button class="zoom-btn" title="Zoom figure" aria-label="Zoom figure">&#x2922;</button>
         </div>
         <figcaption class="figure-caption">
-          <div class="fig-label">Fig. 2 &middot; De Novo 3D Validation</div>
-          <div class="fig-text">De novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> validation of cross-subunit rRNA–release-factor co-evolution. <strong>a</strong>, <code>Boltz-2</code> de novo docking of <em>Erysipelotrichaceae</em> <code>RF2 Met244</code> (terracotta) directly onto mutated <code>23S</code> A-loop base <code>C2555</code> (slate) at <code>3.12–3.63 Å</code> across <code>5/5</code> seeds (<code>ipTM = 0.504–0.576</code>). <strong>b</strong>, <code>Nucleo v1.0.4</code> RNA-only 3D superpositions showing <code>23S U2555C</code> leaves the A-loop intact (<code>0.12 Å</code> local, <code>1.35 Å</code> global <code>C4'</code> RMSD) while archaeal <code>16S h34 C1054U</code> perturbs the isolated decoding-latch junction (<code>rna_pTM 0.445 → 0.322</code>, <code>14.6 Å</code> <code>C4'</code> RMSD). <strong>c</strong>, Five-seed <code>d(RF2 pos244 → 23S base 2555)</code> distances (top) and <code>Nucleo ChemMap</code> reactivity <code>|Δ|</code> profiles (bottom), confirming a strictly local site-56 swap in <code>23S U2555C</code> versus delocalized perturbation in <code>16S C1054U</code>.</div>
+          <div class="fig-label">Fig. 2 &middot; 3D Structural &amp; MD Validation</div>
+          <div class="fig-text"><code>100%</code> unrestrained <code>6OG7</code> A-loop cryo-EM MD (<code>3 × 2.5 ns</code>, <code>158k</code> atoms) and Track 2A cryo-EM-templated <code>Nucleo v1.0.4</code> PTC docking confirm triple Watson–Crick rescue and direct <code>Met244 Sδ···C2555.N4</code> engagement. <strong>a</strong>, Unrestrained <code>23S</code> A-loop (<code>2551–2558</code>, RMSD <code>0.75–1.12 Å</code>): mismatch <code>C2555 + Y244</code> (left) crowds the loop and breaks <code>Arg245.O···C2555.N4</code> (<code>6%</code> HB, <code>3.88 Å</code>, <code>p_blk5 = 8.78 × 10⁻⁷</code> vs WT <code>99%</code>), whereas coevolved <code>C2555 + M244</code> (right, <code>0.94 ns</code> snapshot) relieves crowding to restore a triple Watson–Crick lock (<code>Arg245.O···N4</code> <code>2.83 Å</code>, <code>N···N3</code> <code>3.05 Å</code>, <code>NE/NH2···O2</code> <code>2.80–2.83 Å</code>). <strong>b</strong>, Track 2A <code>Nucleo v1.0.4</code> docking of full <em>Erysipelotrichales</em> <code>RF2</code> onto <code>6OG7</code>-templated <code>116</code>-nt <code>23S</code> PTC (<code>pLDDT 76.22</code>, <code>rna_pTM 0.753</code>, <code>ipTM 0.534</code>), placing <code>GGQ Gln251</code> on <code>U2584/U2585</code> (<code>2.14 Å</code>) and <code>RF2 244–258</code> facing <code>C2555</code>. <strong>c</strong>, Unrestrained MD equilibrium occupancy and time traces (<code>0–2.5 ns</code>): <code>9.3×</code> rescue of <code>Arg245.O···2555</code> (<code>56%</code> overall / <code>85%–100%</code> in <code>0.5–1.7 ns</code> vs <code>6%</code> mismatch), total H-bonds/frame (<code>2.50–3.15</code> in State 1; <code>2.04</code> mean vs <code>1.33</code>, <code>p_W = 5.5 × 10⁻⁷</code>), and a <code>1.65 ns</code> two-state switch into direct <code>Met244 Sδ···C2555.N4</code> contact (<code>min 2.99 Å</code>, <code>p_blk5 = 0.0046</code>).</div>
         </figcaption>
       </figure>
 
@@ -158,7 +172,7 @@
             <tr><th>Datasets</th><td>78,087 GTDB R232 23S rRNAs, 95,278 SILVA 138.2 LSU rRNAs, 93,770 GTDB R232 16S rRNAs paired 1-to-1 with 199,923 proteomes; PDB 6OG7 (3.30 Å), 7K00 (2.0 Å), 1VQN (2.4 Å), 6D90 (3.20 Å).</td></tr>
 <tr><th>Screening</th><td>nhmmer + hmmalign (RF02541/RF02540/RF00177/RF01959) mapped onto exact E. coli 7K00 coordinates with copy-homogeneity verification, joined against RF1, RF2, aRF1, and uL3 alignments.</td></tr>
 <tr><th>Adversarial controls</th><td>Purged all 8 apparent bacterial U2507–A2582 MAGs (mitochondrial/chimeric contigs), zombie 16S–23S pseudo-operons (DTJY01, Arsenophonus, Steffania), and fungal/plant SILVA 28S artifacts; family-stratified co-evolution checks excluding ArfB.</td></tr>
-<tr><th>3D modeling</th><td>All-atom mutagenesis on PDB 6OG7/7K00 plus de novo 5-seed Boltz-2 RF–rRNA co-folding (25 models; Met244→C2555 = 3.12–3.63 Å in 5/5 seeds) and Nucleo v1.0.4 RNA-3D/ChemMap predictions (20 models).</td></tr>
+<tr><th>3D modeling &amp; MD</th><td>100% unrestrained 6OG7 A-loop MD (3 × 2.5 ns, 158k atoms; 9.3× Arg245.O···C2555 rescue, triple WC lock, and 1.65 ns Met244 Sδ···C2555 switch min 2.99 Å, p_blk5 = 0.0046), Track 2A cryo-EM-templated Nucleo PTC docking (rna_pTM 0.753, ipTM 0.534), plus Wave 1 Boltz-2/Nucleo ChemMap.</td></tr>
 <tr><th>Overlap audit</th><td>0 of 270 overlap with Anthropic Claude Conjectures Catalog I (Dec 2026); builds explicitly on Nissley et al. (2023 NAR; 2025 Nat. Microbiol.).</td></tr>
           </tbody>
         </table>
@@ -171,8 +185,9 @@
         <ul class="data-list">
           <li><strong>Primary verified datasets:</strong> <a href="assets/tables/thread5_u2555c_rf_coev.csv"><code>thread5_u2555c_rf_coev.csv</code></a>, <a href="assets/tables/thread5_iainarchaeota_c1054u_arf1.csv"><code>thread5_iainarchaeota_c1054u_arf1.csv</code></a>, and <a href="assets/tables/thread5_ptc_2507_2582.csv"><code>thread5_ptc_2507_2582.csv</code></a>.</li>
 <li><strong>De novo 3D folding summary (<code>39</code> complexes, <code>195</code> Boltz-2 + Nucleo models):</strong> <a href="assets/tables/colab_3d_validation_summary.csv"><code>assets/tables/colab_3d_validation_summary.csv</code></a>.</li>
+<li><strong>Cryo-EM explicit-solvent MD &amp; mega-complex summary (<code>43.0 ns</code> MD + <code>80</code> Track 2A/2B models):</strong> <a href="assets/tables/colab_md_and_megacomplex_summary.csv"><code>assets/tables/colab_md_and_megacomplex_summary.csv</code></a>.</li>
 <li><strong>3D atomic modeling templates:</strong> Model E3 (PDB <code>6OG7</code>) and Model E4 (PDB <code>7K00</code> &amp; <code>1VQN</code>).</li>
-<li><strong>Figure generation script:</strong> <code>build_v2_finding5.py</code> producing <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.svg"><code>finding5_rrna_rf_coevolution_fig1.svg</code></a> and <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.png"><code>finding5_rrna_rf_coevolution_fig1.png</code></a>.</li>
+<li><strong>Figure generation script:</strong> <code>build_v2_finding5.py</code> producing <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.svg"><code>finding5_rrna_rf_coevolution_fig1.svg</code></a>, <a href="assets/figures/finding5_rrna_rf_coevolution_fig1.png"><code>finding5_rrna_rf_coevolution_fig1.png</code></a>, and <a href="assets/figures/finding5_rrna_rf_coevolution_fig2_3d.png"><code>finding5_rrna_rf_coevolution_fig2_3d.png</code></a>.</li>
         </ul>
       </section>
     </main>
@@ -184,6 +199,7 @@
 <a class="rail-btn" href="assets/tables/thread5_iainarchaeota_c1054u_arf1.csv" download><span>CSV: iainarchaeota_</span><span>&darr;</span></a>
 <a class="rail-btn" href="assets/tables/thread5_ptc_2507_2582.csv" download><span>CSV: ptc_2507_2582</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/tables/colab_3d_validation_summary.csv" download><span>CSV: 3D Folding (195)</span><span>&darr;</span></a>
+        <a class="rail-btn" href="assets/tables/colab_md_and_megacomplex_summary.csv" download><span>CSV: Cryo-EM MD &amp; Mega</span><span>&darr;</span></a>
         <a class="rail-btn" href="assets/figures/finding5_rrna_rf_coevolution_fig1.svg" download><span>Vector Fig. 1 (SVG)</span><span>&darr;</span></a>
         <button class="rail-btn primary" id="open-thread-btn"><span>Read Thread (7)</span><span>&rarr;</span></button>
         <button class="rail-btn" id="copy-cite-btn" data-cite="Translation Atlas (2026). Finding V: Single-letter changes in ribosomal RNA repeatedly force protein termination factors to co-evolve. Catalog I: Ribosome Exceptions (GTDB R232 / NCBI RefSeq survey)."><span>Copy Citation</span><span>&#x2398;</span></button>

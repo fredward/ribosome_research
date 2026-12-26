@@ -1,0 +1,29 @@
+track,finding,group,target,method,scale_or_ns,primary_metric
+Track3_CryoEM_MD_v2,F1,F1_8IP8_PTC,f1_v2_wt_GGQSA,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 5.11}"
+Track3_CryoEM_MD_v2,F1,F1_8IP8_PTC,f1_v2_mut_GGWSQ,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 4.91}"
+Track3_CryoEM_MD_v2,F1,F1_8IP8_PTC,f1_v2_ko_GGWSA,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 1.33}"
+Track3_CryoEM_MD_v2,F3,F3_pH46_v2,f3_v2_picro_wt_ASN,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 0.0, ""verified_pos205_resname"": ""ASN""}"
+Track3_CryoEM_MD_v2,F3,F3_pH46_v2,f3_v2_picro_N223H_pH7_HIE,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 2.36, ""verified_pos205_resname"": ""HIS""}"
+Track3_CryoEM_MD_v2,F3,F3_pH46_v2,f3_v2_picro_N223H_pH46_HIP,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 1.09, ""verified_pos205_resname"": ""HIS""}"
+Track3_CryoEM_MD_v2,F5,F5_6OG7_Aloop_v2,f5_v2_WT_U2555_Y244,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 3.37, ""base2555_id"": ""O:2555(U)""}"
+Track3_CryoEM_MD_v2,F5,F5_6OG7_Aloop_v2,f5_v2_MIS_C2555_Y244,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 1.15, ""base2555_id"": ""O:2555(C)""}"
+Track3_CryoEM_MD_v2,F5,F5_6OG7_Aloop_v2,f5_v2_COEV_C2555_M244,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 4.29, ""base2555_id"": ""O:2555(C)""}"
+Track3_CryoEM_MD_v2,F4,F4_5GAK_Esite_v2,f4_v2_Arg51,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 5.71, ""dual_bridge_pct_le_4p0A"": 0.0, ""dual_bridge_pct_le_3p5A"": 0.0, ""strict_geom_dual_hb_pct"": 0.0, ""bridging_waters_51_C75_pct"": 0.0, ""bridging_waters_51_C75_mean"": 0.0}"
+Track3_CryoEM_MD_v2,F4,F4_5GAK_Esite_v2,f4_v2_Lys51_ctrl,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 2.79, ""dual_bridge_pct_le_4p0A"": 100.0, ""dual_bridge_pct_le_3p5A"": 100.0, ""strict_geom_dual_hb_pct"": 0.0, ""bridging_waters_51_C75_pct"": 21.0, ""bridging_waters_51_C75_mean"": 0.21}"
+Track3_CryoEM_MD_v2,F4,F4_5GAK_Esite_v2,f4_v2_G50S_Lys51,OpenMM_8.6_Amber14_TIP3PFB_CUDA,"2.5 ns (125 frames, 0.5-2.5 ns eq)","{""waters_within_5A_mean"": 2.52, ""dual_bridge_pct_le_4p0A"": 88.0, ""dual_bridge_pct_le_3p5A"": 66.0, ""strict_geom_dual_hb_pct"": 0.0, ""bridging_waters_51_C75_pct"": 57.0, ""bridging_waters_51_C75_mean"": 0.57}"
+Track2B_MegaComplex_Boltz2,F1,MegaComplex_Boltz2,mega_f1_zesto_ggwsa_ptc_ptrna,Boltz-2_v2.2.1_local_jackhmmer_MSA,553 tokens x 5 seeds,conf=0.6582 ipTM=0.438 pTM=0.5733 pLDDT=0.7132
+Track2B_MegaComplex_Boltz2,F1,MegaComplex_Boltz2,mega_f1_zesto_ggwsq_ptc_ptrna,Boltz-2_v2.2.1_local_jackhmmer_MSA,553 tokens x 5 seeds,conf=0.6508 ipTM=0.4516 pTM=0.5936 pLDDT=0.7007
+Track2B_MegaComplex_Boltz2,F2,MegaComplex_Boltz2,mega_f2_eco9_compete_bl12_vs_kremar_nad,Boltz-2_v2.2.1_local_jackhmmer_MSA,566 tokens x 5 seeds,conf=0.7298 ipTM=0.5903 pTM=0.7868 pLDDT=0.7647
+Track2B_MegaComplex_Boltz2,F3,MegaComplex_Boltz2,mega_f3_3pla_sulfolobus_full_srnp,Boltz-2_v2.2.1_local_jackhmmer_MSA,680 tokens x 5 seeds,conf=0.9276 ipTM=0.8947 pTM=0.8968 pLDDT=0.9358
+Track2B_MegaComplex_Boltz2,F2,MegaComplex_Boltz2,mega_f2_eco9_ecoli_bl12_rf1_nad,Boltz-2_v2.2.1_local_jackhmmer_MSA,768 tokens x 5 seeds,conf=0.7335 ipTM=0.4749 pTM=0.6251 pLDDT=0.7981
+Track2B_MegaComplex_Boltz2,F6,MegaComplex_Boltz2,mega_f6_abce1_woese_4cys_arf1_1sf4_2atp,Boltz-2_v2.2.1_local_jackhmmer_MSA,980 tokens x 5 seeds,conf=0.8029 ipTM=0.5999 pTM=0.7262 pLDDT=0.8536
+Track2B_MegaComplex_Boltz2,F6,MegaComplex_Boltz2,mega_f6_abce1_nanosalina_0cys_arf1_2atp,Boltz-2_v2.2.1_local_jackhmmer_MSA,1029 tokens x 5 seeds,conf=0.744 ipTM=0.4972 pTM=0.6171 pLDDT=0.8057
+Track2B_MegaComplex_Boltz2,F6,MegaComplex_Boltz2,mega_f6_abce1_nanohalococcus_0cys_arf1_2atp,Boltz-2_v2.2.1_local_jackhmmer_MSA,1034 tokens x 5 seeds,conf=0.7514 ipTM=0.5268 pTM=0.6506 pLDDT=0.8075
+Track2B_MegaComplex_Boltz2,F6,MegaComplex_Boltz2,mega_f6_abce1_pabyssi_8cys_arf1_2sf4_2atp,Boltz-2_v2.2.1_local_jackhmmer_MSA,1047 tokens x 5 seeds,conf=0.8367 ipTM=0.6871 pTM=0.7669 pLDDT=0.8741
+Track2B_MegaComplex_Boltz2_Clean0Cys,F6,MegaComplex_Boltz2,mega_f6_abce1_nanohalococcus_0cys_arf1_2atp_clean0cys,Boltz-2_v2.2.1_local_jackhmmer_MSA,1030 tokens x 5 seeds,conf=0.7487 ipTM=0.5357 pTM=0.7009 pLDDT=0.802
+Track2B_MegaComplex_Boltz2_Clean0Cys,F6,MegaComplex_Boltz2,mega_f6_abce1_nanosalina_0cys_arf1_2atp_clean0cys,Boltz-2_v2.2.1_local_jackhmmer_MSA,1030 tokens x 5 seeds,conf=0.7637 ipTM=0.4882 pTM=0.6302 pLDDT=0.8326
+Track2A_CryoEM_Templated_Nucleo,F5,CryoEM_RNA_Templated_Nucleo,nuc_tpl_f5_erysip_c2555_rf2m,Nucleo_v1.0.4_post_casp_RNA_template,5 diffusion samples (200 steps),pLDDT=76.22 rna_pTM=0.753 pTM=0.694 ipTM=0.534
+Track2A_CryoEM_Templated_Nucleo,F5,CryoEM_RNA_Templated_Nucleo,nuc_tpl_f5_ecoli_u2555_rf2y,Nucleo_v1.0.4_post_casp_RNA_template,5 diffusion samples (200 steps),pLDDT=72.11 rna_pTM=0.737 pTM=0.613 ipTM=0.431
+Track2A_CryoEM_Templated_Nucleo,F1,CryoEM_RNA_Templated_Nucleo,nuc_tpl_f1_zesto_ggwsq_ptc,Nucleo_v1.0.4_post_casp_RNA_template,5 diffusion samples (200 steps),pLDDT=75.59 rna_pTM=0.738 pTM=0.597 ipTM=0.507
+Track2A_CryoEM_Templated_Nucleo,F4,CryoEM_RNA_Templated_Nucleo,nuc_tpl_f4_iain_arg51_trna,Nucleo_v1.0.4_post_casp_RNA_template,5 diffusion samples (200 steps),pLDDT=85.81 rna_pTM=0.839 pTM=0.779 ipTM=0.703
+Track2A_CryoEM_Templated_Nucleo,F5,CryoEM_RNA_Templated_Nucleo,nuc_tpl_f5_iain_u1054_arf1p,Nucleo_v1.0.4_post_casp_RNA_template,5 diffusion samples (200 steps),pLDDT=65.29 rna_pTM=0.469 pTM=0.615 ipTM=0.43

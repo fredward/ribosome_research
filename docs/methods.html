@@ -62,8 +62,11 @@
             <tr><td>3-Domain + Prokaryotic 23S</td><td>95,278 SILVA 138.2 LSU + 78,087 GTDB R232 23S rRNAs</td><td>Copy-verified Domain V / PTC / A-loop / SRL / H69 atlas + 4-way joins</td></tr>
             <tr><td>Prokaryotic 16S Decoding</td><td>93,770 GTDB R232 16S rRNAs (88,481 bacteria, 5,289 archaea)</td><td>Decoding center (C1054, U1498, C1402), h45 &times; KsgA, anti-SD tails</td></tr>
             <tr><td>tRNA-Mod &amp; Quality Control</td><td>199,923 GTDB R232 proteomes &times; 99 tRNA-mod &amp; RQC/recycling HMMs</td><td>2.5M alignments: ABCE1 Fe-S dismantling, Pth His20 migration, MnmA</td></tr>
-            <tr><td>All-Atom 3D Mutagenesis</td><td>9 cryo-EM / X-ray PDB structures (1.2–3.88 &Aring;)</td><td>Dunbrack rotamer sweeps, clash/H-bond audits, ChimeraX models</td></tr>
-            <tr><td>De Novo 3D Co-Folding</td><td>39 target complexes &times; 5 seeds = 195 models (31 Boltz-2 v2.2.1 + 8 Nucleo v1.0.4)</td><td>Independent two-model structural validation, ChemMap RNA reactivity, salt-bridge &amp; active-site geometry</td></tr>
+            <tr><td>All-Atom 3D Mutagenesis</td><td>10 cryo-EM / X-ray PDB structures (1.2–3.88 &Aring;, incl. <code>8IP8</code> &amp; <code>3JAG</code>)</td><td>Dunbrack rotamer sweeps, clash/H-bond audits, ChimeraX models</td></tr>
+            <tr><td>De Novo 3D Co-Folding (Wave 1)</td><td>39 target complexes &times; 5 seeds = 195 models (31 Boltz-2 v2.2.1 + 8 Nucleo v1.0.4)</td><td>Independent two-model structural validation, ChemMap RNA reactivity, salt-bridge &amp; active-site geometry</td></tr>
+            <tr><td>Cryo-EM Explicit-Solvent MD</td><td>43.0 ns across 25 trajectories (OpenMM 8.5, Amber14 + TIP3P-FB + 0.15 M KCl)</td><td>Whole-residue free active-site dynamics (<code>8IP8</code>, <code>3PLA</code>, <code>5GAK</code>, <code>6OG7</code>), explicit pH 4.6 <code>HIP+1</code> protonation, 5-block Welch statistics</td></tr>
+            <tr><td>Mega-Complex Boltz-2</td><td>11 targets &times; 5 seeds = 55 models (up to 1,047 tokens, incl. 2 <code>clean0cys</code> MSA re-runs)</td><td>Full <code>ABCE1+aRF1+2&times;ATP</code> splitting complexes, <code>Eco9</code> head-to-head decoy competition &amp; host trimer, 5-chain <code>3PLA</code> holoenzyme</td></tr>
+            <tr><td>Cryo-EM RNA-Templated Nucleo</td><td>5 targets &times; 5 samples = 25 models (Nucleo v1.0.4 post-CASP RNA templates)</td><td>Cryo-EM-templated 23S PTC + <code>RF2</code>/<code>aRF1</code> docking and <code>P-tRNA</code> + <code>aIF5A</code> complexes</td></tr>
           </tbody>
         </table>
       </section>
@@ -85,8 +88,8 @@
               <td>Every trait enrichment was tested against closely related sister clades within the same family or order (and stratified across taxonomic ranks) to separate convergent evolution from single-clade phylogenetic hitchhiking.</td>
             </tr>
             <tr>
-              <th>3D Atomic Modeling</th>
-              <td>Active-site substitutions were modeled onto experimental cryo-EM and crystal structures (PDB <code>6D90</code>, <code>6XA1</code>, <code>5GAK</code>, <code>6OG7</code>, <code>7K00</code>, <code>1VQN</code>, <code>3PLA</code>, <code>2PTH</code>, <code>3VJR</code>) using backbone-dependent Dunbrack rotamer sweeps, van der Waals clash screening, H-bond geometry checks, and headless UCSF ChimeraX rendering.</td>
+              <th>3D Modeling, MD &amp; Mega-Complexes</th>
+              <td>Active-site substitutions were modeled onto 10 experimental cryo-EM and crystal structures (PDB <code>8IP8</code>, <code>6D90</code>, <code>6XA1</code>, <code>5GAK</code>, <code>6OG7</code>, <code>7K00</code>, <code>1VQN</code>, <code>3PLA</code>, <code>2PTH</code>, <code>3VJR</code>, plus <code>3JAG</code> benchmarking) and stress-tested via 43.0 ns explicit-solvent OpenMM MD (Amber14 + TIP3P-FB + 0.15 M KCl, runtime-verified whole-residue free pockets, 5-block Welch tests) alongside 275 de novo and RNA-templated <code>Boltz-2 v2.2.1</code> and <code>Nucleo v1.0.4</code> models.</td>
             </tr>
           </tbody>
         </table>
@@ -119,6 +122,10 @@
           <h4>5. Direct Pth His94 catalytic-base migration refuted by de novo 3D co-folding</h4>
           <p>In sole-copy <em>Chloroflexota</em> <code>f__JACRBR01</code> <code>Pth</code> (Finding VI), <code>Glu94 &rarr; His</code> co-occurs 100% with <code>His20 &rarr; Arg</code> directly adjacent to catalytic <code>Asp93</code> in 1D sequence. However, 10/10 independent de novo <code>Boltz-2</code> and <code>Nucleo v1.0.4</code> models show that alternating &beta;-strand geometry points <code>His94</code> 180&deg; backward onto the opposite face of the central &beta;-sheet (<code>12.1 &Aring;</code> from ancestral <code>His20 NE2</code>, <code>7.9 &Aring;</code> from <code>Asp93</code>), refuting direct general-base replacement without &beta;-sheet unfolding and pointing instead to <code>Arg20&ndash;Asp93&ndash;Gln139</code> pocket remodeling.</p>
         </div>
+        <div class="debunk-card">
+          <h4>6. Structural &amp; MD stress-test catches (retracted 6D90, 0-Cys MSA conflict, Arg51 rotamer trapping &amp; excised PTC collapse)</h4>
+          <p>Rigorous auditing of our GPU MD and mega-complex campaign caught four subtle failure modes before publication: (i) retiring retracted <code>PDB 6D90</code> (<code>eRF1 AAQ</code>) for the accommodated <code>2.9 &Aring;</code> WT cryo-EM structure <code>8IP8</code> refined Finding I&rsquo;s <code>+2 Gln186</code> mechanism to an intra-loop hairpin staple + water-cavity rescue (while transparently flagging the wider <code>184.N&ndash;A76.O2&apos;</code> gap); (ii) diagnosing a <code>96%</code> <code>8-Cys</code> homolog contamination in local MSAs that artificially collapsed Stage 3 <code>0-Cys ABCE1</code> FeS <code>pLDDT</code>, resolved via conflict-free N-masked <code>clean0cys</code> Nanohaloarchaeota re-runs; (iii) catching <code>2.5 ns</code> kinetic rotamer trapping of <code>Arg51</code> vs <code>Lys51</code> between v1 (<code>trans</code>) and v2 (<code>g&minus;</code>) in <code>5GAK</code> E-site MD while confirming <code>G50S</code> clamping is invariant; and (iv) reporting an honest negative for de novo <code>Boltz-2</code> on excised <code>116</code>-nt PTC + <code>P-tRNA</code> (<code>33.7 &Aring;</code> RNA collapse across 10/10 models), establishing that full-ribosome cryo-EM MD is strictly required.</p>
+        </div>
       </section>
 
       <section id="overlap">
@@ -138,8 +145,8 @@
         <div class="section-bar"><h2>Reproducibility &amp; downloads</h2></div>
         <table class="method-table">
           <tbody>
-            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>, <code>Boltz-2 v2.2.1</code>, <code>Nucleo v1.0.4</code>.</td></tr>
-            <tr><th>Verified CSV Tables</th><td>All 10 lightweight CSV tables (including <code>colab_3d_validation_summary.csv</code> across 195 de novo 3D models) are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
+            <tr><th>Core Software</th><td>Python &ge; 3.10, <code>pyhmmer</code>, <code>HMMER 3</code>, <code>Infernal</code>, <code>Biopython</code>, <code>matplotlib</code>, <code>UCSF ChimeraX</code>, <code>OpenMM 8.5</code> (<code>Amber14</code>/<code>TIP3P-FB</code>), <code>Boltz-2 v2.2.1</code>, <code>Nucleo v1.0.4</code>.</td></tr>
+            <tr><th>Verified CSV Tables</th><td>All 11 lightweight CSV tables (including <code>colab_3d_validation_summary.csv</code> across 195 Wave-1 models and <code>colab_md_and_megacomplex_summary.csv</code> across 43.0 ns MD + 80 Track 2A/2B models) are bundled directly under <code>docs/assets/tables/</code> (and <code>tables/</code> in the repository root) for immediate inspection without downloading multi-gigabyte databases.</td></tr>
             <tr><th>License</th><td>MIT License. All figures, CSV tables, and screening scripts may be reused freely with attribution.</td></tr>
           </tbody>
         </table>
@@ -156,6 +163,8 @@
           <li>199,923 GTDB R232 genomes</li>
           <li>93,770 16S + 78,087 23S</li>
           <li>15,263 RefSeq viruses</li>
+          <li>43.0 ns cryo-EM MD (25 runs)</li>
+          <li>275 de novo &amp; templated 3D models</li>
           <li>21+ artifacts purged</li>
           <li>0 / 270 Claude Conjectures overlap</li>
         </ul>
